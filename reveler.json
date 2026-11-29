@@ -1,43 +1,9 @@
 {
- "updated": "2026-11-28T13:09:06-05:00",
+ "updated": "2026-11-29T13:43:20-05:00",
  "venues": [
   "Révéler"
  ],
  "events": [
-  {
-   "id": "reveler-2026-11-28-the-hot-seats-3-00-pm",
-   "title": "The Hot Seats",
-   "date": "2026-11-28",
-   "doors": "",
-   "show_time": "3:00 PM",
-   "venue": "Révéler",
-   "url": "https://www.revelerexperiences.com/event/the-hot-seats-11282026",
-   "kind": "m",
-   "age": "21+",
-   "address": "3108 W Cary St, Richmond, VA",
-   "price_display": "$15",
-   "free": false,
-   "table_price": null,
-   "tiers": [],
-   "ticket_url": "https://buytickets.at/reveler/2516334"
-  },
-  {
-   "id": "reveler-2026-11-28-plunky-oneness-of-juju-9-30-pm",
-   "title": "Plunky & Oneness Of Juju",
-   "date": "2026-11-28",
-   "doors": "",
-   "show_time": "9:30 PM",
-   "venue": "Révéler",
-   "url": "https://www.revelerexperiences.com/event/plunky-oneness-of-juju-112026",
-   "kind": "m",
-   "age": "",
-   "address": "3108 W Cary St, Richmond, VA",
-   "price_display": "$35",
-   "free": false,
-   "table_price": null,
-   "tiers": [],
-   "ticket_url": "https://buytickets.at/reveler/2500907"
-  },
   {
    "id": "reveler-2026-11-29-orbital-big-band-4-00-pm",
    "title": "Orbital Big Band",

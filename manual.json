@@ -1,8 +1,7 @@
 {
- "updated": "2026-11-28T13:11:45-05:00",
+ "updated": "2026-11-29T13:45:52-05:00",
  "venues": [
-  "LOSO",
-  "Pandora Cafe"
+  "LOSO"
  ],
  "events": [
   {
@@ -225,23 +224,6 @@
    "table_price": null,
    "tiers": [],
    "ticket_url": "https://shotgun.live/en/events/planet-had2-level-12"
-  },
-  {
-   "id": "manual-pandora-cafe-2026-11-28-enamour-1",
-   "title": "Enamour #1",
-   "date": "2026-11-28",
-   "doors": "",
-   "show_time": "8:00 PM",
-   "venue": "Pandora Cafe",
-   "url": "https://shotgun.live/en/events/enamour-1",
-   "kind": "m",
-   "age": "",
-   "address": "Richmond, VA",
-   "price_display": "$10-$25",
-   "free": false,
-   "table_price": null,
-   "tiers": [],
-   "ticket_url": "https://shotgun.live/en/events/enamour-1"
   }
  ]
 }

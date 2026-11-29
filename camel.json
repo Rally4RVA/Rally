@@ -1,58 +1,9 @@
 {
- "updated": "2026-11-28T13:05:46-05:00",
+ "updated": "2026-11-29T13:39:52-05:00",
  "venues": [
   "The Camel"
  ],
  "events": [
-  {
-   "id": "cj-jones-the-spirit-bones-matinee-28-nov",
-   "title": "CJ Jones & The Spirit Bones Matinee",
-   "date": "2026-11-28",
-   "doors": "1:00 PM",
-   "show_time": "2:00 PM",
-   "venue": "The Camel",
-   "url": "https://www.thecamel.org/shows/cj-jones-the-spirit-bones-matinee-28-nov",
-   "kind": "m",
-   "age": "All Ages",
-   "address": "1621 West Broad Street, Richmond, VA, 23220, US",
-   "price_display": "Free",
-   "free": true,
-   "table_price": null,
-   "tiers": [],
-   "ticket_url": "https://app.opendate.io/confirms/647953/web_orders/new"
-  },
-  {
-   "id": "julie-storey-benefit-feat-opin-tess-fisher-knifing-around-star-sign-28-nov",
-   "title": "Julie Storey Benefit feat: Knifing Around, Tess Fisher, OPIN, Star Sign",
-   "date": "2026-11-28",
-   "doors": "7:00 PM",
-   "show_time": "8:00 PM",
-   "venue": "The Camel",
-   "url": "https://www.thecamel.org/shows/julie-storey-benefit-feat-opin-tess-fisher-knifing-around-star-sign-28-nov",
-   "kind": "m",
-   "age": "All Ages",
-   "address": "1621 West Broad Street, Richmond, VA, 23220, US",
-   "price_display": "$18.54 door",
-   "free": false,
-   "table_price": null,
-   "tiers": [
-    {
-     "name": "Day Of Show",
-     "base": 15.0,
-     "fee": 3.54,
-     "total": 18.54,
-     "status": ""
-    },
-    {
-     "name": "Advance",
-     "base": 12.0,
-     "fee": 3.44,
-     "total": 15.44,
-     "status": "Sale ended"
-    }
-   ],
-   "ticket_url": "https://app.opendate.io/confirms/794558/web_orders/new"
-  },
   {
    "id": "drag-brunch-duets-29-nov",
    "title": "Drag Brunch: Duets",
@@ -62,21 +13,13 @@
    "venue": "The Camel",
    "url": "https://www.thecamel.org/shows/drag-brunch-duets-29-nov",
    "kind": "o",
-   "age": "All Ages",
-   "address": "1621 West Broad Street, Richmond, VA, 23220, US",
-   "price_display": "$13.22",
+   "age": "",
+   "address": "",
+   "price_display": "",
    "free": false,
    "table_price": null,
-   "tiers": [
-    {
-     "name": "General Admissions",
-     "base": 10.0,
-     "fee": 3.22,
-     "total": 13.22,
-     "status": ""
-    }
-   ],
-   "ticket_url": "https://app.opendate.io/confirms/731213/web_orders/new"
+   "tiers": [],
+   "ticket_url": "https://app.opendate.io/forms/c0596fb2-9f37-4685-bb53-4e6481ec6bed"
   },
   {
    "id": "the-get-off-bowhead-green-forrest-take-by-force-29-nov",
@@ -698,6 +641,31 @@
    "ticket_url": "https://app.opendate.io/confirms/783266/web_orders/new"
   },
   {
+   "id": "j-roddy-xmas-to-the-bone-22-dec",
+   "title": "J Roddy: Xmas to the Bone",
+   "date": "2026-12-22",
+   "doors": "7:00 PM",
+   "show_time": "8:00 PM",
+   "venue": "The Camel",
+   "url": "https://www.thecamel.org/shows/j-roddy-xmas-to-the-bone-22-dec",
+   "kind": "m",
+   "age": "All Ages",
+   "address": "1621 West Broad Street, Richmond, VA, 23220, US",
+   "price_display": "$50.82",
+   "free": false,
+   "table_price": null,
+   "tiers": [
+    {
+     "name": "Early Bird",
+     "base": 40.0,
+     "fee": 10.82,
+     "total": 50.82,
+     "status": ""
+    }
+   ],
+   "ticket_url": "https://app.opendate.io/confirms/751664/web_orders/new"
+  },
+  {
    "id": "staff-picks-crack-fox-litter-this-man-may-die-27-dec",
    "title": "Crack Fox, Litter, This Man May Die",
    "date": "2026-12-27",
@@ -731,7 +699,7 @@
    "venue": "The Camel",
    "url": "https://www.thecamel.org/shows/new-year-s-eve-w-ma-am-buffie-31-dec",
    "kind": "m",
-   "age": "All Ages",
+   "age": "21+",
    "address": "1621 West Broad Street, Richmond, VA, 23220, US",
    "price_display": "$25.25",
    "free": false,
