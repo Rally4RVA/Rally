@@ -1,26 +1,9 @@
 {
- "updated": "2026-11-29T13:44:26-05:00",
+ "updated": "2026-11-30T11:25:19-05:00",
  "venues": [
   "Northside Grille"
  ],
  "events": [
-  {
-   "id": "northside-2026-11-29-nucleus-trio",
-   "title": "Nucleus Trio",
-   "date": "2026-11-29",
-   "doors": "",
-   "show_time": "",
-   "venue": "Northside Grille",
-   "url": "https://www.thenorthsidegrille.com/band-calendar",
-   "kind": "m",
-   "age": "",
-   "address": "1217 Bellevue Ave, Richmond, VA",
-   "price_display": "Free",
-   "free": true,
-   "table_price": null,
-   "tiers": [],
-   "ticket_url": "https://www.thenorthsidegrille.com/band-calendar"
-  },
   {
    "id": "northside-2026-12-01-tony-hannah-mackenzie-roark",
    "title": "Tony Hannah, Mackenzie Roark",

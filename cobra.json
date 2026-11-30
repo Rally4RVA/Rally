@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T13:40:01-05:00",
+ "updated": "2026-11-30T11:21:16-05:00",
  "venues": [
   "Cobra Cabana"
  ],
@@ -20,6 +20,23 @@
    "table_price": null,
    "tiers": [],
    "ticket_url": "https://www.eventbrite.com/e/1219-deceased-vigil-amputee-at-cobra-cabana-tickets-2005215779375"
+  },
+  {
+   "id": "cobra-2005602876192",
+   "title": "2/19/27 ONSLAUGHT!!, Profanatica & Void at Cobra Cabana",
+   "date": "2027-02-19",
+   "doors": "",
+   "show_time": "6:00 PM",
+   "venue": "Cobra Cabana",
+   "url": "https://www.eventbrite.com/e/21927-onslaught-w-profanatica-void-at-cobra-cabana-tickets-2005602876192",
+   "kind": "m",
+   "age": "",
+   "address": "901 W Marshall St, Richmond, VA",
+   "price_display": "$33.85",
+   "free": false,
+   "table_price": null,
+   "tiers": [],
+   "ticket_url": "https://www.eventbrite.com/e/21927-onslaught-w-profanatica-void-at-cobra-cabana-tickets-2005602876192"
   }
  ]
 }

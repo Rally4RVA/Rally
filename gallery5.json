@@ -1,26 +1,9 @@
 {
- "updated": "2026-11-29T13:41:02-05:00",
+ "updated": "2026-11-30T11:22:00-05:00",
  "venues": [
   "Gallery5"
  ],
  "events": [
-  {
-   "id": "gallery5-2026-11-29-hagstone-producer-mt-forever",
-   "title": "Hagstone, Producer, Mt. Forever",
-   "date": "2026-11-29",
-   "doors": "",
-   "show_time": "7:00 PM",
-   "venue": "Gallery5",
-   "url": "https://gallery5arts.org/calendar/hagstone-producer-mt-forever",
-   "kind": "m",
-   "age": "",
-   "address": "200 W Marshall St, Richmond, VA",
-   "price_display": "$14.64",
-   "free": false,
-   "table_price": null,
-   "tiers": [],
-   "ticket_url": "https://www.eventbrite.com/e/hagstone-producer-mt-forever-tickets-2004110722119"
-  },
   {
    "id": "gallery5-2026-12-01-yuletide-monsters-mask-making-workshop",
    "title": "Yuletide Monsters Mask Making Workshop",
@@ -88,6 +71,23 @@
    "table_price": null,
    "tiers": [],
    "ticket_url": "https://gallery5arts.org/calendar/first-fridays-yuletide-monsters-first-friday-kick-off-rva-krampusnacht"
+  },
+  {
+   "id": "gallery5-2026-12-05-rva-krampusnacht-holidaze-market",
+   "title": "RVA Krampusnacht Holidaze Market!",
+   "date": "2026-12-05",
+   "doors": "",
+   "show_time": "11:00 AM",
+   "venue": "Gallery5",
+   "url": "https://gallery5arts.org/calendar/rva-krampusnacht-holidaze-market-2026",
+   "kind": "o",
+   "age": "",
+   "address": "200 W Marshall St, Richmond, VA",
+   "price_display": "Free",
+   "free": true,
+   "table_price": null,
+   "tiers": [],
+   "ticket_url": "https://gallery5arts.org/calendar/rva-krampusnacht-holidaze-market-2026"
   },
   {
    "id": "gallery5-2026-12-06-rival-booking-blazoner-heeymeyer-nuke-lord-cannabyss",
@@ -209,8 +209,25 @@
    "ticket_url": "https://gallery5arts.org/calendar/dec-creative-community-happy-hour"
   },
   {
-   "id": "gallery5-2026-12-19-lovely-holiday-four",
-   "title": "Lovely Holiday Four!",
+   "id": "gallery5-2026-12-18-rare-3rd-friday-jazz-night-with-loud-zoo",
+   "title": "RARE 3RD FRIDAY: Jazz Night with Loud Zoo",
+   "date": "2026-12-18",
+   "doors": "",
+   "show_time": "7:00 PM",
+   "venue": "Gallery5",
+   "url": "https://gallery5arts.org/calendar/jazz-night-with-loud-zoo",
+   "kind": "m",
+   "age": "",
+   "address": "200 W Marshall St, Richmond, VA",
+   "price_display": "Free",
+   "free": true,
+   "table_price": null,
+   "tiers": [],
+   "ticket_url": "https://gallery5arts.org/calendar/jazz-night-with-loud-zoo"
+  },
+  {
+   "id": "gallery5-2026-12-19-lovely-holiday-four-18",
+   "title": "Lovely Holiday Four! | 18+",
    "date": "2026-12-19",
    "doors": "",
    "show_time": "8:00 PM",

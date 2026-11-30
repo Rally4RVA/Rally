@@ -1,26 +1,9 @@
 {
- "updated": "2026-11-29T13:41:25-05:00",
+ "updated": "2026-11-30T11:22:23-05:00",
  "venues": [
   "Main Line Brewery"
  ],
  "events": [
-  {
-   "id": "mainline-2026-11-29-run-forrest-run",
-   "title": "Run Forrest Run",
-   "date": "2026-11-29",
-   "doors": "",
-   "show_time": "3:00 PM",
-   "venue": "Main Line Brewery",
-   "url": "https://www.mainlinerva.com/eventsatmainline/run-forrest-run-1",
-   "kind": "m",
-   "age": "",
-   "address": "1603 Ownby Ln, Richmond, VA",
-   "price_display": "Free",
-   "free": true,
-   "table_price": null,
-   "tiers": [],
-   "ticket_url": "https://www.mainlinerva.com/eventsatmainline/run-forrest-run-1"
-  },
   {
    "id": "mainline-2026-12-04-route-64-band",
    "title": "Route 64 Band",

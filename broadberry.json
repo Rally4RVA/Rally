@@ -1,28 +1,11 @@
 {
- "updated": "2026-11-29T13:40:13-05:00",
+ "updated": "2026-11-30T11:21:28-05:00",
  "venues": [
   "Richmond Music Hall",
   "The Broadberry",
   "Virginia Credit Union Live"
  ],
  "events": [
-  {
-   "id": "bb-2026-11-29-nicole-atkins-john-gallagher-jr-and-jason-farlow-of-the-last",
-   "title": "NICOLE ATKINS, JOHN GALLAGHER JR. AND JASON FARLOW (OF THE LAST REAL CIRCUS)",
-   "date": "2026-11-29",
-   "doors": "7:00 PM",
-   "show_time": "",
-   "venue": "Richmond Music Hall",
-   "url": "https://thebroadberry.com/event/nicole-atkins-w-john-gallagher-jr-and-jason-farlow-of-the-last-real-circus/richmond-music-hall/richmond-virginia/",
-   "kind": "m",
-   "age": "",
-   "address": "",
-   "price_display": "Pricier tickets",
-   "free": false,
-   "table_price": null,
-   "tiers": [],
-   "ticket_url": "https://thebroadberry.com/event/nicole-atkins-w-john-gallagher-jr-and-jason-farlow-of-the-last-real-circus/richmond-music-hall/richmond-virginia/"
-  },
   {
    "id": "bb-2026-12-02-bit-brigade-performs-the-legend-of-zelda-castlevania-tetris-",
    "title": "BIT BRIGADE PERFORMS “THE LEGEND OF ZELDA” + “CASTLEVANIA” + “TETRIS” LIVE, SLOWLY CRUSHED",
@@ -430,6 +413,23 @@
    "table_price": null,
    "tiers": [],
    "ticket_url": "https://thebroadberry.com/event/life-on-mars-a-tribute-to-david-bowie-w-the-notorious-byrd/the-broadberry-2/richmond-virginia/"
+  },
+  {
+   "id": "bb-2027-01-11-dot-dot-curve-it-was-never-a-phase-tour-lil-reigndrop-and-sa",
+   "title": "DOT DOT CURVE: IT WAS NEVER A PHASE TOUR, LIL REIGNDROP AND SAMII SYKES B2B XDWILD",
+   "date": "2027-01-11",
+   "doors": "7:00 PM",
+   "show_time": "",
+   "venue": "Richmond Music Hall",
+   "url": "https://thebroadberry.com/event/dot-dot-curve-it-was-never-a-phase-tour-w-lil-reigndrop-and-samii-sykes-b2b-xdwild/richmond-music-hall/richmond-virginia/",
+   "kind": "m",
+   "age": "",
+   "address": "",
+   "price_display": "Pricier tickets",
+   "free": false,
+   "table_price": null,
+   "tiers": [],
+   "ticket_url": "https://thebroadberry.com/event/dot-dot-curve-it-was-never-a-phase-tour-w-lil-reigndrop-and-samii-sykes-b2b-xdwild/richmond-music-hall/richmond-virginia/"
   },
   {
    "id": "bb-2027-01-13-eddie-9v-rescheduled-date",

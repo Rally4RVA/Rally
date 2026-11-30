@@ -1,51 +1,9 @@
 {
- "updated": "2026-11-29T13:39:52-05:00",
+ "updated": "2026-11-30T11:21:07-05:00",
  "venues": [
   "The Camel"
  ],
  "events": [
-  {
-   "id": "drag-brunch-duets-29-nov",
-   "title": "Drag Brunch: Duets",
-   "date": "2026-11-29",
-   "doors": "11:00 AM",
-   "show_time": "12:00 PM",
-   "venue": "The Camel",
-   "url": "https://www.thecamel.org/shows/drag-brunch-duets-29-nov",
-   "kind": "o",
-   "age": "",
-   "address": "",
-   "price_display": "",
-   "free": false,
-   "table_price": null,
-   "tiers": [],
-   "ticket_url": "https://app.opendate.io/forms/c0596fb2-9f37-4685-bb53-4e6481ec6bed"
-  },
-  {
-   "id": "the-get-off-bowhead-green-forrest-take-by-force-29-nov",
-   "title": "Green Forest, Bowhead, Brash",
-   "date": "2026-11-29",
-   "doors": "6:00 PM",
-   "show_time": "7:00 PM",
-   "venue": "The Camel",
-   "url": "https://www.thecamel.org/shows/the-get-off-bowhead-green-forrest-take-by-force-29-nov",
-   "kind": "m",
-   "age": "All Ages",
-   "address": "1621 West Broad Street, Richmond, VA, 23220, US",
-   "price_display": "$13.22",
-   "free": false,
-   "table_price": null,
-   "tiers": [
-    {
-     "name": "General Admissions",
-     "base": 10.0,
-     "fee": 3.22,
-     "total": 13.22,
-     "status": ""
-    }
-   ],
-   "ticket_url": "https://app.opendate.io/confirms/751411/web_orders/new"
-  },
   {
    "id": "magic-the-gathering-commander-party-30-nov",
    "title": "Magic: The Gathering Commander Party",
@@ -373,6 +331,31 @@
    "ticket_url": "https://app.opendate.io/confirms/788247/web_orders/new"
   },
   {
+   "id": "queer-country-roots-night-w-johanna-wacker-acelia-lucy-nelligan-10-dec",
+   "title": "Queer Country & Roots Night w/ Johanna Wacker & Acelia, Lucy Nelligan",
+   "date": "2026-12-10",
+   "doors": "7:00 PM",
+   "show_time": "8:00 PM",
+   "venue": "The Camel",
+   "url": "https://www.thecamel.org/shows/queer-country-roots-night-w-johanna-wacker-acelia-lucy-nelligan-10-dec",
+   "kind": "m",
+   "age": "All Ages",
+   "address": "1621 West Broad Street, Richmond, VA, 23220, US",
+   "price_display": "$15.44",
+   "free": false,
+   "table_price": null,
+   "tiers": [
+    {
+     "name": "Advance (1)",
+     "base": 12.0,
+     "fee": 3.44,
+     "total": 15.44,
+     "status": ""
+    }
+   ],
+   "ticket_url": "https://app.opendate.io/confirms/730377/web_orders/new"
+  },
+  {
    "id": "blues-brews-the-goodes-11-dec",
    "title": "Blues & Brews: The Goodes",
    "date": "2026-12-11",
@@ -416,7 +399,7 @@
   },
   {
    "id": "painted-world-piranha-rama-sun-v-set-more-tba-12-dec",
-   "title": "Painted World Album Release w/ Piranha Rama, Sun V Set",
+   "title": "Painted World Album Release w/ Piranha Rama, Sun V Set, Jake The Dog",
    "date": "2026-12-12",
    "doors": "8:00 PM",
    "show_time": "9:00 PM",
@@ -589,6 +572,31 @@
    "table_price": null,
    "tiers": [],
    "ticket_url": "https://app.opendate.io/confirms/750593/web_orders/new"
+  },
+  {
+   "id": "rikki-rakki-shagwuf-prabir-19-dec",
+   "title": "Rikki Rakki, Shagwuf, Prabir",
+   "date": "2026-12-19",
+   "doors": "7:00 PM",
+   "show_time": "8:00 PM",
+   "venue": "The Camel",
+   "url": "https://www.thecamel.org/shows/rikki-rakki-shagwuf-prabir-19-dec",
+   "kind": "m",
+   "age": "All Ages",
+   "address": "1621 West Broad Street, Richmond, VA, 23220, US",
+   "price_display": "$13.22",
+   "free": false,
+   "table_price": null,
+   "tiers": [
+    {
+     "name": "Advance (1)",
+     "base": 10.0,
+     "fee": 3.22,
+     "total": 13.22,
+     "status": ""
+    }
+   ],
+   "ticket_url": "https://app.opendate.io/confirms/749864/web_orders/new"
   },
   {
    "id": "zhtml-nomillionaires-dhemo-20-dec",

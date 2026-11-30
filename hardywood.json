@@ -1,43 +1,9 @@
 {
- "updated": "2026-11-29T13:41:11-05:00",
+ "updated": "2026-11-30T11:22:09-05:00",
  "venues": [
   "Hardywood"
  ],
  "events": [
-  {
-   "id": "hardywood-2026-11-29-pints-pilates",
-   "title": "Pints & Pilates",
-   "date": "2026-11-29",
-   "doors": "",
-   "show_time": "11:00 AM",
-   "venue": "Hardywood",
-   "url": "https://www.hardywood.com/richmond-events/pints-pilates-1",
-   "kind": "o",
-   "age": "",
-   "address": "2410 Ownby Ln, Richmond, VA",
-   "price_display": "Free",
-   "free": true,
-   "table_price": null,
-   "tiers": [],
-   "ticket_url": "https://www.hardywood.com/richmond-events/pints-pilates-1"
-  },
-  {
-   "id": "hardywood-2026-11-29-live-music-drew-dunbar",
-   "title": "Drew Dunbar",
-   "date": "2026-11-29",
-   "doors": "",
-   "show_time": "2:00 PM",
-   "venue": "Hardywood",
-   "url": "https://www.hardywood.com/richmond-events/drew-dunbar-ntn2t-flea4",
-   "kind": "m",
-   "age": "",
-   "address": "2410 Ownby Ln, Richmond, VA",
-   "price_display": "Free",
-   "free": true,
-   "table_price": null,
-   "tiers": [],
-   "ticket_url": "https://www.hardywood.com/richmond-events/drew-dunbar-ntn2t-flea4"
-  },
   {
    "id": "hardywood-2026-12-01-high-five-trivia-every-tuesday",
    "title": "High Five Trivia - Every Tuesday!",
@@ -173,6 +139,23 @@
    "table_price": null,
    "tiers": [],
    "ticket_url": "https://www.hardywood.com/richmond-events/hardywood-presents-6-decades-of-the-dead-w-suggesting-rhythm-xcz9w-bydxc-9knfc-ga69d-27d73"
+  },
+  {
+   "id": "hardywood-2026-12-22-hardywood-presents-carols-and-barrels",
+   "title": "HARDYWOOD PRESENTS: Carols and Barrels",
+   "date": "2026-12-22",
+   "doors": "",
+   "show_time": "7:00 PM",
+   "venue": "Hardywood",
+   "url": "https://www.hardywood.com/richmond-events/hardywood-presents-carols-and-barrels",
+   "kind": "o",
+   "age": "",
+   "address": "2410 Ownby Ln, Richmond, VA",
+   "price_display": "Free",
+   "free": true,
+   "table_price": null,
+   "tiers": [],
+   "ticket_url": "https://www.hardywood.com/richmond-events/hardywood-presents-carols-and-barrels"
   },
   {
    "id": "hardywood-2026-12-22-high-five-trivia-every-tuesday",
