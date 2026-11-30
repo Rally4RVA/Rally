@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T11:24:12-05:00",
+ "updated": "2026-11-30T18:19:49-05:00",
  "venues": [
   "Révéler"
  ],
@@ -464,6 +464,23 @@
    "ticket_url": "https://buytickets.at/reveler/2547644"
   },
   {
+   "id": "reveler-2026-12-26-plunky-oneness-of-juju-9-30-pm",
+   "title": "Plunky & Oneness Of Juju",
+   "date": "2026-12-26",
+   "doors": "",
+   "show_time": "9:30 PM",
+   "venue": "Révéler",
+   "url": "https://www.revelerexperiences.com/event/plunky-oneness-of-juju-122026",
+   "kind": "m",
+   "age": "",
+   "address": "3108 W Cary St, Richmond, VA",
+   "price_display": "$35",
+   "free": false,
+   "table_price": null,
+   "tiers": [],
+   "ticket_url": "https://buytickets.at/reveler/2561713"
+  },
+  {
    "id": "reveler-2026-12-27-junior-senior-",
    "title": "Junior Senior",
    "date": "2026-12-27",
@@ -496,6 +513,23 @@
    "table_price": null,
    "tiers": [],
    "ticket_url": "https://buytickets.at/reveler/2554888"
+  },
+  {
+   "id": "reveler-2026-12-29-martha-spencer-the-wonderland-country-band-7-00-pm",
+   "title": "Martha Spencer & The Wonderland Country Band",
+   "date": "2026-12-29",
+   "doors": "",
+   "show_time": "7:00 PM",
+   "venue": "Révéler",
+   "url": "https://www.revelerexperiences.com/event/martha-spencer-the-wonderland-country-band-12292026",
+   "kind": "m",
+   "age": "",
+   "address": "3108 W Cary St, Richmond, VA",
+   "price_display": "$20",
+   "free": false,
+   "table_price": null,
+   "tiers": [],
+   "ticket_url": "https://buytickets.at/reveler/2561645"
   },
   {
    "id": "reveler-2026-12-30-funk-soul-party-a-jam-session-featuring-therochelle-sign-o-t-8-00-pm",

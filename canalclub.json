@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T11:25:11-05:00",
+ "updated": "2026-11-30T18:20:50-05:00",
  "venues": [
   "The Canal Club"
  ],
@@ -292,6 +292,23 @@
    "table_price": null,
    "tiers": [],
    "ticket_url": "https://www.tixr.com/groups/thecanalclub/events/narrow-head-214856"
+  },
+  {
+   "id": "canalclub-2027-03-21-melrose-avenue-nate-vickers-bailey-spinn-v-mpp",
+   "title": "MELROSE AVENUE, Nate Vickers, Bailey Spinn, vämpp",
+   "date": "2027-03-21",
+   "doors": "6:00 PM",
+   "show_time": "7:00 PM",
+   "venue": "The Canal Club",
+   "url": "https://www.tixr.com/groups/thecanalclub/events/melrose-avenue-215697",
+   "kind": "m",
+   "age": "",
+   "address": "Richmond, VA",
+   "price_display": "",
+   "free": false,
+   "table_price": null,
+   "tiers": [],
+   "ticket_url": "https://www.tixr.com/groups/thecanalclub/events/melrose-avenue-215697"
   },
   {
    "id": "canalclub-2027-03-26-slow-crush-seahaven-grivo",

@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T11:26:46-05:00",
+ "updated": "2026-11-30T18:22:26-05:00",
  "venues": [
   "The Camel",
   "Cobra Cabana",
@@ -31,21 +31,13 @@
    "venue": "The Camel",
    "url": "https://www.thecamel.org/shows/magic-the-gathering-commander-party-30-nov",
    "kind": "m",
-   "age": "All Ages",
-   "address": "1621 West Broad Street, Richmond, VA, 23220, US",
-   "price_display": "$10.12",
+   "age": "",
+   "address": "",
+   "price_display": "",
    "free": false,
    "table_price": null,
-   "tiers": [
-    {
-     "name": "Event Entry",
-     "base": 7.0,
-     "fee": 3.12,
-     "total": 10.12,
-     "status": ""
-    }
-   ],
-   "ticket_url": "https://app.opendate.io/confirms/747444/web_orders/new"
+   "tiers": [],
+   "ticket_url": "https://app.opendate.io/forms/c0596fb2-9f37-4685-bb53-4e6481ec6bed"
   },
   {
    "id": "reveler-2026-11-30-fatback-the-music-of-new-orleans-7-00-pm",
@@ -401,6 +393,23 @@
    "table_price": null,
    "tiers": [],
    "ticket_url": "https://www.thenorthsidegrille.com/band-calendar"
+  },
+  {
+   "id": "literary-open-mic-03-dec",
+   "title": "Literary Open Mic",
+   "date": "2026-12-03",
+   "doors": "5:00 PM",
+   "show_time": "5:30 PM",
+   "venue": "The Camel",
+   "url": "https://www.thecamel.org/shows/literary-open-mic-03-dec",
+   "kind": "m",
+   "age": "All Ages",
+   "address": "1621 West Broad Street, Richmond, VA, 23220, US",
+   "price_display": "",
+   "free": false,
+   "table_price": null,
+   "tiers": [],
+   "ticket_url": "https://app.opendate.io/confirms/806090/web_orders/new"
   },
   {
    "id": "hardywood-2026-12-03-holiday-wreath-making",
@@ -2515,7 +2524,15 @@
    "price_display": "Free · $15 tables",
    "free": true,
    "table_price": 15.0,
-   "tiers": [],
+   "tiers": [
+    {
+     "name": "Seats up to 4",
+     "base": 18.54,
+     "fee": 0.0,
+     "total": 18.54,
+     "status": ""
+    }
+   ],
    "ticket_url": "https://app.opendate.io/confirms/806095/web_orders/new"
   },
   {
@@ -3146,6 +3163,23 @@
    "ticket_url": "https://www.thenorthsidegrille.com/band-calendar"
   },
   {
+   "id": "reveler-2026-12-26-plunky-oneness-of-juju-9-30-pm",
+   "title": "Plunky & Oneness Of Juju",
+   "date": "2026-12-26",
+   "doors": "",
+   "show_time": "9:30 PM",
+   "venue": "Révéler",
+   "url": "https://www.revelerexperiences.com/event/plunky-oneness-of-juju-122026",
+   "kind": "m",
+   "age": "",
+   "address": "3108 W Cary St, Richmond, VA",
+   "price_display": "$35",
+   "free": false,
+   "table_price": null,
+   "tiers": [],
+   "ticket_url": "https://buytickets.at/reveler/2561713"
+  },
+  {
    "id": "gettight-2026-12-26-salsasoul-with-dj-rattan-10-00-pm",
    "title": "SALSASOUL WITH DJ RATTAN",
    "date": "2026-12-26",
@@ -3195,6 +3229,31 @@
    "table_price": null,
    "tiers": [],
    "ticket_url": "https://www.thenorthsidegrille.com/band-calendar"
+  },
+  {
+   "id": "drag-brunch-sleigh-what-27-dec",
+   "title": "Drag Brunch: Sleigh What?",
+   "date": "2026-12-27",
+   "doors": "11:00 AM",
+   "show_time": "12:00 PM",
+   "venue": "The Camel",
+   "url": "https://www.thecamel.org/shows/drag-brunch-sleigh-what-27-dec",
+   "kind": "o",
+   "age": "18+",
+   "address": "1621 West Broad Street, Richmond, VA, 23220, US",
+   "price_display": "$13.22",
+   "free": false,
+   "table_price": null,
+   "tiers": [
+    {
+     "name": "General Admissions",
+     "base": 10.0,
+     "fee": 3.22,
+     "total": 13.22,
+     "status": ""
+    }
+   ],
+   "ticket_url": "https://app.opendate.io/confirms/731217/web_orders/new"
   },
   {
    "id": "staff-picks-crack-fox-litter-this-man-may-die-27-dec",
@@ -3288,6 +3347,23 @@
    "table_price": null,
    "tiers": [],
    "ticket_url": "https://www.hardywood.com/richmond-events/ap4rdll4634ayfn-36n7g-tmc58-y4t5y-7bn9a-xdw8g-cwb7j-elbwk-mhyr7-3xzwm-5sy7k-bkr3j-gxaez-59mn2-khdap-7mg2w-bl4jj-hdznl-gpt2a-aak9z-7c3y7-pzltz-el58y-gejxg-jl9cw-rcp5a"
+  },
+  {
+   "id": "reveler-2026-12-29-martha-spencer-the-wonderland-country-band-7-00-pm",
+   "title": "Martha Spencer & The Wonderland Country Band",
+   "date": "2026-12-29",
+   "doors": "",
+   "show_time": "7:00 PM",
+   "venue": "Révéler",
+   "url": "https://www.revelerexperiences.com/event/martha-spencer-the-wonderland-country-band-12292026",
+   "kind": "m",
+   "age": "",
+   "address": "3108 W Cary St, Richmond, VA",
+   "price_display": "$20",
+   "free": false,
+   "table_price": null,
+   "tiers": [],
+   "ticket_url": "https://buytickets.at/reveler/2561645"
   },
   {
    "id": "brambly-2026-12-30-wine-down-wednesdays",
@@ -4280,28 +4356,13 @@
    "venue": "The Camel",
    "url": "https://www.thecamel.org/shows/the-steppers-creek-mill-grass-co-coastal-plain-10-feb",
    "kind": "m",
-   "age": "All Ages",
-   "address": "1621 West Broad Street, Richmond, VA, 23220, US",
-   "price_display": "$13.22 adv · $18.54 door",
+   "age": "",
+   "address": "",
+   "price_display": "",
    "free": false,
    "table_price": null,
-   "tiers": [
-    {
-     "name": "Day Of Show",
-     "base": 15.0,
-     "fee": 3.54,
-     "total": 18.54,
-     "status": "Sales start February 10, 2027"
-    },
-    {
-     "name": "Advance (1)",
-     "base": 10.0,
-     "fee": 3.22,
-     "total": 13.22,
-     "status": ""
-    }
-   ],
-   "ticket_url": "https://app.opendate.io/confirms/801520/web_orders/new"
+   "tiers": [],
+   "ticket_url": "https://app.opendate.io/forms/c0596fb2-9f37-4685-bb53-4e6481ec6bed"
   },
   {
    "id": "canalclub-2027-02-11-adelitas-way-magdalene-rose-scarhaven",
@@ -4448,25 +4509,10 @@
    "kind": "m",
    "age": "All Ages",
    "address": "1621 West Broad Street, Richmond, VA, 23220, US",
-   "price_display": "$25.25 adv · $37.39 door",
+   "price_display": "",
    "free": false,
    "table_price": null,
-   "tiers": [
-    {
-     "name": "Day Of Show",
-     "base": 30.0,
-     "fee": 7.39,
-     "total": 37.39,
-     "status": "Sales start February 22, 2027"
-    },
-    {
-     "name": "Advance (1)",
-     "base": 20.0,
-     "fee": 5.25,
-     "total": 25.25,
-     "status": ""
-    }
-   ],
+   "tiers": [],
    "ticket_url": "https://app.opendate.io/confirms/804378/web_orders/new"
   },
   {
@@ -4755,6 +4801,23 @@
    "ticket_url": "https://thebroadberry.com/event/comehelpglo-whos-whybie-tour-w-shlumpy-and-comehelpmae-moved-to-the-broadberry/the-broadberry-2/richmond-virginia/"
   },
   {
+   "id": "canalclub-2027-03-21-melrose-avenue-nate-vickers-bailey-spinn-v-mpp",
+   "title": "MELROSE AVENUE, Nate Vickers, Bailey Spinn, vämpp",
+   "date": "2027-03-21",
+   "doors": "6:00 PM",
+   "show_time": "7:00 PM",
+   "venue": "The Canal Club",
+   "url": "https://www.tixr.com/groups/thecanalclub/events/melrose-avenue-215697",
+   "kind": "m",
+   "age": "",
+   "address": "Richmond, VA",
+   "price_display": "",
+   "free": false,
+   "table_price": null,
+   "tiers": [],
+   "ticket_url": "https://www.tixr.com/groups/thecanalclub/events/melrose-avenue-215697"
+  },
+  {
    "id": "dug-w-nat-myers-23-mar",
    "title": "DUG w/ TBA support",
    "date": "2027-03-23",
@@ -4974,7 +5037,7 @@
    "url": "https://www.thecamel.org/shows/beers-and-banjos-garden-variety-string-band-16-apr",
    "kind": "m",
    "age": "",
-   "address": "1621 West Broad Street, Richmond, VA, 23220, US",
+   "address": "",
    "price_display": "Free · $15 tables",
    "free": true,
    "table_price": 15.0,

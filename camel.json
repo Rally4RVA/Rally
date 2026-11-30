@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T11:21:07-05:00",
+ "updated": "2026-11-30T18:16:35-05:00",
  "venues": [
   "The Camel"
  ],
@@ -13,21 +13,13 @@
    "venue": "The Camel",
    "url": "https://www.thecamel.org/shows/magic-the-gathering-commander-party-30-nov",
    "kind": "m",
-   "age": "All Ages",
-   "address": "1621 West Broad Street, Richmond, VA, 23220, US",
-   "price_display": "$10.12",
+   "age": "",
+   "address": "",
+   "price_display": "",
    "free": false,
    "table_price": null,
-   "tiers": [
-    {
-     "name": "Event Entry",
-     "base": 7.0,
-     "fee": 3.12,
-     "total": 10.12,
-     "status": ""
-    }
-   ],
-   "ticket_url": "https://app.opendate.io/confirms/747444/web_orders/new"
+   "tiers": [],
+   "ticket_url": "https://app.opendate.io/forms/c0596fb2-9f37-4685-bb53-4e6481ec6bed"
   },
   {
    "id": "the-bachelor-boys-wedding-band-showcase-01-dec",
@@ -95,6 +87,23 @@
     }
    ],
    "ticket_url": "https://app.opendate.io/confirms/788249/web_orders/new"
+  },
+  {
+   "id": "literary-open-mic-03-dec",
+   "title": "Literary Open Mic",
+   "date": "2026-12-03",
+   "doors": "5:00 PM",
+   "show_time": "5:30 PM",
+   "venue": "The Camel",
+   "url": "https://www.thecamel.org/shows/literary-open-mic-03-dec",
+   "kind": "m",
+   "age": "All Ages",
+   "address": "1621 West Broad Street, Richmond, VA, 23220, US",
+   "price_display": "",
+   "free": false,
+   "table_price": null,
+   "tiers": [],
+   "ticket_url": "https://app.opendate.io/confirms/806090/web_orders/new"
   },
   {
    "id": "benefit-show-for-john-dietz-feat-dilemmas-saint-frances-dawning-03-dec",
@@ -553,7 +562,15 @@
    "price_display": "Free · $15 tables",
    "free": true,
    "table_price": 15.0,
-   "tiers": [],
+   "tiers": [
+    {
+     "name": "Seats up to 4",
+     "base": 18.54,
+     "fee": 0.0,
+     "total": 18.54,
+     "status": ""
+    }
+   ],
    "ticket_url": "https://app.opendate.io/confirms/806095/web_orders/new"
   },
   {
@@ -672,6 +689,31 @@
     }
    ],
    "ticket_url": "https://app.opendate.io/confirms/751664/web_orders/new"
+  },
+  {
+   "id": "drag-brunch-sleigh-what-27-dec",
+   "title": "Drag Brunch: Sleigh What?",
+   "date": "2026-12-27",
+   "doors": "11:00 AM",
+   "show_time": "12:00 PM",
+   "venue": "The Camel",
+   "url": "https://www.thecamel.org/shows/drag-brunch-sleigh-what-27-dec",
+   "kind": "o",
+   "age": "18+",
+   "address": "1621 West Broad Street, Richmond, VA, 23220, US",
+   "price_display": "$13.22",
+   "free": false,
+   "table_price": null,
+   "tiers": [
+    {
+     "name": "General Admissions",
+     "base": 10.0,
+     "fee": 3.22,
+     "total": 13.22,
+     "status": ""
+    }
+   ],
+   "ticket_url": "https://app.opendate.io/confirms/731217/web_orders/new"
   },
   {
    "id": "staff-picks-crack-fox-litter-this-man-may-die-27-dec",
@@ -806,28 +848,13 @@
    "venue": "The Camel",
    "url": "https://www.thecamel.org/shows/the-steppers-creek-mill-grass-co-coastal-plain-10-feb",
    "kind": "m",
-   "age": "All Ages",
-   "address": "1621 West Broad Street, Richmond, VA, 23220, US",
-   "price_display": "$13.22 adv · $18.54 door",
+   "age": "",
+   "address": "",
+   "price_display": "",
    "free": false,
    "table_price": null,
-   "tiers": [
-    {
-     "name": "Day Of Show",
-     "base": 15.0,
-     "fee": 3.54,
-     "total": 18.54,
-     "status": "Sales start February 10, 2027"
-    },
-    {
-     "name": "Advance (1)",
-     "base": 10.0,
-     "fee": 3.22,
-     "total": 13.22,
-     "status": ""
-    }
-   ],
-   "ticket_url": "https://app.opendate.io/confirms/801520/web_orders/new"
+   "tiers": [],
+   "ticket_url": "https://app.opendate.io/forms/c0596fb2-9f37-4685-bb53-4e6481ec6bed"
   },
   {
    "id": "beers-and-banjos-garden-variety-string-band-19-feb",
@@ -889,25 +916,10 @@
    "kind": "m",
    "age": "All Ages",
    "address": "1621 West Broad Street, Richmond, VA, 23220, US",
-   "price_display": "$25.25 adv · $37.39 door",
+   "price_display": "",
    "free": false,
    "table_price": null,
-   "tiers": [
-    {
-     "name": "Day Of Show",
-     "base": 30.0,
-     "fee": 7.39,
-     "total": 37.39,
-     "status": "Sales start February 22, 2027"
-    },
-    {
-     "name": "Advance (1)",
-     "base": 20.0,
-     "fee": 5.25,
-     "total": 25.25,
-     "status": ""
-    }
-   ],
+   "tiers": [],
    "ticket_url": "https://app.opendate.io/confirms/804378/web_orders/new"
   },
   {
@@ -1041,7 +1053,7 @@
    "url": "https://www.thecamel.org/shows/beers-and-banjos-garden-variety-string-band-16-apr",
    "kind": "m",
    "age": "",
-   "address": "1621 West Broad Street, Richmond, VA, 23220, US",
+   "address": "",
    "price_display": "Free · $15 tables",
    "free": true,
    "table_price": 15.0,
