@@ -1,26 +1,9 @@
 {
- "updated": "2026-11-30T18:19:49-05:00",
+ "updated": "2026-12-01T18:32:54-05:00",
  "venues": [
   "Révéler"
  ],
  "events": [
-  {
-   "id": "reveler-2026-11-30-fatback-the-music-of-new-orleans-7-00-pm",
-   "title": "Fatback: The Music Of New Orleans",
-   "date": "2026-11-30",
-   "doors": "",
-   "show_time": "7:00 PM",
-   "venue": "Révéler",
-   "url": "https://www.revelerexperiences.com/event/fatback-the-music-of-new-orleans-11302026",
-   "kind": "m",
-   "age": "",
-   "address": "3108 W Cary St, Richmond, VA",
-   "price_display": "$15",
-   "free": false,
-   "table_price": null,
-   "tiers": [],
-   "ticket_url": "https://buytickets.at/reveler/2514101"
-  },
   {
    "id": "reveler-2026-12-01-ivy-quincy-harmon-7-00-pm",
    "title": "Ivy + Quincy Harmon",
@@ -66,7 +49,7 @@
    "kind": "m",
    "age": "",
    "address": "3108 W Cary St, Richmond, VA",
-   "price_display": "$20",
+   "price_display": "Sold out",
    "free": false,
    "table_price": null,
    "tiers": [],

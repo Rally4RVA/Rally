@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T18:22:26-05:00",
+ "updated": "2026-12-01T18:35:42-05:00",
  "venues": [
   "The Camel",
   "Cobra Cabana",
@@ -14,6 +14,7 @@
   "Cobra Cabana",
   "Odin's Underground",
   "The Beehive",
+  "Tommy's House",
   "Main Line Brewery",
   "Révéler",
   "The Canal Club",
@@ -22,40 +23,6 @@
   "Bottoms Up Pizza"
  ],
  "events": [
-  {
-   "id": "magic-the-gathering-commander-party-30-nov",
-   "title": "Magic: The Gathering Commander Party",
-   "date": "2026-11-30",
-   "doors": "5:00 PM",
-   "show_time": "6:00 PM",
-   "venue": "The Camel",
-   "url": "https://www.thecamel.org/shows/magic-the-gathering-commander-party-30-nov",
-   "kind": "m",
-   "age": "",
-   "address": "",
-   "price_display": "",
-   "free": false,
-   "table_price": null,
-   "tiers": [],
-   "ticket_url": "https://app.opendate.io/forms/c0596fb2-9f37-4685-bb53-4e6481ec6bed"
-  },
-  {
-   "id": "reveler-2026-11-30-fatback-the-music-of-new-orleans-7-00-pm",
-   "title": "Fatback: The Music Of New Orleans",
-   "date": "2026-11-30",
-   "doors": "",
-   "show_time": "7:00 PM",
-   "venue": "Révéler",
-   "url": "https://www.revelerexperiences.com/event/fatback-the-music-of-new-orleans-11302026",
-   "kind": "m",
-   "age": "",
-   "address": "3108 W Cary St, Richmond, VA",
-   "price_display": "$15",
-   "free": false,
-   "table_price": null,
-   "tiers": [],
-   "ticket_url": "https://buytickets.at/reveler/2514101"
-  },
   {
    "id": "northside-2026-12-01-tony-hannah-mackenzie-roark",
    "title": "Tony Hannah, Mackenzie Roark",
@@ -169,15 +136,15 @@
    "kind": "m",
    "age": "18+",
    "address": "2905 Patterson Ave, Richmond, VA",
-   "price_display": "$16",
+   "price_display": "$19",
    "free": false,
    "table_price": null,
    "tiers": [
     {
-     "name": "General Admission",
-     "base": 12.0,
+     "name": "General Admission - DOS",
+     "base": 15.0,
      "fee": 4.0,
-     "total": 16.0,
+     "total": 19.0,
      "status": ""
     }
    ],
@@ -224,6 +191,23 @@
     }
    ],
    "ticket_url": "https://app.opendate.io/confirms/783566/web_orders/new"
+  },
+  {
+   "id": "manual-sub-4cbe3df2",
+   "title": "Dj Tommy",
+   "date": "2026-12-01",
+   "doors": "10:00 PM",
+   "show_time": "11:00 PM",
+   "venue": "Tommy's House",
+   "url": "https://open.spotify.com/artist/1hAqsK7pYf51ACn2OUmqlu/discography",
+   "kind": "m",
+   "age": "21+",
+   "address": "",
+   "price_display": "FREE",
+   "free": true,
+   "table_price": null,
+   "tiers": [],
+   "ticket_url": "https://open.spotify.com/artist/1hAqsK7pYf51ACn2OUmqlu/discography"
   },
   {
    "id": "northside-2026-12-02-ramona-martinez",
@@ -498,7 +482,7 @@
    "kind": "m",
    "age": "",
    "address": "3108 W Cary St, Richmond, VA",
-   "price_display": "$20",
+   "price_display": "Sold out",
    "free": false,
    "table_price": null,
    "tiers": [],
@@ -1030,13 +1014,13 @@
    "ticket_url": "https://buytickets.at/reveler/2466376"
   },
   {
-   "id": "gallery5-2026-12-06-rival-booking-blazoner-heeymeyer-nuke-lord-cannabyss",
-   "title": "RIVAL BOOKING: Blazoner, Heeymeyer, Nuke Lord, Cannabyss",
+   "id": "gallery5-2026-12-06-rival-booking-blazoner-heemeyer-nuke-lord-cannabyss",
+   "title": "RIVAL BOOKING: Blazoner, Heemeyer, Nuke Lord, Cannabyss",
    "date": "2026-12-06",
    "doors": "",
    "show_time": "6:00 PM",
    "venue": "Gallery5",
-   "url": "https://gallery5arts.org/calendar/rival-booking-blazoner-heeymeyer-nuke-lord-cannabyss",
+   "url": "https://gallery5arts.org/calendar/rival-booking-blazoner-heemeyer-nuke-lord-cannabyss",
    "kind": "m",
    "age": "",
    "address": "200 W Marshall St, Richmond, VA",
@@ -1044,7 +1028,7 @@
    "free": false,
    "table_price": null,
    "tiers": [],
-   "ticket_url": "https://gallery5arts.org/calendar/rival-booking-blazoner-heeymeyer-nuke-lord-cannabyss"
+   "ticket_url": "https://gallery5arts.org/calendar/rival-booking-blazoner-heemeyer-nuke-lord-cannabyss"
   },
   {
    "id": "reveler-2026-12-06-jazz-workshop-a-jam-session-with-mike-hawkins-dr-weldon-hill-7-00-pm",
@@ -1568,7 +1552,22 @@
    "price_display": "Free · $15 tables",
    "free": true,
    "table_price": 15.0,
-   "tiers": [],
+   "tiers": [
+    {
+     "name": "Seats up to 4",
+     "base": 18.54,
+     "fee": 0.0,
+     "total": 18.54,
+     "status": ""
+    },
+    {
+     "name": "Seats up to 5",
+     "base": 18.54,
+     "fee": 0.0,
+     "total": 18.54,
+     "status": ""
+    }
+   ],
    "ticket_url": "https://app.opendate.io/confirms/806091/web_orders/new"
   },
   {
@@ -1886,7 +1885,7 @@
   },
   {
    "id": "painted-world-piranha-rama-sun-v-set-more-tba-12-dec",
-   "title": "Painted World Album Release w/ Piranha Rama, Sun V Set, Jake The Dog",
+   "title": "Painted World Album Release w/ Jake The Dog, Piranha Rama, Sun V Set",
    "date": "2026-12-12",
    "doors": "8:00 PM",
    "show_time": "9:00 PM",
@@ -2103,6 +2102,31 @@
    "table_price": null,
    "tiers": [],
    "ticket_url": "https://buytickets.at/reveler/2546490"
+  },
+  {
+   "id": "morpha-too-dilemmas-sheetrock-another-focus-14-dec",
+   "title": "Morpha Too, Dilemmas, Sheetrock, Another Focus",
+   "date": "2026-12-14",
+   "doors": "7:00 PM",
+   "show_time": "8:00 PM",
+   "venue": "The Camel",
+   "url": "https://www.thecamel.org/shows/morpha-too-dilemmas-sheetrock-another-focus-14-dec",
+   "kind": "m",
+   "age": "All Ages",
+   "address": "1621 West Broad Street, Richmond, VA, 23220, US",
+   "price_display": "$13.22",
+   "free": false,
+   "table_price": null,
+   "tiers": [
+    {
+     "name": "Advance (1)",
+     "base": 10.0,
+     "fee": 3.22,
+     "total": 13.22,
+     "status": ""
+    }
+   ],
+   "ticket_url": "https://app.opendate.io/confirms/798083/web_orders/new"
   },
   {
    "id": "bandito-2026-12-14-magic-tuber-stringband-crazy-doberman-molasses-industries",
@@ -2350,23 +2374,6 @@
    "ticket_url": "https://www.thenorthsidegrille.com/band-calendar"
   },
   {
-   "id": "literary-open-mic-night-at-the-camel-17-dec",
-   "title": "Literary Open Mic Night at The Camel",
-   "date": "2026-12-17",
-   "doors": "5:00 PM",
-   "show_time": "5:30 PM",
-   "venue": "The Camel",
-   "url": "https://www.thecamel.org/shows/literary-open-mic-night-at-the-camel-17-dec",
-   "kind": "m",
-   "age": "All Ages",
-   "address": "1621 West Broad Street, Richmond, VA, 23220, US",
-   "price_display": "",
-   "free": false,
-   "table_price": null,
-   "tiers": [],
-   "ticket_url": "https://app.opendate.io/confirms/736419/web_orders/new"
-  },
-  {
    "id": "hardywood-2026-12-17-hardywood-presents-6-decades-of-the-dead-w-suggesting-rhythm",
    "title": "Hardywood Presents -- 6 Decades Of The Dead, Suggesting Rhythm",
    "date": "2026-12-17",
@@ -2524,15 +2531,7 @@
    "price_display": "Free · $15 tables",
    "free": true,
    "table_price": 15.0,
-   "tiers": [
-    {
-     "name": "Seats up to 4",
-     "base": 18.54,
-     "fee": 0.0,
-     "total": 18.54,
-     "status": ""
-    }
-   ],
+   "tiers": [],
    "ticket_url": "https://app.opendate.io/confirms/806095/web_orders/new"
   },
   {
@@ -3813,6 +3812,23 @@
    "ticket_url": "https://app.opendate.io/e/division-of-mind-special-move-outta-pocket-brawler-unit-january-13-2027-798798"
   },
   {
+   "id": "canalclub-2027-01-15-house-of-heavy",
+   "title": "HOUSE OF HEAVY",
+   "date": "2027-01-15",
+   "doors": "8:00 PM",
+   "show_time": "8:30 PM",
+   "venue": "The Canal Club",
+   "url": "https://www.tixr.com/groups/thecanalclub/events/house-of-heavy-216966",
+   "kind": "m",
+   "age": "",
+   "address": "Richmond, VA",
+   "price_display": "",
+   "free": false,
+   "table_price": null,
+   "tiers": [],
+   "ticket_url": "https://www.tixr.com/groups/thecanalclub/events/house-of-heavy-216966"
+  },
+  {
    "id": "bb-2027-01-15-house-party-18",
    "title": "HOUSE PARTY (18+)",
    "date": "2027-01-15",
@@ -4178,6 +4194,31 @@
    "ticket_url": "https://thebroadberry.com/event/hot-in-herre-2000s-dance-party-18-2/the-broadberry-2/richmond-virginia/"
   },
   {
+   "id": "spiral-drifters-rival-martyr-driftw00d-ataraxia-31-jan",
+   "title": "Spiral Drifters, Rival Martyr, Driftw00d, Ataraxia",
+   "date": "2027-01-31",
+   "doors": "6:00 PM",
+   "show_time": "7:00 PM",
+   "venue": "The Camel",
+   "url": "https://www.thecamel.org/shows/spiral-drifters-rival-martyr-driftw00d-ataraxia-31-jan",
+   "kind": "m",
+   "age": "All Ages",
+   "address": "1621 West Broad Street, Richmond, VA, 23220, US",
+   "price_display": "$13.22",
+   "free": false,
+   "table_price": null,
+   "tiers": [
+    {
+     "name": "General Admissions",
+     "base": 10.0,
+     "fee": 3.22,
+     "total": 13.22,
+     "status": ""
+    }
+   ],
+   "ticket_url": "https://app.opendate.io/confirms/805549/web_orders/new"
+  },
+  {
    "id": "bb-2027-01-31-crooked-fingers-swet-deth-dignity-and-shame-tour-julia-barfi",
    "title": "CROOKED FINGERS: SWET DETH, DIGNITY AND SHAME TOUR, JULIA BARFIELD",
    "date": "2027-01-31",
@@ -4261,6 +4302,23 @@
    "table_price": null,
    "tiers": [],
    "ticket_url": "https://shotgun.live/en/events/planet-had2-rsun-rhythm-city-collective"
+  },
+  {
+   "id": "canalclub-2027-02-05-electric-feels-indie-rock-electronic-dance-party",
+   "title": "ELECTRIC FEELS: INDIE ROCK + ELECTRONIC DANCE PARTY",
+   "date": "2027-02-05",
+   "doors": "9:00 PM",
+   "show_time": "9:30 PM",
+   "venue": "The Canal Club",
+   "url": "https://www.tixr.com/groups/thecanalclub/events/electric-feels-indie-rock-electronic-dance-party-216635",
+   "kind": "m",
+   "age": "",
+   "address": "Richmond, VA",
+   "price_display": "",
+   "free": false,
+   "table_price": null,
+   "tiers": [],
+   "ticket_url": "https://www.tixr.com/groups/thecanalclub/events/electric-feels-indie-rock-electronic-dance-party-216635"
   },
   {
    "id": "canalclub-2027-02-06-badgerfest-27-gone-cold-catharsis-inurvah-to-be-a-king-in-me",
@@ -4356,13 +4414,28 @@
    "venue": "The Camel",
    "url": "https://www.thecamel.org/shows/the-steppers-creek-mill-grass-co-coastal-plain-10-feb",
    "kind": "m",
-   "age": "",
-   "address": "",
-   "price_display": "",
+   "age": "All Ages",
+   "address": "1621 West Broad Street, Richmond, VA, 23220, US",
+   "price_display": "$13.22 adv · $18.54 door",
    "free": false,
    "table_price": null,
-   "tiers": [],
-   "ticket_url": "https://app.opendate.io/forms/c0596fb2-9f37-4685-bb53-4e6481ec6bed"
+   "tiers": [
+    {
+     "name": "Day Of Show",
+     "base": 15.0,
+     "fee": 3.54,
+     "total": 18.54,
+     "status": "Sales start February 10, 2027"
+    },
+    {
+     "name": "Advance (1)",
+     "base": 10.0,
+     "fee": 3.22,
+     "total": 13.22,
+     "status": ""
+    }
+   ],
+   "ticket_url": "https://app.opendate.io/confirms/801520/web_orders/new"
   },
   {
    "id": "canalclub-2027-02-11-adelitas-way-magdalene-rose-scarhaven",
@@ -4412,7 +4485,15 @@
    "price_display": "Free · $15 tables",
    "free": true,
    "table_price": 15.0,
-   "tiers": [],
+   "tiers": [
+    {
+     "name": "Seats up to 4",
+     "base": 18.54,
+     "fee": 0.0,
+     "total": 18.54,
+     "status": ""
+    }
+   ],
    "ticket_url": "https://app.opendate.io/confirms/750098/web_orders/new"
   },
   {
@@ -4450,6 +4531,23 @@
    "ticket_url": "https://thebroadberry.com/event/raynes/richmond-music-hall/richmond-virginia/"
   },
   {
+   "id": "bb-2027-02-19-full-moon-fever-a-tom-petty-tribute-siam-soul",
+   "title": "FULL MOON FEVER: A TOM PETTY TRIBUTE, SIAM SOUL",
+   "date": "2027-02-19",
+   "doors": "7:00 PM",
+   "show_time": "",
+   "venue": "The Broadberry",
+   "url": "https://thebroadberry.com/event/full-moon-fever-a-tom-petty-tribute-w-siam-soul/the-broadberry-2/richmond-virginia/",
+   "kind": "m",
+   "age": "",
+   "address": "",
+   "price_display": "Pricier tickets",
+   "free": false,
+   "table_price": null,
+   "tiers": [],
+   "ticket_url": "https://thebroadberry.com/event/full-moon-fever-a-tom-petty-tribute-w-siam-soul/the-broadberry-2/richmond-virginia/"
+  },
+  {
    "id": "caiola-thomas-lavine-19-feb",
    "title": "Caiola & Thomas LaVine",
    "date": "2027-02-19",
@@ -4482,6 +4580,23 @@
    "ticket_url": "https://app.opendate.io/confirms/730735/web_orders/new"
   },
   {
+   "id": "bb-2027-02-20-after-dark-rva-presents-dark-fantasy-ball-a-morbid-masquerad",
+   "title": "After Dark RVA Presents DARK FANTASY BALL: A MORBID MASQUERADE (21+)",
+   "date": "2027-02-20",
+   "doors": "8:00 PM",
+   "show_time": "",
+   "venue": "The Broadberry",
+   "url": "https://thebroadberry.com/event/dark-fantasy-ball-a-morbid-masquerade-21/the-broadberry-2/richmond-virginia/",
+   "kind": "m",
+   "age": "21+",
+   "address": "",
+   "price_display": "Pricier tickets",
+   "free": false,
+   "table_price": null,
+   "tiers": [],
+   "ticket_url": "https://thebroadberry.com/event/dark-fantasy-ball-a-morbid-masquerade-21/the-broadberry-2/richmond-virginia/"
+  },
+  {
    "id": "canalclub-2027-02-22-haywire-dark-thoughts-gvllow",
    "title": "HAYWIRE, Dark Thoughts, Gvllow",
    "date": "2027-02-22",
@@ -4509,10 +4624,25 @@
    "kind": "m",
    "age": "All Ages",
    "address": "1621 West Broad Street, Richmond, VA, 23220, US",
-   "price_display": "",
+   "price_display": "$25.25 adv · $37.39 door",
    "free": false,
    "table_price": null,
-   "tiers": [],
+   "tiers": [
+    {
+     "name": "Day Of Show",
+     "base": 30.0,
+     "fee": 7.39,
+     "total": 37.39,
+     "status": "Sales start February 22, 2027"
+    },
+    {
+     "name": "Advance (1)",
+     "base": 20.0,
+     "fee": 5.25,
+     "total": 25.25,
+     "status": ""
+    }
+   ],
    "ticket_url": "https://app.opendate.io/confirms/804378/web_orders/new"
   },
   {
@@ -4697,6 +4827,23 @@
     }
    ],
    "ticket_url": "https://app.opendate.io/confirms/746797/web_orders/new"
+  },
+  {
+   "id": "canalclub-2027-03-08-rev3rent-mauled-destroy-all-humans-displaced",
+   "title": "REV3RENT, Mauled, Destroy All! Humans, Displaced",
+   "date": "2027-03-08",
+   "doors": "6:00 PM",
+   "show_time": "7:00 PM",
+   "venue": "The Canal Club",
+   "url": "https://www.tixr.com/groups/thecanalclub/events/rev3rent-216632",
+   "kind": "m",
+   "age": "",
+   "address": "Richmond, VA",
+   "price_display": "",
+   "free": false,
+   "table_price": null,
+   "tiers": [],
+   "ticket_url": "https://www.tixr.com/groups/thecanalclub/events/rev3rent-216632"
   },
   {
    "id": "bb-2027-03-10-asiris-the-summerside-final-lap-tour",
@@ -4969,6 +5116,23 @@
    "ticket_url": "https://thebroadberry.com/event/robbie-fulks/richmond-music-hall/richmond-virginia/"
   },
   {
+   "id": "bb-2027-04-11-james-mcmurtry-the-martial-law-review-bettysoo",
+   "title": "JAMES MCMURTRY & THE MARTIAL LAW REVIEW, BETTYSOO",
+   "date": "2027-04-11",
+   "doors": "7:00 PM",
+   "show_time": "",
+   "venue": "Richmond Music Hall",
+   "url": "https://thebroadberry.com/event/james-mcmurtry-the-martial-law-review-w-bettysoo/richmond-music-hall/richmond-virginia/",
+   "kind": "m",
+   "age": "",
+   "address": "",
+   "price_display": "Pricier tickets",
+   "free": false,
+   "table_price": null,
+   "tiers": [],
+   "ticket_url": "https://thebroadberry.com/event/james-mcmurtry-the-martial-law-review-w-bettysoo/richmond-music-hall/richmond-virginia/"
+  },
+  {
    "id": "bb-2027-04-14-bryan-andrews",
    "title": "BRYAN ANDREWS",
    "date": "2027-04-14",
@@ -5037,7 +5201,7 @@
    "url": "https://www.thecamel.org/shows/beers-and-banjos-garden-variety-string-band-16-apr",
    "kind": "m",
    "age": "",
-   "address": "",
+   "address": "1621 West Broad Street, Richmond, VA, 23220, US",
    "price_display": "Free · $15 tables",
    "free": true,
    "table_price": 15.0,

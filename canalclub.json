@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T18:20:50-05:00",
+ "updated": "2026-12-01T18:34:06-05:00",
  "venues": [
   "The Canal Club"
  ],
@@ -141,6 +141,23 @@
    "ticket_url": "https://www.tixr.com/groups/thecanalclub/events/depeche-mode-and-cure-tribute-night-195167"
   },
   {
+   "id": "canalclub-2027-01-15-house-of-heavy",
+   "title": "HOUSE OF HEAVY",
+   "date": "2027-01-15",
+   "doors": "8:00 PM",
+   "show_time": "8:30 PM",
+   "venue": "The Canal Club",
+   "url": "https://www.tixr.com/groups/thecanalclub/events/house-of-heavy-216966",
+   "kind": "m",
+   "age": "",
+   "address": "Richmond, VA",
+   "price_display": "",
+   "free": false,
+   "table_price": null,
+   "tiers": [],
+   "ticket_url": "https://www.tixr.com/groups/thecanalclub/events/house-of-heavy-216966"
+  },
+  {
    "id": "canalclub-2027-01-22-shovelhead-a-d-the-ziggurat-spiral-fracture-wolf-legion-bata",
    "title": "SHOVELHEAD A.D., The Ziggurat , Spiral Fracture, Wolf Legion, Batavia",
    "date": "2027-01-22",
@@ -190,6 +207,23 @@
    "table_price": null,
    "tiers": [],
    "ticket_url": "https://www.tixr.com/groups/thecanalclub/events/fade-to-black-a-tribute-to-metallica-210646"
+  },
+  {
+   "id": "canalclub-2027-02-05-electric-feels-indie-rock-electronic-dance-party",
+   "title": "ELECTRIC FEELS: INDIE ROCK + ELECTRONIC DANCE PARTY",
+   "date": "2027-02-05",
+   "doors": "9:00 PM",
+   "show_time": "9:30 PM",
+   "venue": "The Canal Club",
+   "url": "https://www.tixr.com/groups/thecanalclub/events/electric-feels-indie-rock-electronic-dance-party-216635",
+   "kind": "m",
+   "age": "",
+   "address": "Richmond, VA",
+   "price_display": "",
+   "free": false,
+   "table_price": null,
+   "tiers": [],
+   "ticket_url": "https://www.tixr.com/groups/thecanalclub/events/electric-feels-indie-rock-electronic-dance-party-216635"
   },
   {
    "id": "canalclub-2027-02-06-badgerfest-27-gone-cold-catharsis-inurvah-to-be-a-king-in-me",
@@ -275,6 +309,23 @@
    "table_price": null,
    "tiers": [],
    "ticket_url": "https://www.tixr.com/groups/thecanalclub/events/boundaries-213713"
+  },
+  {
+   "id": "canalclub-2027-03-08-rev3rent-mauled-destroy-all-humans-displaced",
+   "title": "REV3RENT, Mauled, Destroy All! Humans, Displaced",
+   "date": "2027-03-08",
+   "doors": "6:00 PM",
+   "show_time": "7:00 PM",
+   "venue": "The Canal Club",
+   "url": "https://www.tixr.com/groups/thecanalclub/events/rev3rent-216632",
+   "kind": "m",
+   "age": "",
+   "address": "Richmond, VA",
+   "price_display": "",
+   "free": false,
+   "table_price": null,
+   "tiers": [],
+   "ticket_url": "https://www.tixr.com/groups/thecanalclub/events/rev3rent-216632"
   },
   {
    "id": "canalclub-2027-03-14-narrow-head-soul-blind-knumears-seko",
