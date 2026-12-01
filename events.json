@@ -23,23 +23,7 @@
   "Bottoms Up Pizza"
  ],
  "events": [
-  {
-   "id": "northside-2026-12-01-tony-hannah-mackenzie-roark",
-   "title": "Tony Hannah, Mackenzie Roark",
-   "date": "2026-12-01",
-   "doors": "",
-   "show_time": "",
-   "venue": "Northside Grille",
-   "url": "https://www.thenorthsidegrille.com/band-calendar",
-   "kind": "m",
-   "age": "",
-   "address": "1217 Bellevue Ave, Richmond, VA",
-   "price_display": "Free",
-   "free": true,
-   "table_price": null,
-   "tiers": [],
-   "ticket_url": "https://www.thenorthsidegrille.com/band-calendar"
-  },
+   
   {
    "id": "brambly-2026-12-01-trivia-in-the-restaurant",
    "title": "Trivia in the Restaurant",
@@ -57,23 +41,7 @@
    "tiers": [],
    "ticket_url": "https://www.bramblypark.com/eventscalendar"
   },
-  {
-   "id": "the-bachelor-boys-wedding-band-showcase-01-dec",
-   "title": "The Bachelor Boys Wedding Band Showcase",
-   "date": "2026-12-01",
-   "doors": "7:00 PM",
-   "show_time": "7:00 PM",
-   "venue": "The Camel",
-   "url": "https://www.thecamel.org/shows/the-bachelor-boys-wedding-band-showcase-01-dec",
-   "kind": "m",
-   "age": "All Ages",
-   "address": "1621 West Broad Street, Richmond, VA, 23220, US",
-   "price_display": "Free",
-   "free": true,
-   "table_price": null,
-   "tiers": [],
-   "ticket_url": "https://app.opendate.io/confirms/721029/web_orders/new"
-  },
+  
   {
    "id": "gallery5-2026-12-01-yuletide-monsters-mask-making-workshop",
    "title": "Yuletide Monsters Mask Making Workshop",
