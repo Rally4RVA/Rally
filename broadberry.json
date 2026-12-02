@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T18:30:03-05:00",
+ "updated": "2026-12-02T02:46:30-05:00",
  "venues": [
   "Richmond Music Hall",
   "The Broadberry",
@@ -73,23 +73,6 @@
    "table_price": null,
    "tiers": [],
    "ticket_url": "https://thebroadberry.com/event/quarters-w-the-criticals-and-roughshod/richmond-music-hall/richmond-virginia/"
-  },
-  {
-   "id": "bb-2026-12-10-robert-ellis-jacob-paul-allen",
-   "title": "ROBERT ELLIS, JACOB PAUL ALLEN",
-   "date": "2026-12-10",
-   "doors": "7:00 PM",
-   "show_time": "",
-   "venue": "Richmond Music Hall",
-   "url": "https://thebroadberry.com/event/robert-ellis-w-jacob-paul-allen/richmond-music-hall/richmond-virginia/",
-   "kind": "m",
-   "age": "",
-   "address": "",
-   "price_display": "Pricier tickets",
-   "free": false,
-   "table_price": null,
-   "tiers": [],
-   "ticket_url": "https://thebroadberry.com/event/robert-ellis-w-jacob-paul-allen/richmond-music-hall/richmond-virginia/"
   },
   {
    "id": "bb-2026-12-11-los-hermanos-alacranes-the-sky-chiefs-duo",

@@ -1,26 +1,9 @@
 {
- "updated": "2026-12-01T18:31:49-05:00",
+ "updated": "2026-12-02T02:48:16-05:00",
  "venues": [
   "The Get Tight Lounge"
  ],
  "events": [
-  {
-   "id": "gettight-2026-12-01-cowpoke-karaoke-with-brand-franklin-8-00-pm",
-   "title": "COWPOKE KARAOKE WITH BRAND FRANKLIN",
-   "date": "2026-12-01",
-   "doors": "",
-   "show_time": "8:00 PM",
-   "venue": "The Get Tight Lounge",
-   "url": "https://calendar.gettightrva.com/shows/cowpoke-karaoke-with-brand-franklin-01-dec",
-   "kind": "o",
-   "age": "21+",
-   "address": "Richmond, VA",
-   "price_display": "Free",
-   "free": true,
-   "table_price": null,
-   "tiers": [],
-   "ticket_url": "https://calendar.gettightrva.com/shows/cowpoke-karaoke-with-brand-franklin-01-dec"
-  },
   {
    "id": "gettight-2026-12-02-acid-s-groove-presented-by-hip-hop-henry-billy-crystal-finge-9-00-pm",
    "title": "ACID’S GROOVE: PRESENTED BY HIP HOP HENRY, BILLY CRYSTAL FINGERS",

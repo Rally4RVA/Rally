@@ -1,29 +1,11 @@
 {
- "updated": "2026-12-01T18:35:41-05:00",
+ "updated": "2026-12-02T02:52:10-05:00",
  "venues": [
   "Cobra Cabana",
   "Odin's Underground",
-  "The Beehive",
-  "Tommy's House"
+  "The Beehive"
  ],
  "events": [
-  {
-   "id": "manual-sub-4cbe3df2",
-   "title": "Dj Tommy",
-   "date": "2026-12-01",
-   "doors": "10:00 PM",
-   "show_time": "11:00 PM",
-   "venue": "Tommy's House",
-   "url": "https://open.spotify.com/artist/1hAqsK7pYf51ACn2OUmqlu/discography",
-   "kind": "m",
-   "age": "21+",
-   "address": "",
-   "price_display": "FREE",
-   "free": true,
-   "table_price": null,
-   "tiers": [],
-   "ticket_url": "https://open.spotify.com/artist/1hAqsK7pYf51ACn2OUmqlu/discography"
-  },
   {
    "id": "manual-sub-fb9d5baa",
    "title": "Strawberry Moon, Housie, Receiver, Zima",

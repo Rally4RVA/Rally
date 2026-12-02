@@ -1,26 +1,9 @@
 {
- "updated": "2026-12-01T18:34:14-05:00",
+ "updated": "2026-12-02T02:50:42-05:00",
  "venues": [
   "Northside Grille"
  ],
  "events": [
-  {
-   "id": "northside-2026-12-01-tony-hannah-mackenzie-roark",
-   "title": "Tony Hannah, Mackenzie Roark",
-   "date": "2026-12-01",
-   "doors": "",
-   "show_time": "",
-   "venue": "Northside Grille",
-   "url": "https://www.thenorthsidegrille.com/band-calendar",
-   "kind": "m",
-   "age": "",
-   "address": "1217 Bellevue Ave, Richmond, VA",
-   "price_display": "Free",
-   "free": true,
-   "table_price": null,
-   "tiers": [],
-   "ticket_url": "https://www.thenorthsidegrille.com/band-calendar"
-  },
   {
    "id": "northside-2026-12-02-ramona-martinez",
    "title": "Ramona Martinez",
@@ -297,23 +280,6 @@
    "id": "northside-2026-12-26-brandon-wayne-his-lonesome-drifters",
    "title": "Brandon Wayne & His Lonesome Drifters",
    "date": "2026-12-26",
-   "doors": "",
-   "show_time": "",
-   "venue": "Northside Grille",
-   "url": "https://www.thenorthsidegrille.com/band-calendar",
-   "kind": "m",
-   "age": "",
-   "address": "1217 Bellevue Ave, Richmond, VA",
-   "price_display": "Free",
-   "free": true,
-   "table_price": null,
-   "tiers": [],
-   "ticket_url": "https://www.thenorthsidegrille.com/band-calendar"
-  },
-  {
-   "id": "northside-2026-12-27-prabir",
-   "title": "Prabir",
-   "date": "2026-12-27",
    "doors": "",
    "show_time": "",
    "venue": "Northside Grille",

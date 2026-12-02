@@ -1,26 +1,9 @@
 {
- "updated": "2026-12-01T18:32:54-05:00",
+ "updated": "2026-12-02T02:49:20-05:00",
  "venues": [
   "Révéler"
  ],
  "events": [
-  {
-   "id": "reveler-2026-12-01-ivy-quincy-harmon-7-00-pm",
-   "title": "Ivy + Quincy Harmon",
-   "date": "2026-12-01",
-   "doors": "",
-   "show_time": "7:00 PM",
-   "venue": "Révéler",
-   "url": "https://www.revelerexperiences.com/event/ivy-quincy-harmon",
-   "kind": "m",
-   "age": "",
-   "address": "3108 W Cary St, Richmond, VA",
-   "price_display": "$15",
-   "free": false,
-   "table_price": null,
-   "tiers": [],
-   "ticket_url": "https://buytickets.at/reveler/2519743"
-  },
   {
    "id": "reveler-2026-12-02-funk-soul-party-a-jam-session-featuring-therochelle-sign-o-t-8-00-pm",
    "title": "Funk + Soul Party! A Jam Session Featuring Therochelle & Sign 'O' The Times",

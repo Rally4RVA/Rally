@@ -1,51 +1,9 @@
 {
- "updated": "2026-12-01T18:29:41-05:00",
+ "updated": "2026-12-02T02:46:07-05:00",
  "venues": [
   "The Camel"
  ],
  "events": [
-  {
-   "id": "the-bachelor-boys-wedding-band-showcase-01-dec",
-   "title": "The Bachelor Boys Wedding Band Showcase",
-   "date": "2026-12-01",
-   "doors": "7:00 PM",
-   "show_time": "7:00 PM",
-   "venue": "The Camel",
-   "url": "https://www.thecamel.org/shows/the-bachelor-boys-wedding-band-showcase-01-dec",
-   "kind": "m",
-   "age": "All Ages",
-   "address": "1621 West Broad Street, Richmond, VA, 23220, US",
-   "price_display": "Free",
-   "free": true,
-   "table_price": null,
-   "tiers": [],
-   "ticket_url": "https://app.opendate.io/confirms/721029/web_orders/new"
-  },
-  {
-   "id": "uv-scutti-billy-capricorn-alfred-big-bad-wolf-rospo-the-father-dre-person-01-dec",
-   "title": "UV Scutti, Billy Capricorn, BIG BAD WOLF, Rospo The Father, Dre Person",
-   "date": "2026-12-01",
-   "doors": "9:00 PM",
-   "show_time": "9:00 PM",
-   "venue": "The Camel",
-   "url": "https://www.thecamel.org/shows/uv-scutti-billy-capricorn-alfred-big-bad-wolf-rospo-the-father-dre-person-01-dec",
-   "kind": "m",
-   "age": "All Ages",
-   "address": "1621 West Broad Street, Richmond, VA, 23220, US",
-   "price_display": "$13.22",
-   "free": false,
-   "table_price": null,
-   "tiers": [
-    {
-     "name": "General Admissions",
-     "base": 10.0,
-     "fee": 3.22,
-     "total": 13.22,
-     "status": ""
-    }
-   ],
-   "ticket_url": "https://app.opendate.io/confirms/783566/web_orders/new"
-  },
   {
    "id": "woman-crush-wednesday-front-yard-s-record-release-w-becoming-nospaces-02-dec",
    "title": "Woman Crush Wednesday: Front Yard, Becoming, Nospaces",
@@ -674,7 +632,7 @@
    "kind": "m",
    "age": "All Ages",
    "address": "1621 West Broad Street, Richmond, VA, 23220, US",
-   "price_display": "$50.82",
+   "price_display": "$61.15",
    "free": false,
    "table_price": null,
    "tiers": [
@@ -683,6 +641,13 @@
      "base": 40.0,
      "fee": 10.82,
      "total": 50.82,
+     "status": "Sold out"
+    },
+    {
+     "name": "General Admission",
+     "base": 50.0,
+     "fee": 11.15,
+     "total": 61.15,
      "status": ""
     }
    ],
@@ -1118,7 +1083,15 @@
    "price_display": "Free · $15 tables",
    "free": true,
    "table_price": 15.0,
-   "tiers": [],
+   "tiers": [
+    {
+     "name": "Seats up to 4",
+     "base": 25.25,
+     "fee": 0.0,
+     "total": 25.25,
+     "status": ""
+    }
+   ],
    "ticket_url": "https://app.opendate.io/confirms/750117/web_orders/new"
   }
  ]

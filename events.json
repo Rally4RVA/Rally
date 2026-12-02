@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T18:35:42-05:00",
+ "updated": "2026-12-02T02:52:10-05:00",
  "venues": [
   "The Camel",
   "Cobra Cabana",
@@ -14,7 +14,6 @@
   "Cobra Cabana",
   "Odin's Underground",
   "The Beehive",
-  "Tommy's House",
   "Main Line Brewery",
   "Révéler",
   "The Canal Club",
@@ -23,160 +22,6 @@
   "Bottoms Up Pizza"
  ],
  "events": [
-   
-  {
-   "id": "brambly-2026-12-01-trivia-in-the-restaurant",
-   "title": "Trivia in the Restaurant",
-   "date": "2026-12-01",
-   "doors": "",
-   "show_time": "",
-   "venue": "Brambly Park",
-   "url": "https://www.bramblypark.com/eventscalendar",
-   "kind": "o",
-   "age": "",
-   "address": "1708 Belleville St, Richmond, VA",
-   "price_display": "",
-   "free": false,
-   "table_price": null,
-   "tiers": [],
-   "ticket_url": "https://www.bramblypark.com/eventscalendar"
-  },
-  
-  {
-   "id": "gallery5-2026-12-01-yuletide-monsters-mask-making-workshop",
-   "title": "Yuletide Monsters Mask Making Workshop",
-   "date": "2026-12-01",
-   "doors": "",
-   "show_time": "7:00 PM",
-   "venue": "Gallery5",
-   "url": "https://gallery5arts.org/calendar/yuletide-monsters-2026-mask-making",
-   "kind": "o",
-   "age": "",
-   "address": "200 W Marshall St, Richmond, VA",
-   "price_display": "$20",
-   "free": false,
-   "table_price": null,
-   "tiers": [],
-   "ticket_url": "https://gallery5arts.org/calendar/yuletide-monsters-2026-mask-making"
-  },
-  {
-   "id": "hardywood-2026-12-01-high-five-trivia-every-tuesday",
-   "title": "High Five Trivia - Every Tuesday!",
-   "date": "2026-12-01",
-   "doors": "",
-   "show_time": "7:00 PM",
-   "venue": "Hardywood",
-   "url": "https://www.hardywood.com/richmond-events/ap4rdll4634ayfn-36n7g-tmc58-y4t5y-7bn9a-xdw8g-cwb7j-elbwk-mhyr7-3xzwm-5sy7k-bkr3j-gxaez-59mn2-khdap-7mg2w-bl4jj-hdznl-gpt2a-aak9z-7c3y7-pzltz-el58y-gejxg-jl9cw-rcp5a",
-   "kind": "o",
-   "age": "",
-   "address": "2410 Ownby Ln, Richmond, VA",
-   "price_display": "Free",
-   "free": true,
-   "table_price": null,
-   "tiers": [],
-   "ticket_url": "https://www.hardywood.com/richmond-events/ap4rdll4634ayfn-36n7g-tmc58-y4t5y-7bn9a-xdw8g-cwb7j-elbwk-mhyr7-3xzwm-5sy7k-bkr3j-gxaez-59mn2-khdap-7mg2w-bl4jj-hdznl-gpt2a-aak9z-7c3y7-pzltz-el58y-gejxg-jl9cw-rcp5a"
-  },
-  {
-   "id": "reveler-2026-12-01-ivy-quincy-harmon-7-00-pm",
-   "title": "Ivy + Quincy Harmon",
-   "date": "2026-12-01",
-   "doors": "",
-   "show_time": "7:00 PM",
-   "venue": "Révéler",
-   "url": "https://www.revelerexperiences.com/event/ivy-quincy-harmon",
-   "kind": "m",
-   "age": "",
-   "address": "3108 W Cary St, Richmond, VA",
-   "price_display": "$15",
-   "free": false,
-   "table_price": null,
-   "tiers": [],
-   "ticket_url": "https://buytickets.at/reveler/2519743"
-  },
-  {
-   "id": "bandito-2026-12-01-kontusion-hedonist-skeksis",
-   "title": "Kontusion, Hedonist, Skeksis",
-   "date": "2026-12-01",
-   "doors": "7:00 PM",
-   "show_time": "8:00 PM",
-   "venue": "Bandito's Burrito Lounge",
-   "url": "https://app.opendate.io/e/kontusion-hedonist-skeksis-december-01-2026-753111",
-   "kind": "m",
-   "age": "18+",
-   "address": "2905 Patterson Ave, Richmond, VA",
-   "price_display": "$19",
-   "free": false,
-   "table_price": null,
-   "tiers": [
-    {
-     "name": "General Admission - DOS",
-     "base": 15.0,
-     "fee": 4.0,
-     "total": 19.0,
-     "status": ""
-    }
-   ],
-   "ticket_url": "https://app.opendate.io/e/kontusion-hedonist-skeksis-december-01-2026-753111"
-  },
-  {
-   "id": "gettight-2026-12-01-cowpoke-karaoke-with-brand-franklin-8-00-pm",
-   "title": "COWPOKE KARAOKE WITH BRAND FRANKLIN",
-   "date": "2026-12-01",
-   "doors": "",
-   "show_time": "8:00 PM",
-   "venue": "The Get Tight Lounge",
-   "url": "https://calendar.gettightrva.com/shows/cowpoke-karaoke-with-brand-franklin-01-dec",
-   "kind": "o",
-   "age": "21+",
-   "address": "Richmond, VA",
-   "price_display": "Free",
-   "free": true,
-   "table_price": null,
-   "tiers": [],
-   "ticket_url": "https://calendar.gettightrva.com/shows/cowpoke-karaoke-with-brand-franklin-01-dec"
-  },
-  {
-   "id": "uv-scutti-billy-capricorn-alfred-big-bad-wolf-rospo-the-father-dre-person-01-dec",
-   "title": "UV Scutti, Billy Capricorn, BIG BAD WOLF, Rospo The Father, Dre Person",
-   "date": "2026-12-01",
-   "doors": "9:00 PM",
-   "show_time": "9:00 PM",
-   "venue": "The Camel",
-   "url": "https://www.thecamel.org/shows/uv-scutti-billy-capricorn-alfred-big-bad-wolf-rospo-the-father-dre-person-01-dec",
-   "kind": "m",
-   "age": "All Ages",
-   "address": "1621 West Broad Street, Richmond, VA, 23220, US",
-   "price_display": "$13.22",
-   "free": false,
-   "table_price": null,
-   "tiers": [
-    {
-     "name": "General Admissions",
-     "base": 10.0,
-     "fee": 3.22,
-     "total": 13.22,
-     "status": ""
-    }
-   ],
-   "ticket_url": "https://app.opendate.io/confirms/783566/web_orders/new"
-  },
-  {
-   "id": "manual-sub-4cbe3df2",
-   "title": "Dj Tommy",
-   "date": "2026-12-01",
-   "doors": "10:00 PM",
-   "show_time": "11:00 PM",
-   "venue": "Tommy's House",
-   "url": "https://open.spotify.com/artist/1hAqsK7pYf51ACn2OUmqlu/discography",
-   "kind": "m",
-   "age": "21+",
-   "address": "",
-   "price_display": "FREE",
-   "free": true,
-   "table_price": null,
-   "tiers": [],
-   "ticket_url": "https://open.spotify.com/artist/1hAqsK7pYf51ACn2OUmqlu/discography"
-  },
   {
    "id": "northside-2026-12-02-ramona-martinez",
    "title": "Ramona Martinez",
@@ -1344,23 +1189,6 @@
    "table_price": null,
    "tiers": [],
    "ticket_url": "https://www.hardywood.com/richmond-events/drag-bingo-08-zlmh5-s3xdy-tea5d-97z69-54fc2-c7mrg-4he4d-mlkmc-p8ygr-fjd2b-57zx8-4es2z-m566e-nlxsx-nzb4y-wxjg6-xhba8-4hh2a-jkpgz-z9693-szg5p-fmcsb-6k5cl-skz9t-mg6l2"
-  },
-  {
-   "id": "bb-2026-12-10-robert-ellis-jacob-paul-allen",
-   "title": "ROBERT ELLIS, JACOB PAUL ALLEN",
-   "date": "2026-12-10",
-   "doors": "7:00 PM",
-   "show_time": "",
-   "venue": "Richmond Music Hall",
-   "url": "https://thebroadberry.com/event/robert-ellis-w-jacob-paul-allen/richmond-music-hall/richmond-virginia/",
-   "kind": "m",
-   "age": "",
-   "address": "",
-   "price_display": "Pricier tickets",
-   "free": false,
-   "table_price": null,
-   "tiers": [],
-   "ticket_url": "https://thebroadberry.com/event/robert-ellis-w-jacob-paul-allen/richmond-music-hall/richmond-virginia/"
   },
   {
    "id": "canalclub-2026-12-10-the-crimson-armada-thus-spoke-zarathustra-bonewretch-a-kiss-",
@@ -3013,7 +2841,7 @@
    "kind": "m",
    "age": "All Ages",
    "address": "1621 West Broad Street, Richmond, VA, 23220, US",
-   "price_display": "$50.82",
+   "price_display": "$61.15",
    "free": false,
    "table_price": null,
    "tiers": [
@@ -3022,6 +2850,13 @@
      "base": 40.0,
      "fee": 10.82,
      "total": 50.82,
+     "status": "Sold out"
+    },
+    {
+     "name": "General Admission",
+     "base": 50.0,
+     "fee": 11.15,
+     "total": 61.15,
      "status": ""
     }
    ],
@@ -3179,23 +3014,6 @@
    "table_price": null,
    "tiers": [],
    "ticket_url": "https://buytickets.at/reveler/2546526"
-  },
-  {
-   "id": "northside-2026-12-27-prabir",
-   "title": "Prabir",
-   "date": "2026-12-27",
-   "doors": "",
-   "show_time": "",
-   "venue": "Northside Grille",
-   "url": "https://www.thenorthsidegrille.com/band-calendar",
-   "kind": "m",
-   "age": "",
-   "address": "1217 Bellevue Ave, Richmond, VA",
-   "price_display": "Free",
-   "free": true,
-   "table_price": null,
-   "tiers": [],
-   "ticket_url": "https://www.thenorthsidegrille.com/band-calendar"
   },
   {
    "id": "drag-brunch-sleigh-what-27-dec",
@@ -5173,7 +4991,15 @@
    "price_display": "Free · $15 tables",
    "free": true,
    "table_price": 15.0,
-   "tiers": [],
+   "tiers": [
+    {
+     "name": "Seats up to 4",
+     "base": 25.25,
+     "fee": 0.0,
+     "total": 25.25,
+     "status": ""
+    }
+   ],
    "ticket_url": "https://app.opendate.io/confirms/750117/web_orders/new"
   },
   {
