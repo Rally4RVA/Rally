@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T07:27:09-05:00",
+ "updated": "2026-12-03T17:17:25-05:00",
  "venues": [
   "Richmond Music Hall",
   "The Broadberry",
@@ -517,13 +517,13 @@
    "ticket_url": "https://thebroadberry.com/event/the-jack-wharff-band-the-coming-home-world-tour-2027/the-broadberry-2/richmond-virginia/"
   },
   {
-   "id": "bb-2027-01-27-jeromes-dream",
-   "title": "JEROMES DREAM",
+   "id": "bb-2027-01-27-jeromes-dream-policy-of-3-and-ostraca",
+   "title": "JEROMES DREAM, POLICY OF 3 AND OSTRACA",
    "date": "2027-01-27",
    "doors": "7:00 PM",
    "show_time": "",
    "venue": "Richmond Music Hall",
-   "url": "https://thebroadberry.com/event/jeromes-dream/richmond-music-hall/richmond-virginia/",
+   "url": "https://thebroadberry.com/event/jeromes-dream-w-policy-of-3-and-ostraca/richmond-music-hall/richmond-virginia/",
    "kind": "m",
    "age": "",
    "address": "",
@@ -531,7 +531,7 @@
    "free": false,
    "table_price": null,
    "tiers": [],
-   "ticket_url": "https://thebroadberry.com/event/jeromes-dream/richmond-music-hall/richmond-virginia/"
+   "ticket_url": "https://thebroadberry.com/event/jeromes-dream-w-policy-of-3-and-ostraca/richmond-music-hall/richmond-virginia/"
   },
   {
    "id": "bb-2027-01-28-first-day-back-w-holidays-in-united-states",

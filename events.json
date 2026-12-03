@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T07:33:31-05:00",
+ "updated": "2026-12-03T17:23:00-05:00",
  "venues": [
   "The Camel",
   "Cobra Cabana",
@@ -13,6 +13,7 @@
   "LOSO",
   "Cobra Cabana",
   "Odin's Underground",
+  "Solaire Rooftop",
   "The Beehive",
   "Main Line Brewery",
   "Révéler",
@@ -267,6 +268,23 @@
    "table_price": null,
    "tiers": [],
    "ticket_url": "https://thebroadberry.com/event/the-lemon-twigs-w-danny-ayala/the-broadberry-2/richmond-virginia/"
+  },
+  {
+   "id": "manual-sub-e3a2eb65",
+   "title": "Brandcenter Winter Party",
+   "date": "2026-12-04",
+   "doors": "7:00 PM",
+   "show_time": "7:00 PM",
+   "venue": "Solaire Rooftop",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSfbKU1LekdzRyIsB5rh8oOHvNRlMSkV3yLxt_mVSFT_PTZ_Fw/viewform",
+   "kind": "m",
+   "age": "All ages",
+   "address": "",
+   "price_display": "$35",
+   "free": false,
+   "table_price": null,
+   "tiers": [],
+   "ticket_url": "https://docs.google.com/forms/d/e/1FAIpQLSfbKU1LekdzRyIsB5rh8oOHvNRlMSkV3yLxt_mVSFT_PTZ_Fw/viewform"
   },
   {
    "id": "mainline-2026-12-04-route-64-band",
@@ -829,7 +847,7 @@
    "kind": "m",
    "age": "",
    "address": "3108 W Cary St, Richmond, VA",
-   "price_display": "$20",
+   "price_display": "Sold out",
    "free": false,
    "table_price": null,
    "tiers": [],
@@ -1250,13 +1268,6 @@
    "tiers": [
     {
      "name": "Seats up to 4",
-     "base": 18.54,
-     "fee": 0.0,
-     "total": 18.54,
-     "status": ""
-    },
-    {
-     "name": "Seats up to 5",
      "base": 18.54,
      "fee": 0.0,
      "total": 18.54,
@@ -1733,7 +1744,7 @@
    "kind": "m",
    "age": "18+",
    "address": "200 W Marshall St, Richmond, VA",
-   "price_display": "",
+   "price_display": "$12.51–$28.52",
    "free": false,
    "table_price": null,
    "tiers": [],
@@ -2210,7 +2221,7 @@
    "free": true,
    "table_price": null,
    "tiers": [],
-   "ticket_url": "https://gallery5arts.org/calendar/dec-creative-community-happy-hour"
+   "ticket_url": "https://www.eventbrite.com/e/creative-community-happy-hour-tickets-2005397751659"
   },
   {
    "id": "beers-banjos-the-hot-seats-18-dec",
@@ -2226,7 +2237,15 @@
    "price_display": "Free · $15 tables",
    "free": true,
    "table_price": 15.0,
-   "tiers": [],
+   "tiers": [
+    {
+     "name": "Seats up to 4",
+     "base": 18.54,
+     "fee": 0.0,
+     "total": 18.54,
+     "status": ""
+    }
+   ],
    "ticket_url": "https://app.opendate.io/confirms/806095/web_orders/new"
   },
   {
@@ -3169,6 +3188,23 @@
    "ticket_url": "https://www.hardywood.com/richmond-events/new-years-eve-party-w-whats-our-age-again"
   },
   {
+   "id": "gettight-2026-12-31-new-years-eve-1997-8-00-pm",
+   "title": "NEW YEARS EVE 1997",
+   "date": "2026-12-31",
+   "doors": "",
+   "show_time": "8:00 PM",
+   "venue": "The Get Tight Lounge",
+   "url": "https://calendar.gettightrva.com/shows/new-years-eve-1997-31-dec",
+   "kind": "m",
+   "age": "21+",
+   "address": "Richmond, VA",
+   "price_display": "$34.91",
+   "free": false,
+   "table_price": null,
+   "tiers": [],
+   "ticket_url": "https://calendar.gettightrva.com/shows/new-years-eve-1997-31-dec"
+  },
+  {
    "id": "reveler-2026-12-31-new-year-s-eve-with-the-afro-zen-allstars-8-00-pm",
    "title": "New Year'S Eve With The Afro-Zen Allstars",
    "date": "2026-12-31",
@@ -3768,13 +3804,13 @@
    "ticket_url": "https://www.tixr.com/groups/thecanalclub/events/here-comes-your-band-pixies-tribute-216232"
   },
   {
-   "id": "bb-2027-01-27-jeromes-dream",
-   "title": "JEROMES DREAM",
+   "id": "bb-2027-01-27-jeromes-dream-policy-of-3-and-ostraca",
+   "title": "JEROMES DREAM, POLICY OF 3 AND OSTRACA",
    "date": "2027-01-27",
    "doors": "7:00 PM",
    "show_time": "",
    "venue": "Richmond Music Hall",
-   "url": "https://thebroadberry.com/event/jeromes-dream/richmond-music-hall/richmond-virginia/",
+   "url": "https://thebroadberry.com/event/jeromes-dream-w-policy-of-3-and-ostraca/richmond-music-hall/richmond-virginia/",
    "kind": "m",
    "age": "",
    "address": "",
@@ -3782,7 +3818,7 @@
    "free": false,
    "table_price": null,
    "tiers": [],
-   "ticket_url": "https://thebroadberry.com/event/jeromes-dream/richmond-music-hall/richmond-virginia/"
+   "ticket_url": "https://thebroadberry.com/event/jeromes-dream-w-policy-of-3-and-ostraca/richmond-music-hall/richmond-virginia/"
   },
   {
    "id": "bb-2027-01-28-first-day-back-w-holidays-in-united-states",
@@ -5102,6 +5138,13 @@
    "free": false,
    "table_price": null,
    "tiers": [
+    {
+     "name": "Membership VIP",
+     "base": 25.25,
+     "fee": 0.0,
+     "total": 25.25,
+     "status": ""
+    },
     {
      "name": "Advance",
      "base": 20.0,

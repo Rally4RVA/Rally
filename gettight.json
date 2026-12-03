@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T07:29:41-05:00",
+ "updated": "2026-12-03T17:19:11-05:00",
  "venues": [
   "The Get Tight Lounge"
  ],
@@ -173,6 +173,23 @@
    "table_price": null,
    "tiers": [],
    "ticket_url": "https://calendar.gettightrva.com/shows/acid-s-groove-presented-by-hip-hop-henry-billy-crystal-fingers-30-dec"
+  },
+  {
+   "id": "gettight-2026-12-31-new-years-eve-1997-8-00-pm",
+   "title": "NEW YEARS EVE 1997",
+   "date": "2026-12-31",
+   "doors": "",
+   "show_time": "8:00 PM",
+   "venue": "The Get Tight Lounge",
+   "url": "https://calendar.gettightrva.com/shows/new-years-eve-1997-31-dec",
+   "kind": "m",
+   "age": "21+",
+   "address": "Richmond, VA",
+   "price_display": "$34.91",
+   "free": false,
+   "table_price": null,
+   "tiers": [],
+   "ticket_url": "https://calendar.gettightrva.com/shows/new-years-eve-1997-31-dec"
   }
  ]
 }

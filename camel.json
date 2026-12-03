@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T07:26:47-05:00",
+ "updated": "2026-12-03T17:17:04-05:00",
  "venues": [
   "The Camel"
  ],
@@ -301,13 +301,6 @@
      "fee": 0.0,
      "total": 18.54,
      "status": ""
-    },
-    {
-     "name": "Seats up to 5",
-     "base": 18.54,
-     "fee": 0.0,
-     "total": 18.54,
-     "status": ""
     }
    ],
    "ticket_url": "https://app.opendate.io/confirms/806091/web_orders/new"
@@ -501,7 +494,15 @@
    "price_display": "Free · $15 tables",
    "free": true,
    "table_price": 15.0,
-   "tiers": [],
+   "tiers": [
+    {
+     "name": "Seats up to 4",
+     "base": 18.54,
+     "fee": 0.0,
+     "total": 18.54,
+     "status": ""
+    }
+   ],
    "ticket_url": "https://app.opendate.io/confirms/806095/web_orders/new"
   },
   {
@@ -1134,6 +1135,13 @@
    "free": false,
    "table_price": null,
    "tiers": [
+    {
+     "name": "Membership VIP",
+     "base": 25.25,
+     "fee": 0.0,
+     "total": 25.25,
+     "status": ""
+    },
     {
      "name": "Advance",
      "base": 20.0,
