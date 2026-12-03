@@ -1,28 +1,11 @@
 {
- "updated": "2026-12-02T02:46:30-05:00",
+ "updated": "2026-12-03T07:27:09-05:00",
  "venues": [
   "Richmond Music Hall",
   "The Broadberry",
   "Virginia Credit Union Live"
  ],
  "events": [
-  {
-   "id": "bb-2026-12-02-bit-brigade-performs-the-legend-of-zelda-castlevania-tetris-",
-   "title": "BIT BRIGADE PERFORMS “THE LEGEND OF ZELDA” + “CASTLEVANIA” + “TETRIS” LIVE, SLOWLY CRUSHED",
-   "date": "2026-12-02",
-   "doors": "6:30 PM",
-   "show_time": "",
-   "venue": "Richmond Music Hall",
-   "url": "https://thebroadberry.com/event/bit-brigade-performs-the-legend-of-zelda-castlevania-tetris-live-w-slowly-crushed/richmond-music-hall/richmond-virginia/",
-   "kind": "m",
-   "age": "",
-   "address": "",
-   "price_display": "Pricier tickets",
-   "free": false,
-   "table_price": null,
-   "tiers": [],
-   "ticket_url": "https://thebroadberry.com/event/bit-brigade-performs-the-legend-of-zelda-castlevania-tetris-live-w-slowly-crushed/richmond-music-hall/richmond-virginia/"
-  },
   {
    "id": "bb-2026-12-04-the-lemon-twigs-danny-ayala",
    "title": "THE LEMON TWIGS, DANNY AYALA",
@@ -874,6 +857,23 @@
    "ticket_url": "https://thebroadberry.com/event/little-stranger-broken-hearted-boys-tour-w-shwayze-and-damn-skippy/the-broadberry-2/richmond-virginia/"
   },
   {
+   "id": "bb-2027-03-06-mitchell-ferguson",
+   "title": "MITCHELL FERGUSON",
+   "date": "2027-03-06",
+   "doors": "7:00 PM",
+   "show_time": "",
+   "venue": "Richmond Music Hall",
+   "url": "https://thebroadberry.com/event/mitchell-ferguson/richmond-music-hall/richmond-virginia/",
+   "kind": "m",
+   "age": "",
+   "address": "",
+   "price_display": "Pricier tickets",
+   "free": false,
+   "table_price": null,
+   "tiers": [],
+   "ticket_url": "https://thebroadberry.com/event/mitchell-ferguson/richmond-music-hall/richmond-virginia/"
+  },
+  {
    "id": "bb-2027-03-10-asiris-the-summerside-final-lap-tour",
    "title": "ASIRIS: THE SUMMERSIDE FINAL LAP TOUR",
    "date": "2027-03-10",
@@ -906,6 +906,23 @@
    "table_price": null,
    "tiers": [],
    "ticket_url": "https://thebroadberry.com/event/gus-dapperton-4-dear-life-tour/the-broadberry-2/richmond-virginia/"
+  },
+  {
+   "id": "bb-2027-03-14-dizgo",
+   "title": "DIZGO",
+   "date": "2027-03-14",
+   "doors": "7:00 PM",
+   "show_time": "",
+   "venue": "The Broadberry",
+   "url": "https://thebroadberry.com/event/dizgo/the-broadberry-2/richmond-virginia/",
+   "kind": "m",
+   "age": "",
+   "address": "",
+   "price_display": "Pricier tickets",
+   "free": false,
+   "table_price": null,
+   "tiers": [],
+   "ticket_url": "https://thebroadberry.com/event/dizgo/the-broadberry-2/richmond-virginia/"
   },
   {
    "id": "bb-2027-03-19-jared-benjamin",
@@ -993,6 +1010,23 @@
    "ticket_url": "https://thebroadberry.com/event/sqwerv/richmond-music-hall/richmond-virginia/"
   },
   {
+   "id": "bb-2027-04-03-chris-knight",
+   "title": "CHRIS KNIGHT",
+   "date": "2027-04-03",
+   "doors": "7:00 PM",
+   "show_time": "",
+   "venue": "Richmond Music Hall",
+   "url": "https://thebroadberry.com/event/chris-knight-2/richmond-music-hall/richmond-virginia/",
+   "kind": "m",
+   "age": "",
+   "address": "",
+   "price_display": "Pricier tickets",
+   "free": false,
+   "table_price": null,
+   "tiers": [],
+   "ticket_url": "https://thebroadberry.com/event/chris-knight-2/richmond-music-hall/richmond-virginia/"
+  },
+  {
    "id": "bb-2027-04-04-robbie-fulks",
    "title": "ROBBIE FULKS",
    "date": "2027-04-04",
@@ -1042,6 +1076,23 @@
    "table_price": null,
    "tiers": [],
    "ticket_url": "https://thebroadberry.com/event/bryan-andrews/richmond-music-hall/richmond-virginia/"
+  },
+  {
+   "id": "bb-2027-04-17-windhand-bat",
+   "title": "WINDHAND, BAT",
+   "date": "2027-04-17",
+   "doors": "7:30 PM",
+   "show_time": "",
+   "venue": "The Broadberry",
+   "url": "https://thebroadberry.com/event/windhand-w-bat/the-broadberry-2/richmond-virginia/",
+   "kind": "m",
+   "age": "",
+   "address": "",
+   "price_display": "Pricier tickets",
+   "free": false,
+   "table_price": null,
+   "tiers": [],
+   "ticket_url": "https://thebroadberry.com/event/windhand-w-bat/the-broadberry-2/richmond-virginia/"
   },
   {
    "id": "bb-2027-04-30-cursive-happy-hollow-20th-anniversary-small-brown-bike",

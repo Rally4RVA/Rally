@@ -1,34 +1,9 @@
 {
- "updated": "2026-12-02T02:46:07-05:00",
+ "updated": "2026-12-03T07:26:47-05:00",
  "venues": [
   "The Camel"
  ],
  "events": [
-  {
-   "id": "woman-crush-wednesday-front-yard-s-record-release-w-becoming-nospaces-02-dec",
-   "title": "Woman Crush Wednesday: Front Yard, Becoming, Nospaces",
-   "date": "2026-12-02",
-   "doors": "7:00 PM",
-   "show_time": "8:00 PM",
-   "venue": "The Camel",
-   "url": "https://www.thecamel.org/shows/woman-crush-wednesday-front-yard-s-record-release-w-becoming-nospaces-02-dec",
-   "kind": "m",
-   "age": "All Ages",
-   "address": "1621 West Broad Street, Richmond, VA, 23220, US",
-   "price_display": "$15.44",
-   "free": false,
-   "table_price": null,
-   "tiers": [
-    {
-     "name": "General Admissions",
-     "base": 12.0,
-     "fee": 3.44,
-     "total": 15.44,
-     "status": ""
-    }
-   ],
-   "ticket_url": "https://app.opendate.io/confirms/788249/web_orders/new"
-  },
   {
    "id": "literary-open-mic-03-dec",
    "title": "Literary Open Mic",
@@ -786,6 +761,31 @@
    "ticket_url": "https://app.opendate.io/confirms/755590/web_orders/new"
   },
   {
+   "id": "grateful-jed-23-jan",
+   "title": "Grateful Jed",
+   "date": "2027-01-23",
+   "doors": "7:00 PM",
+   "show_time": "8:00 PM",
+   "venue": "The Camel",
+   "url": "https://www.thecamel.org/shows/grateful-jed-23-jan",
+   "kind": "m",
+   "age": "All Ages",
+   "address": "1621 West Broad Street, Richmond, VA, 23220, US",
+   "price_display": "$18.54",
+   "free": false,
+   "table_price": null,
+   "tiers": [
+    {
+     "name": "Advance (1)",
+     "base": 15.0,
+     "fee": 3.54,
+     "total": 18.54,
+     "status": ""
+    }
+   ],
+   "ticket_url": "https://app.opendate.io/confirms/747431/web_orders/new"
+  },
+  {
    "id": "spiral-drifters-rival-martyr-driftw00d-ataraxia-31-jan",
    "title": "Spiral Drifters, Rival Martyr, Driftw00d, Ataraxia",
    "date": "2027-01-31",
@@ -988,6 +988,31 @@
    "ticket_url": "https://app.opendate.io/confirms/788192/web_orders/new"
   },
   {
+   "id": "scarab-ultimate-price-recoil-earth-to-heaven-brawler-unit-27-feb",
+   "title": "Scarab, Ultimate Price, Recoil, Earth To Heaven, Brawler Unit",
+   "date": "2027-02-27",
+   "doors": "7:00 PM",
+   "show_time": "8:00 PM",
+   "venue": "The Camel",
+   "url": "https://www.thecamel.org/shows/scarab-ultimate-price-recoil-earth-to-heaven-brawler-unit-27-feb",
+   "kind": "m",
+   "age": "All Ages",
+   "address": "1621 West Broad Street, Richmond, VA, 23220, US",
+   "price_display": "$18.54",
+   "free": false,
+   "table_price": null,
+   "tiers": [
+    {
+     "name": "General Admissions",
+     "base": 15.0,
+     "fee": 3.54,
+     "total": 18.54,
+     "status": ""
+    }
+   ],
+   "ticket_url": "https://app.opendate.io/confirms/801939/web_orders/new"
+  },
+  {
    "id": "fenne-lily-06-mar",
    "title": "Fenne Lily, Sluice",
    "date": "2027-03-06",
@@ -1093,6 +1118,31 @@
     }
    ],
    "ticket_url": "https://app.opendate.io/confirms/750117/web_orders/new"
+  },
+  {
+   "id": "shayfer-james-w-candi-carpenter-06-may",
+   "title": "Shayfer James w/ Candi Carpenter",
+   "date": "2027-05-06",
+   "doors": "7:00 PM",
+   "show_time": "8:00 PM",
+   "venue": "The Camel",
+   "url": "https://www.thecamel.org/shows/shayfer-james-w-candi-carpenter-06-may",
+   "kind": "m",
+   "age": "All Ages",
+   "address": "1621 West Broad Street, Richmond, VA, 23220, US",
+   "price_display": "$25.25",
+   "free": false,
+   "table_price": null,
+   "tiers": [
+    {
+     "name": "Advance",
+     "base": 20.0,
+     "fee": 5.25,
+     "total": 25.25,
+     "status": "Sales start December 04, 2026"
+    }
+   ],
+   "ticket_url": "https://app.opendate.io/confirms/795527/web_orders/new"
   }
  ]
 }

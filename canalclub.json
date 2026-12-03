@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T02:50:34-05:00",
+ "updated": "2026-12-03T07:31:57-05:00",
  "venues": [
   "The Canal Club"
  ],
@@ -190,6 +190,23 @@
    "table_price": null,
    "tiers": [],
    "ticket_url": "https://www.tixr.com/groups/thecanalclub/events/here-comes-your-band-pixies-tribute-216232"
+  },
+  {
+   "id": "canalclub-2027-01-28-madball-the-s-e-t-cold-hard-steel-negative-force",
+   "title": "MADBALL, The S.E.T., Cold Hard Steel, Negative Force",
+   "date": "2027-01-28",
+   "doors": "6:00 PM",
+   "show_time": "7:00 PM",
+   "venue": "The Canal Club",
+   "url": "https://www.tixr.com/groups/thecanalclub/events/madball-216186",
+   "kind": "m",
+   "age": "",
+   "address": "Richmond, VA",
+   "price_display": "",
+   "free": false,
+   "table_price": null,
+   "tiers": [],
+   "ticket_url": "https://www.tixr.com/groups/thecanalclub/events/madball-216186"
   },
   {
    "id": "canalclub-2027-01-29-fade-to-black-a-tribute-to-metallica",

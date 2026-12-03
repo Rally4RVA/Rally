@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T02:47:27-05:00",
+ "updated": "2026-12-03T07:28:57-05:00",
  "venues": [
   "Main Line Brewery"
  ],
@@ -22,6 +22,23 @@
    "ticket_url": "https://www.mainlinerva.com/eventsatmainline/route-64-band-2"
   },
   {
+   "id": "mainline-2026-12-05-everwild",
+   "title": "Everwild",
+   "date": "2026-12-05",
+   "doors": "",
+   "show_time": "2:00 PM",
+   "venue": "Main Line Brewery",
+   "url": "https://www.mainlinerva.com/eventsatmainline/everwild-1",
+   "kind": "m",
+   "age": "",
+   "address": "1603 Ownby Ln, Richmond, VA",
+   "price_display": "Free",
+   "free": true,
+   "table_price": null,
+   "tiers": [],
+   "ticket_url": "https://www.mainlinerva.com/eventsatmainline/everwild-1"
+  },
+  {
    "id": "mainline-2026-12-05-three-days-ride-from-bakersfield",
    "title": "Three Days Ride from bakersfield",
    "date": "2026-12-05",
@@ -37,6 +54,40 @@
    "table_price": null,
    "tiers": [],
    "ticket_url": "https://www.mainlinerva.com/eventsatmainline/three-days-ride"
+  },
+  {
+   "id": "mainline-2026-12-06-the-jonesin-souls-trio",
+   "title": "The Jonesin' Souls Trio",
+   "date": "2026-12-06",
+   "doors": "",
+   "show_time": "3:00 PM",
+   "venue": "Main Line Brewery",
+   "url": "https://www.mainlinerva.com/eventsatmainline/the-jonesin-souls-trio",
+   "kind": "m",
+   "age": "",
+   "address": "1603 Ownby Ln, Richmond, VA",
+   "price_display": "Free",
+   "free": true,
+   "table_price": null,
+   "tiers": [],
+   "ticket_url": "https://www.mainlinerva.com/eventsatmainline/the-jonesin-souls-trio"
+  },
+  {
+   "id": "mainline-2026-12-06-new-friend-social",
+   "title": "New Friend Social",
+   "date": "2026-12-06",
+   "doors": "",
+   "show_time": "3:00 PM",
+   "venue": "Main Line Brewery",
+   "url": "https://www.mainlinerva.com/eventsatmainline/new-friend-social-2",
+   "kind": "m",
+   "age": "",
+   "address": "1603 Ownby Ln, Richmond, VA",
+   "price_display": "Free",
+   "free": true,
+   "table_price": null,
+   "tiers": [],
+   "ticket_url": "https://www.mainlinerva.com/eventsatmainline/new-friend-social-2"
   },
   {
    "id": "mainline-2026-12-11-jingle-jangle-jamboree",
@@ -71,6 +122,23 @@
    "table_price": null,
    "tiers": [],
    "ticket_url": "https://www.mainlinerva.com/eventsatmainline/river-city-wranglerz-holiday-party-toys-for-tots-collection-lighted-jeep-show"
+  },
+  {
+   "id": "mainline-2026-12-18-raizin-caine",
+   "title": "raizin caine",
+   "date": "2026-12-18",
+   "doors": "",
+   "show_time": "6:00 PM",
+   "venue": "Main Line Brewery",
+   "url": "https://www.mainlinerva.com/eventsatmainline/r5ivpyotd1fds46qznl3jgdsowhpdf",
+   "kind": "m",
+   "age": "",
+   "address": "1603 Ownby Ln, Richmond, VA",
+   "price_display": "Free",
+   "free": true,
+   "table_price": null,
+   "tiers": [],
+   "ticket_url": "https://www.mainlinerva.com/eventsatmainline/r5ivpyotd1fds46qznl3jgdsowhpdf"
   },
   {
    "id": "mainline-2027-01-28-shakedown-citi",

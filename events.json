@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T02:52:10-05:00",
+ "updated": "2026-12-03T07:33:31-05:00",
  "venues": [
   "The Camel",
   "Cobra Cabana",
@@ -22,158 +22,6 @@
   "Bottoms Up Pizza"
  ],
  "events": [
-  {
-   "id": "northside-2026-12-02-ramona-martinez",
-   "title": "Ramona Martinez",
-   "date": "2026-12-02",
-   "doors": "",
-   "show_time": "",
-   "venue": "Northside Grille",
-   "url": "https://www.thenorthsidegrille.com/band-calendar",
-   "kind": "m",
-   "age": "",
-   "address": "1217 Bellevue Ave, Richmond, VA",
-   "price_display": "Free",
-   "free": true,
-   "table_price": null,
-   "tiers": [],
-   "ticket_url": "https://www.thenorthsidegrille.com/band-calendar"
-  },
-  {
-   "id": "brambly-2026-12-02-wine-down-wednesdays",
-   "title": "Wine Down Wednesdays",
-   "date": "2026-12-02",
-   "doors": "",
-   "show_time": "",
-   "venue": "Brambly Park",
-   "url": "https://www.bramblypark.com/eventscalendar",
-   "kind": "o",
-   "age": "",
-   "address": "1708 Belleville St, Richmond, VA",
-   "price_display": "",
-   "free": false,
-   "table_price": null,
-   "tiers": [],
-   "ticket_url": "https://www.bramblypark.com/eventscalendar"
-  },
-  {
-   "id": "bb-2026-12-02-bit-brigade-performs-the-legend-of-zelda-castlevania-tetris-",
-   "title": "BIT BRIGADE PERFORMS “THE LEGEND OF ZELDA” + “CASTLEVANIA” + “TETRIS” LIVE, SLOWLY CRUSHED",
-   "date": "2026-12-02",
-   "doors": "6:30 PM",
-   "show_time": "",
-   "venue": "Richmond Music Hall",
-   "url": "https://thebroadberry.com/event/bit-brigade-performs-the-legend-of-zelda-castlevania-tetris-live-w-slowly-crushed/richmond-music-hall/richmond-virginia/",
-   "kind": "m",
-   "age": "",
-   "address": "",
-   "price_display": "Pricier tickets",
-   "free": false,
-   "table_price": null,
-   "tiers": [],
-   "ticket_url": "https://thebroadberry.com/event/bit-brigade-performs-the-legend-of-zelda-castlevania-tetris-live-w-slowly-crushed/richmond-music-hall/richmond-virginia/"
-  },
-  {
-   "id": "gallery5-2026-12-02-my-cousin-s-girlfriend-s-house-seneca-burns-shotclock-235-wa",
-   "title": "My Cousin's Girlfriend's House, Seneca Burns, Shotclock, 235-Ways",
-   "date": "2026-12-02",
-   "doors": "",
-   "show_time": "7:00 PM",
-   "venue": "Gallery5",
-   "url": "https://gallery5arts.org/calendar/my-cousins-girlfriends-house-seneca-burns-shotclock-235-ways",
-   "kind": "m",
-   "age": "",
-   "address": "200 W Marshall St, Richmond, VA",
-   "price_display": "$17.85",
-   "free": false,
-   "table_price": null,
-   "tiers": [],
-   "ticket_url": "https://www.eventbrite.com/e/my-cousins-girlfriends-house-seneca-burns-shotclock-235-ways-tickets-2004110825428"
-  },
-  {
-   "id": "woman-crush-wednesday-front-yard-s-record-release-w-becoming-nospaces-02-dec",
-   "title": "Woman Crush Wednesday: Front Yard, Becoming, Nospaces",
-   "date": "2026-12-02",
-   "doors": "7:00 PM",
-   "show_time": "8:00 PM",
-   "venue": "The Camel",
-   "url": "https://www.thecamel.org/shows/woman-crush-wednesday-front-yard-s-record-release-w-becoming-nospaces-02-dec",
-   "kind": "m",
-   "age": "All Ages",
-   "address": "1621 West Broad Street, Richmond, VA, 23220, US",
-   "price_display": "$15.44",
-   "free": false,
-   "table_price": null,
-   "tiers": [
-    {
-     "name": "General Admissions",
-     "base": 12.0,
-     "fee": 3.44,
-     "total": 15.44,
-     "status": ""
-    }
-   ],
-   "ticket_url": "https://app.opendate.io/confirms/788249/web_orders/new"
-  },
-  {
-   "id": "bandito-2026-12-02-my-wife-s-an-angel-cyber-twin-black-lords",
-   "title": "My Wife's An Angel, Cyber Twin, Black Lords",
-   "date": "2026-12-02",
-   "doors": "7:00 PM",
-   "show_time": "8:00 PM",
-   "venue": "Bandito's Burrito Lounge",
-   "url": "https://app.opendate.io/e/my-wife-s-an-angel-cyber-twin-black-lords-december-02-2026-804737",
-   "kind": "m",
-   "age": "18+",
-   "address": "2905 Patterson Ave, Richmond, VA",
-   "price_display": "$12 door",
-   "free": false,
-   "table_price": null,
-   "tiers": [
-    {
-     "name": "Doors 7pm // Show 8pm",
-     "base": 12.0,
-     "fee": 0.0,
-     "total": 12.0,
-     "status": ""
-    }
-   ],
-   "ticket_url": "https://app.opendate.io/e/my-wife-s-an-angel-cyber-twin-black-lords-december-02-2026-804737"
-  },
-  {
-   "id": "reveler-2026-12-02-funk-soul-party-a-jam-session-featuring-therochelle-sign-o-t-8-00-pm",
-   "title": "Funk + Soul Party! A Jam Session Featuring Therochelle & Sign 'O' The Times",
-   "date": "2026-12-02",
-   "doors": "",
-   "show_time": "8:00 PM",
-   "venue": "Révéler",
-   "url": "https://www.revelerexperiences.com/event/funk-soul-party-12022026",
-   "kind": "m",
-   "age": "",
-   "address": "3108 W Cary St, Richmond, VA",
-   "price_display": "$8",
-   "free": false,
-   "table_price": null,
-   "tiers": [],
-   "ticket_url": "https://buytickets.at/reveler/1515983"
-  },
-  {
-   "id": "gettight-2026-12-02-acid-s-groove-presented-by-hip-hop-henry-billy-crystal-finge-9-00-pm",
-   "title": "ACID’S GROOVE: PRESENTED BY HIP HOP HENRY, BILLY CRYSTAL FINGERS",
-   "date": "2026-12-02",
-   "doors": "",
-   "show_time": "9:00 PM",
-   "venue": "The Get Tight Lounge",
-   "url": "https://calendar.gettightrva.com/shows/acid-s-groove-presented-by-hip-hop-henry-billy-crystal-fingers-02-dec",
-   "kind": "m",
-   "age": "21+",
-   "address": "Richmond, VA",
-   "price_display": "Free",
-   "free": true,
-   "table_price": null,
-   "tiers": [],
-   "ticket_url": "https://calendar.gettightrva.com/shows/acid-s-groove-presented-by-hip-hop-henry-billy-crystal-fingers-02-dec"
-  },
   {
    "id": "northside-2026-12-03-the-grain-hoppers",
    "title": "The Grain Hoppers",
@@ -624,6 +472,23 @@
    "ticket_url": "https://app.opendate.io/confirms/794314/web_orders/new"
   },
   {
+   "id": "mainline-2026-12-05-everwild",
+   "title": "Everwild",
+   "date": "2026-12-05",
+   "doors": "",
+   "show_time": "2:00 PM",
+   "venue": "Main Line Brewery",
+   "url": "https://www.mainlinerva.com/eventsatmainline/everwild-1",
+   "kind": "m",
+   "age": "",
+   "address": "1603 Ownby Ln, Richmond, VA",
+   "price_display": "Free",
+   "free": true,
+   "table_price": null,
+   "tiers": [],
+   "ticket_url": "https://www.mainlinerva.com/eventsatmainline/everwild-1"
+  },
+  {
    "id": "reveler-2026-12-05-nicole-mitchell-joe-westerlund-3-00-pm",
    "title": "Nicole Mitchell + Joe Westerlund",
    "date": "2026-12-05",
@@ -808,6 +673,40 @@
     }
    ],
    "ticket_url": "https://app.opendate.io/confirms/799048/web_orders/new"
+  },
+  {
+   "id": "mainline-2026-12-06-the-jonesin-souls-trio",
+   "title": "The Jonesin' Souls Trio",
+   "date": "2026-12-06",
+   "doors": "",
+   "show_time": "3:00 PM",
+   "venue": "Main Line Brewery",
+   "url": "https://www.mainlinerva.com/eventsatmainline/the-jonesin-souls-trio",
+   "kind": "m",
+   "age": "",
+   "address": "1603 Ownby Ln, Richmond, VA",
+   "price_display": "Free",
+   "free": true,
+   "table_price": null,
+   "tiers": [],
+   "ticket_url": "https://www.mainlinerva.com/eventsatmainline/the-jonesin-souls-trio"
+  },
+  {
+   "id": "mainline-2026-12-06-new-friend-social",
+   "title": "New Friend Social",
+   "date": "2026-12-06",
+   "doors": "",
+   "show_time": "3:00 PM",
+   "venue": "Main Line Brewery",
+   "url": "https://www.mainlinerva.com/eventsatmainline/new-friend-social-2",
+   "kind": "m",
+   "age": "",
+   "address": "1603 Ownby Ln, Richmond, VA",
+   "price_display": "Free",
+   "free": true,
+   "table_price": null,
+   "tiers": [],
+   "ticket_url": "https://www.mainlinerva.com/eventsatmainline/new-friend-social-2"
   },
   {
    "id": "reveler-2026-12-06-michael-winograd-and-the-honorable-mentshn-sponsored-by-the--4-00-pm",
@@ -1834,7 +1733,7 @@
    "kind": "m",
    "age": "18+",
    "address": "200 W Marshall St, Richmond, VA",
-   "price_display": "$12.51–$28.52",
+   "price_display": "",
    "free": false,
    "table_price": null,
    "tiers": [],
@@ -2329,6 +2228,23 @@
    "table_price": 15.0,
    "tiers": [],
    "ticket_url": "https://app.opendate.io/confirms/806095/web_orders/new"
+  },
+  {
+   "id": "mainline-2026-12-18-raizin-caine",
+   "title": "raizin caine",
+   "date": "2026-12-18",
+   "doors": "",
+   "show_time": "6:00 PM",
+   "venue": "Main Line Brewery",
+   "url": "https://www.mainlinerva.com/eventsatmainline/r5ivpyotd1fds46qznl3jgdsowhpdf",
+   "kind": "m",
+   "age": "",
+   "address": "1603 Ownby Ln, Richmond, VA",
+   "price_display": "Free",
+   "free": true,
+   "table_price": null,
+   "tiers": [],
+   "ticket_url": "https://www.mainlinerva.com/eventsatmainline/r5ivpyotd1fds46qznl3jgdsowhpdf"
   },
   {
    "id": "bb-2026-12-18-angela-autumn-clover-lynn",
@@ -3014,6 +2930,23 @@
    "table_price": null,
    "tiers": [],
    "ticket_url": "https://buytickets.at/reveler/2546526"
+  },
+  {
+   "id": "northside-2026-12-27-prabir",
+   "title": "Prabir",
+   "date": "2026-12-27",
+   "doors": "",
+   "show_time": "",
+   "venue": "Northside Grille",
+   "url": "https://www.thenorthsidegrille.com/band-calendar",
+   "kind": "m",
+   "age": "",
+   "address": "1217 Bellevue Ave, Richmond, VA",
+   "price_display": "Free",
+   "free": true,
+   "table_price": null,
+   "tiers": [],
+   "ticket_url": "https://www.thenorthsidegrille.com/band-calendar"
   },
   {
    "id": "drag-brunch-sleigh-what-27-dec",
@@ -3793,6 +3726,31 @@
    "ticket_url": "https://thebroadberry.com/event/the-jack-wharff-band-the-coming-home-world-tour-2027/the-broadberry-2/richmond-virginia/"
   },
   {
+   "id": "grateful-jed-23-jan",
+   "title": "Grateful Jed",
+   "date": "2027-01-23",
+   "doors": "7:00 PM",
+   "show_time": "8:00 PM",
+   "venue": "The Camel",
+   "url": "https://www.thecamel.org/shows/grateful-jed-23-jan",
+   "kind": "m",
+   "age": "All Ages",
+   "address": "1621 West Broad Street, Richmond, VA, 23220, US",
+   "price_display": "$18.54",
+   "free": false,
+   "table_price": null,
+   "tiers": [
+    {
+     "name": "Advance (1)",
+     "base": 15.0,
+     "fee": 3.54,
+     "total": 18.54,
+     "status": ""
+    }
+   ],
+   "ticket_url": "https://app.opendate.io/confirms/747431/web_orders/new"
+  },
+  {
    "id": "canalclub-2027-01-23-here-comes-your-band-pixies-tribute-are-ya-madferit-oasis-tr",
    "title": "HERE COMES YOUR BAND: PIXIES TRIBUTE, Are Ya Madferit: Oasis Tribute, Philco",
    "date": "2027-01-23",
@@ -3859,6 +3817,23 @@
    "table_price": null,
    "tiers": [],
    "ticket_url": "https://www.mainlinerva.com/eventsatmainline/shakedown-citi-1"
+  },
+  {
+   "id": "canalclub-2027-01-28-madball-the-s-e-t-cold-hard-steel-negative-force",
+   "title": "MADBALL, The S.E.T., Cold Hard Steel, Negative Force",
+   "date": "2027-01-28",
+   "doors": "6:00 PM",
+   "show_time": "7:00 PM",
+   "venue": "The Canal Club",
+   "url": "https://www.tixr.com/groups/thecanalclub/events/madball-216186",
+   "kind": "m",
+   "age": "",
+   "address": "Richmond, VA",
+   "price_display": "",
+   "free": false,
+   "table_price": null,
+   "tiers": [],
+   "ticket_url": "https://www.tixr.com/groups/thecanalclub/events/madball-216186"
   },
   {
    "id": "reveler-2027-01-29-skydog-unplugged-",
@@ -4556,6 +4531,31 @@
    "ticket_url": "https://thebroadberry.com/event/kendall-street-company-night-2/the-broadberry-2/richmond-virginia/"
   },
   {
+   "id": "scarab-ultimate-price-recoil-earth-to-heaven-brawler-unit-27-feb",
+   "title": "Scarab, Ultimate Price, Recoil, Earth To Heaven, Brawler Unit",
+   "date": "2027-02-27",
+   "doors": "7:00 PM",
+   "show_time": "8:00 PM",
+   "venue": "The Camel",
+   "url": "https://www.thecamel.org/shows/scarab-ultimate-price-recoil-earth-to-heaven-brawler-unit-27-feb",
+   "kind": "m",
+   "age": "All Ages",
+   "address": "1621 West Broad Street, Richmond, VA, 23220, US",
+   "price_display": "$18.54",
+   "free": false,
+   "table_price": null,
+   "tiers": [
+    {
+     "name": "General Admissions",
+     "base": 15.0,
+     "fee": 3.54,
+     "total": 18.54,
+     "status": ""
+    }
+   ],
+   "ticket_url": "https://app.opendate.io/confirms/801939/web_orders/new"
+  },
+  {
    "id": "bb-2027-02-28-little-stranger-broken-hearted-boys-tour-shwayze-and-damn-sk",
    "title": "LITTLE STRANGER: BROKEN HEARTED BOYS TOUR, SHWAYZE AND DAMN SKIPPY",
    "date": "2027-02-28",
@@ -4588,6 +4588,23 @@
    "table_price": null,
    "tiers": [],
    "ticket_url": "https://shotgun.live/en/events/planet-had2-k3oni"
+  },
+  {
+   "id": "bb-2027-03-06-mitchell-ferguson",
+   "title": "MITCHELL FERGUSON",
+   "date": "2027-03-06",
+   "doors": "7:00 PM",
+   "show_time": "",
+   "venue": "Richmond Music Hall",
+   "url": "https://thebroadberry.com/event/mitchell-ferguson/richmond-music-hall/richmond-virginia/",
+   "kind": "m",
+   "age": "",
+   "address": "",
+   "price_display": "Pricier tickets",
+   "free": false,
+   "table_price": null,
+   "tiers": [],
+   "ticket_url": "https://thebroadberry.com/event/mitchell-ferguson/richmond-music-hall/richmond-virginia/"
   },
   {
    "id": "fenne-lily-06-mar",
@@ -4664,6 +4681,23 @@
    "table_price": null,
    "tiers": [],
    "ticket_url": "https://thebroadberry.com/event/gus-dapperton-4-dear-life-tour/the-broadberry-2/richmond-virginia/"
+  },
+  {
+   "id": "bb-2027-03-14-dizgo",
+   "title": "DIZGO",
+   "date": "2027-03-14",
+   "doors": "7:00 PM",
+   "show_time": "",
+   "venue": "The Broadberry",
+   "url": "https://thebroadberry.com/event/dizgo/the-broadberry-2/richmond-virginia/",
+   "kind": "m",
+   "age": "",
+   "address": "",
+   "price_display": "Pricier tickets",
+   "free": false,
+   "table_price": null,
+   "tiers": [],
+   "ticket_url": "https://thebroadberry.com/event/dizgo/the-broadberry-2/richmond-virginia/"
   },
   {
    "id": "canalclub-2027-03-14-narrow-head-soul-blind-knumears-seko",
@@ -4885,6 +4919,23 @@
    "ticket_url": "https://shotgun.live/en/events/planet-had2-koji-aiken-dnbinthedmv"
   },
   {
+   "id": "bb-2027-04-03-chris-knight",
+   "title": "CHRIS KNIGHT",
+   "date": "2027-04-03",
+   "doors": "7:00 PM",
+   "show_time": "",
+   "venue": "Richmond Music Hall",
+   "url": "https://thebroadberry.com/event/chris-knight-2/richmond-music-hall/richmond-virginia/",
+   "kind": "m",
+   "age": "",
+   "address": "",
+   "price_display": "Pricier tickets",
+   "free": false,
+   "table_price": null,
+   "tiers": [],
+   "ticket_url": "https://thebroadberry.com/event/chris-knight-2/richmond-music-hall/richmond-virginia/"
+  },
+  {
    "id": "bb-2027-04-04-robbie-fulks",
    "title": "ROBBIE FULKS",
    "date": "2027-04-04",
@@ -5003,6 +5054,23 @@
    "ticket_url": "https://app.opendate.io/confirms/750117/web_orders/new"
   },
   {
+   "id": "bb-2027-04-17-windhand-bat",
+   "title": "WINDHAND, BAT",
+   "date": "2027-04-17",
+   "doors": "7:30 PM",
+   "show_time": "",
+   "venue": "The Broadberry",
+   "url": "https://thebroadberry.com/event/windhand-w-bat/the-broadberry-2/richmond-virginia/",
+   "kind": "m",
+   "age": "",
+   "address": "",
+   "price_display": "Pricier tickets",
+   "free": false,
+   "table_price": null,
+   "tiers": [],
+   "ticket_url": "https://thebroadberry.com/event/windhand-w-bat/the-broadberry-2/richmond-virginia/"
+  },
+  {
    "id": "bb-2027-04-30-cursive-happy-hollow-20th-anniversary-small-brown-bike",
    "title": "CURSIVE: HAPPY HOLLOW 20TH ANNIVERSARY, SMALL BROWN BIKE",
    "date": "2027-04-30",
@@ -5018,6 +5086,31 @@
    "table_price": null,
    "tiers": [],
    "ticket_url": "https://thebroadberry.com/event/cursive-happy-hollow-20th-anniversary-w-small-brown-bike/the-broadberry-2/richmond-virginia/"
+  },
+  {
+   "id": "shayfer-james-w-candi-carpenter-06-may",
+   "title": "Shayfer James w/ Candi Carpenter",
+   "date": "2027-05-06",
+   "doors": "7:00 PM",
+   "show_time": "8:00 PM",
+   "venue": "The Camel",
+   "url": "https://www.thecamel.org/shows/shayfer-james-w-candi-carpenter-06-may",
+   "kind": "m",
+   "age": "All Ages",
+   "address": "1621 West Broad Street, Richmond, VA, 23220, US",
+   "price_display": "$25.25",
+   "free": false,
+   "table_price": null,
+   "tiers": [
+    {
+     "name": "Advance",
+     "base": 20.0,
+     "fee": 5.25,
+     "total": 25.25,
+     "status": "Sales start December 04, 2026"
+    }
+   ],
+   "ticket_url": "https://app.opendate.io/confirms/795527/web_orders/new"
   },
   {
    "id": "manual-loso-2027-05-07-planet-had2-ghost-friends",
