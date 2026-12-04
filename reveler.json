@@ -1,26 +1,9 @@
 {
- "updated": "2026-12-03T17:20:13-05:00",
+ "updated": "2026-12-04T13:58:22-05:00",
  "venues": [
   "Révéler"
  ],
  "events": [
-  {
-   "id": "reveler-2026-12-03-b-a-d-thursday-powerhouse-open-mic-for-vocalists-8-00-pm",
-   "title": "B.A.D. Thursday Powerhouse Open Mic For Vocalists",
-   "date": "2026-12-03",
-   "doors": "",
-   "show_time": "8:00 PM",
-   "venue": "Révéler",
-   "url": "https://www.revelerexperiences.com/event/b-a-d-thursday-12032026",
-   "kind": "m",
-   "age": "",
-   "address": "3108 W Cary St, Richmond, VA",
-   "price_display": "Sold out",
-   "free": false,
-   "table_price": null,
-   "tiers": [],
-   "ticket_url": "https://buytickets.at/reveler/2516239"
-  },
   {
    "id": "reveler-2026-12-04-black-janis-sam-reed-performs-the-music-of-janis-joplin-",
    "title": "Black Janis Sam Reed Performs The Music Of Janis Joplin",
@@ -598,6 +581,23 @@
    "table_price": null,
    "tiers": [],
    "ticket_url": "https://buytickets.at/reveler/2487137"
+  },
+  {
+   "id": "reveler-2027-01-07-b-a-d-thursday-powerhouse-open-mic-for-vocalists-8-00-pm",
+   "title": "B.A.D. Thursday Powerhouse Open Mic For Vocalists",
+   "date": "2027-01-07",
+   "doors": "",
+   "show_time": "8:00 PM",
+   "venue": "Révéler",
+   "url": "https://www.revelerexperiences.com/event/b-a-d-thursday-01072027",
+   "kind": "m",
+   "age": "",
+   "address": "3108 W Cary St, Richmond, VA",
+   "price_display": "$25",
+   "free": false,
+   "table_price": null,
+   "tiers": [],
+   "ticket_url": "https://buytickets.at/reveler/2568755"
   },
   {
    "id": "reveler-2027-01-16-horsehead-transcendental-hesitation-album-release-8-00-pm",

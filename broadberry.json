@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T17:17:25-05:00",
+ "updated": "2026-12-04T13:55:36-05:00",
  "venues": [
   "Richmond Music Hall",
   "The Broadberry",
@@ -345,6 +345,23 @@
    "table_price": null,
    "tiers": [],
    "ticket_url": "https://thebroadberry.com/event/nye-at-the-broadberry-feat-1996-and-kevin-murder/the-broadberry-2/richmond-virginia/"
+  },
+  {
+   "id": "bb-2027-01-02-what-the-dance-presents-preacher-s-daughters-lisbeth-vs-ethe",
+   "title": "What the Dance Presents ⋆˙♱ PREACHER’S DAUGHTERS – LISBETH VS. ETHEL NIGHT ♱˙⋆ (18+)",
+   "date": "2027-01-02",
+   "doors": "9:00 PM",
+   "show_time": "",
+   "venue": "The Broadberry",
+   "url": "https://thebroadberry.com/event/%e2%8b%86%cb%99%e2%99%b1-preachers-daughters-lisbeth-vs-ethel-night-%e2%99%b1%cb%99%e2%8b%86-18/the-broadberry-2/richmond-virginia/",
+   "kind": "m",
+   "age": "18+",
+   "address": "",
+   "price_display": "Pricier tickets",
+   "free": false,
+   "table_price": null,
+   "tiers": [],
+   "ticket_url": "https://thebroadberry.com/event/%e2%8b%86%cb%99%e2%99%b1-preachers-daughters-lisbeth-vs-ethel-night-%e2%99%b1%cb%99%e2%8b%86-18/the-broadberry-2/richmond-virginia/"
   },
   {
    "id": "bb-2027-01-06-cash-only-tony-s-lorraine-ostraca-and-gif-from-god",

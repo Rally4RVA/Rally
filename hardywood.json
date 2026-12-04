@@ -1,26 +1,9 @@
 {
- "updated": "2026-12-03T17:18:08-05:00",
+ "updated": "2026-12-04T13:56:16-05:00",
  "venues": [
   "Hardywood"
  ],
  "events": [
-  {
-   "id": "hardywood-2026-12-03-holiday-wreath-making",
-   "title": "Holiday Wreath Making",
-   "date": "2026-12-03",
-   "doors": "",
-   "show_time": "6:00 PM",
-   "venue": "Hardywood",
-   "url": "https://www.hardywood.com/richmond-events/holiday-wreath-making-2",
-   "kind": "o",
-   "age": "",
-   "address": "2410 Ownby Ln, Richmond, VA",
-   "price_display": "Free",
-   "free": true,
-   "table_price": null,
-   "tiers": [],
-   "ticket_url": "https://www.hardywood.com/richmond-events/holiday-wreath-making-2"
-  },
   {
    "id": "hardywood-2026-12-08-high-five-trivia-every-tuesday",
    "title": "High Five Trivia - Every Tuesday!",
@@ -54,6 +37,23 @@
    "table_price": null,
    "tiers": [],
    "ticket_url": "https://www.hardywood.com/richmond-events/drag-bingo-08-zlmh5-s3xdy-tea5d-97z69-54fc2-c7mrg-4he4d-mlkmc-p8ygr-fjd2b-57zx8-4es2z-m566e-nlxsx-nzb4y-wxjg6-xhba8-4hh2a-jkpgz-z9693-szg5p-fmcsb-6k5cl-skz9t-mg6l2"
+  },
+  {
+   "id": "hardywood-2026-12-12-punks-for-presents-2026",
+   "title": "Punks For Presents 2026",
+   "date": "2026-12-12",
+   "doors": "",
+   "show_time": "2:00 PM",
+   "venue": "Hardywood",
+   "url": "https://www.hardywood.com/richmond-events/punks-for-presents-2026",
+   "kind": "o",
+   "age": "",
+   "address": "2410 Ownby Ln, Richmond, VA",
+   "price_display": "Free",
+   "free": true,
+   "table_price": null,
+   "tiers": [],
+   "ticket_url": "https://www.hardywood.com/richmond-events/punks-for-presents-2026"
   },
   {
    "id": "hardywood-2026-12-13-smiles-with-santa-12-13",

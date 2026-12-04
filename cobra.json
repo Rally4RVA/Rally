@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T17:17:13-05:00",
+ "updated": "2026-12-04T13:55:24-05:00",
  "venues": [
   "Cobra Cabana"
  ],
@@ -20,6 +20,23 @@
    "table_price": null,
    "tiers": [],
    "ticket_url": "https://www.eventbrite.com/e/1219-deceased-vigil-amputee-at-cobra-cabana-tickets-2005215779375"
+  },
+  {
+   "id": "cobra-2005970383416",
+   "title": "2/14/27 KNOLL at Cobra Cabana",
+   "date": "2027-02-14",
+   "doors": "",
+   "show_time": "6:00 PM",
+   "venue": "Cobra Cabana",
+   "url": "https://www.eventbrite.com/e/21427-knoll-at-cobra-cabana-tickets-2005970383416",
+   "kind": "m",
+   "age": "",
+   "address": "901 W Marshall St, Richmond, VA",
+   "price_display": "$21.05",
+   "free": false,
+   "table_price": null,
+   "tiers": [],
+   "ticket_url": "https://www.eventbrite.com/e/21427-knoll-at-cobra-cabana-tickets-2005970383416"
   },
   {
    "id": "cobra-2005602876192",

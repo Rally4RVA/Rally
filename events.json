@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T17:23:00-05:00",
+ "updated": "2026-12-04T14:01:09-05:00",
  "venues": [
   "The Camel",
   "Cobra Cabana",
@@ -23,150 +23,6 @@
   "Bottoms Up Pizza"
  ],
  "events": [
-  {
-   "id": "northside-2026-12-03-the-grain-hoppers",
-   "title": "The Grain Hoppers",
-   "date": "2026-12-03",
-   "doors": "",
-   "show_time": "",
-   "venue": "Northside Grille",
-   "url": "https://www.thenorthsidegrille.com/band-calendar",
-   "kind": "m",
-   "age": "",
-   "address": "1217 Bellevue Ave, Richmond, VA",
-   "price_display": "Free",
-   "free": true,
-   "table_price": null,
-   "tiers": [],
-   "ticket_url": "https://www.thenorthsidegrille.com/band-calendar"
-  },
-  {
-   "id": "literary-open-mic-03-dec",
-   "title": "Literary Open Mic",
-   "date": "2026-12-03",
-   "doors": "5:00 PM",
-   "show_time": "5:30 PM",
-   "venue": "The Camel",
-   "url": "https://www.thecamel.org/shows/literary-open-mic-03-dec",
-   "kind": "m",
-   "age": "All Ages",
-   "address": "1621 West Broad Street, Richmond, VA, 23220, US",
-   "price_display": "",
-   "free": false,
-   "table_price": null,
-   "tiers": [],
-   "ticket_url": "https://app.opendate.io/confirms/806090/web_orders/new"
-  },
-  {
-   "id": "hardywood-2026-12-03-holiday-wreath-making",
-   "title": "Holiday Wreath Making",
-   "date": "2026-12-03",
-   "doors": "",
-   "show_time": "6:00 PM",
-   "venue": "Hardywood",
-   "url": "https://www.hardywood.com/richmond-events/holiday-wreath-making-2",
-   "kind": "o",
-   "age": "",
-   "address": "2410 Ownby Ln, Richmond, VA",
-   "price_display": "Free",
-   "free": true,
-   "table_price": null,
-   "tiers": [],
-   "ticket_url": "https://www.hardywood.com/richmond-events/holiday-wreath-making-2"
-  },
-  {
-   "id": "gallery5-2026-12-03-community-care-night-winter-witch-drink-draw-with-rva-krampu",
-   "title": "Community Care Night: Winter Witch Drink & Draw with RVA Krampusnacht | 18+",
-   "date": "2026-12-03",
-   "doors": "",
-   "show_time": "7:00 PM",
-   "venue": "Gallery5",
-   "url": "https://gallery5arts.org/calendar/community-care-night-winter-witch-drink-draw-with-rva-krampusnacht",
-   "kind": "m",
-   "age": "",
-   "address": "200 W Marshall St, Richmond, VA",
-   "price_display": "Free",
-   "free": true,
-   "table_price": null,
-   "tiers": [],
-   "ticket_url": "https://gallery5arts.org/calendar/community-care-night-winter-witch-drink-draw-with-rva-krampusnacht"
-  },
-  {
-   "id": "benefit-show-for-john-dietz-feat-dilemmas-saint-frances-dawning-03-dec",
-   "title": "Benefit Show for John Dietz feat: Dilemmas, Saint Frances, Saccharine Bullshit Dog Photo, Dawning",
-   "date": "2026-12-03",
-   "doors": "7:00 PM",
-   "show_time": "8:00 PM",
-   "venue": "The Camel",
-   "url": "https://www.thecamel.org/shows/benefit-show-for-john-dietz-feat-dilemmas-saint-frances-dawning-03-dec",
-   "kind": "m",
-   "age": "All Ages",
-   "address": "1621 West Broad Street, Richmond, VA, 23220, US",
-   "price_display": "$13.22",
-   "free": false,
-   "table_price": null,
-   "tiers": [
-    {
-     "name": "General Admissions",
-     "base": 10.0,
-     "fee": 3.22,
-     "total": 13.22,
-     "status": ""
-    }
-   ],
-   "ticket_url": "https://app.opendate.io/confirms/798695/web_orders/new"
-  },
-  {
-   "id": "bandito-2026-12-03-manas-stephen-vitiello-jim-strong-and-opera-benezet-s-sutton",
-   "title": "MANAS, Stephen Vitiello, Jim Strong and Opera Benezet, S. Sutton, Molasses",
-   "date": "2026-12-03",
-   "doors": "7:00 PM",
-   "show_time": "8:00 PM",
-   "venue": "Bandito's Burrito Lounge",
-   "url": "https://app.opendate.io/e/manas-stephen-vitiello-jim-strong-and-opera-benezet-s-sutton-molasses-december-03-2026-798998",
-   "kind": "m",
-   "age": "18+",
-   "address": "2905 Patterson Ave, Richmond, VA",
-   "price_display": "",
-   "free": false,
-   "table_price": null,
-   "tiers": [],
-   "ticket_url": "https://app.opendate.io/e/manas-stephen-vitiello-jim-strong-and-opera-benezet-s-sutton-molasses-december-03-2026-798998"
-  },
-  {
-   "id": "reveler-2026-12-03-b-a-d-thursday-powerhouse-open-mic-for-vocalists-8-00-pm",
-   "title": "B.A.D. Thursday Powerhouse Open Mic For Vocalists",
-   "date": "2026-12-03",
-   "doors": "",
-   "show_time": "8:00 PM",
-   "venue": "Révéler",
-   "url": "https://www.revelerexperiences.com/event/b-a-d-thursday-12032026",
-   "kind": "m",
-   "age": "",
-   "address": "3108 W Cary St, Richmond, VA",
-   "price_display": "Sold out",
-   "free": false,
-   "table_price": null,
-   "tiers": [],
-   "ticket_url": "https://buytickets.at/reveler/2516239"
-  },
-  {
-   "id": "gettight-2026-12-03-house-night-xav-10-00-pm",
-   "title": "HOUSE NIGHT: XAV",
-   "date": "2026-12-03",
-   "doors": "",
-   "show_time": "10:00 PM",
-   "venue": "The Get Tight Lounge",
-   "url": "https://calendar.gettightrva.com/shows/house-night-elliott-03-dec",
-   "kind": "m",
-   "age": "21+",
-   "address": "Richmond, VA",
-   "price_display": "Free",
-   "free": true,
-   "table_price": null,
-   "tiers": [],
-   "ticket_url": "https://calendar.gettightrva.com/shows/house-night-elliott-03-dec"
-  },
   {
    "id": "reveler-2026-12-04-black-janis-sam-reed-performs-the-music-of-janis-joplin-",
    "title": "Black Janis Sam Reed Performs The Music Of Janis Joplin",
@@ -382,7 +238,7 @@
    "kind": "m",
    "age": "All Ages",
    "address": "1621 West Broad Street, Richmond, VA, 23220, US",
-   "price_display": "$13.22",
+   "price_display": "$15.44 door",
    "free": false,
    "table_price": null,
    "tiers": [
@@ -391,6 +247,13 @@
      "base": 10.0,
      "fee": 3.22,
      "total": 13.22,
+     "status": "Sale ended"
+    },
+    {
+     "name": "Day of Show",
+     "base": 12.0,
+     "fee": 3.44,
+     "total": 15.44,
      "status": ""
     }
    ],
@@ -1497,6 +1360,23 @@
    "ticket_url": "https://www.instagram.com/bottomsuppizza/"
   },
   {
+   "id": "hardywood-2026-12-12-punks-for-presents-2026",
+   "title": "Punks For Presents 2026",
+   "date": "2026-12-12",
+   "doors": "",
+   "show_time": "2:00 PM",
+   "venue": "Hardywood",
+   "url": "https://www.hardywood.com/richmond-events/punks-for-presents-2026",
+   "kind": "o",
+   "age": "",
+   "address": "2410 Ownby Ln, Richmond, VA",
+   "price_display": "Free",
+   "free": true,
+   "table_price": null,
+   "tiers": [],
+   "ticket_url": "https://www.hardywood.com/richmond-events/punks-for-presents-2026"
+  },
+  {
    "id": "bb-2026-12-12-rva-winter-jam-feat-willie-williams-band-slingshot-on-mars-a",
    "title": "RVA WINTER JAM FEAT. WILLIE WILLIAMS BAND, SLINGSHOT ON MARS, AND WHISKEY BANJO FOXTROT",
    "date": "2026-12-12",
@@ -1970,6 +1850,23 @@
    "ticket_url": "https://app.opendate.io/confirms/750387/web_orders/new"
   },
   {
+   "id": "gettight-2026-12-15-holiday-honky-tonk-9-00-pm",
+   "title": "HOLIDAY HONKY TONK!",
+   "date": "2026-12-15",
+   "doors": "",
+   "show_time": "9:00 PM",
+   "venue": "The Get Tight Lounge",
+   "url": "https://calendar.gettightrva.com/shows/holiday-honky-tonk-15-dec",
+   "kind": "m",
+   "age": "21+",
+   "address": "Richmond, VA",
+   "price_display": "Free",
+   "free": true,
+   "table_price": null,
+   "tiers": [],
+   "ticket_url": "https://calendar.gettightrva.com/shows/holiday-honky-tonk-15-dec"
+  },
+  {
    "id": "northside-2026-12-16-mackenzie-roark",
    "title": "Mackenzie Roark",
    "date": "2026-12-16",
@@ -2029,21 +1926,13 @@
    "venue": "The Camel",
    "url": "https://www.thecamel.org/shows/kyrie-luna-light-wiskeygogo-16-dec",
    "kind": "m",
-   "age": "All Ages",
-   "address": "1621 West Broad Street, Richmond, VA, 23220, US",
-   "price_display": "$13.22",
+   "age": "",
+   "address": "",
+   "price_display": "",
    "free": false,
    "table_price": null,
-   "tiers": [
-    {
-     "name": "Advance (1)",
-     "base": 10.0,
-     "fee": 3.22,
-     "total": 13.22,
-     "status": ""
-    }
-   ],
-   "ticket_url": "https://app.opendate.io/confirms/795173/web_orders/new"
+   "tiers": [],
+   "ticket_url": "https://app.opendate.io/forms/c0596fb2-9f37-4685-bb53-4e6481ec6bed"
   },
   {
    "id": "gettight-2026-12-16-acid-s-groove-presented-by-hip-hop-henry-billy-crystal-finge-9-00-pm",
@@ -2207,6 +2096,23 @@
    "ticket_url": "https://www.thenorthsidegrille.com/band-calendar"
   },
   {
+   "id": "recurring-bottomsuppizza-2026-12-18",
+   "title": "Live music (see Instagram for the band)",
+   "date": "2026-12-18",
+   "doors": "",
+   "show_time": "",
+   "venue": "Bottoms Up Pizza",
+   "url": "https://www.instagram.com/bottomsuppizza/",
+   "kind": "m",
+   "age": "",
+   "address": "1700 Dock St, Richmond, VA",
+   "price_display": "Free",
+   "free": true,
+   "table_price": null,
+   "tiers": [],
+   "ticket_url": "https://www.instagram.com/bottomsuppizza/"
+  },
+  {
    "id": "gallery5-2026-12-18-creative-community-happy-hour",
    "title": "Creative Community Happy Hour!",
    "date": "2026-12-18",
@@ -2233,20 +2139,12 @@
    "url": "https://www.thecamel.org/shows/beers-banjos-the-hot-seats-18-dec",
    "kind": "m",
    "age": "",
-   "address": "1621 West Broad Street, Richmond, VA, 23220, US",
+   "address": "",
    "price_display": "Free · $15 tables",
    "free": true,
    "table_price": 15.0,
-   "tiers": [
-    {
-     "name": "Seats up to 4",
-     "base": 18.54,
-     "fee": 0.0,
-     "total": 18.54,
-     "status": ""
-    }
-   ],
-   "ticket_url": "https://app.opendate.io/confirms/806095/web_orders/new"
+   "tiers": [],
+   "ticket_url": "https://app.opendate.io/forms/c0596fb2-9f37-4685-bb53-4e6481ec6bed"
   },
   {
    "id": "mainline-2026-12-18-raizin-caine",
@@ -2590,18 +2488,10 @@
    "kind": "m",
    "age": "All Ages",
    "address": "1621 West Broad Street, Richmond, VA, 23220, US",
-   "price_display": "$13.22",
+   "price_display": "",
    "free": false,
    "table_price": null,
-   "tiers": [
-    {
-     "name": "Advance (1)",
-     "base": 10.0,
-     "fee": 3.22,
-     "total": 13.22,
-     "status": ""
-    }
-   ],
+   "tiers": [],
    "ticket_url": "https://app.opendate.io/confirms/798097/web_orders/new"
   },
   {
@@ -2654,6 +2544,23 @@
    "table_price": null,
    "tiers": [],
    "ticket_url": "https://buytickets.at/reveler/1029950"
+  },
+  {
+   "id": "gettight-2026-12-21-5th-annual-get-tight-lounge-holiday-party-5-00-pm",
+   "title": "5TH ANNUAL GET TIGHT LOUNGE HOLIDAY PARTY",
+   "date": "2026-12-21",
+   "doors": "",
+   "show_time": "5:00 PM",
+   "venue": "The Get Tight Lounge",
+   "url": "https://calendar.gettightrva.com/shows/5th-annual-get-tight-lounge-holiday-party-21-dec",
+   "kind": "m",
+   "age": "All Ages",
+   "address": "Richmond, VA",
+   "price_display": "Free",
+   "free": true,
+   "table_price": null,
+   "tiers": [],
+   "ticket_url": "https://calendar.gettightrva.com/shows/5th-annual-get-tight-lounge-holiday-party-21-dec"
   },
   {
    "id": "reveler-2026-12-21-woo-woo-fest-featuring-caroline-scruggs-and-prabir-7-00-pm",
@@ -3323,6 +3230,23 @@
    "ticket_url": "https://app.opendate.io/e/ffo-chillin-suntitle-sowing-floodwall-january-02-2027-804726"
   },
   {
+   "id": "bb-2027-01-02-what-the-dance-presents-preacher-s-daughters-lisbeth-vs-ethe",
+   "title": "What the Dance Presents ⋆˙♱ PREACHER’S DAUGHTERS – LISBETH VS. ETHEL NIGHT ♱˙⋆ (18+)",
+   "date": "2027-01-02",
+   "doors": "9:00 PM",
+   "show_time": "",
+   "venue": "The Broadberry",
+   "url": "https://thebroadberry.com/event/%e2%8b%86%cb%99%e2%99%b1-preachers-daughters-lisbeth-vs-ethel-night-%e2%99%b1%cb%99%e2%8b%86-18/the-broadberry-2/richmond-virginia/",
+   "kind": "m",
+   "age": "18+",
+   "address": "",
+   "price_display": "Pricier tickets",
+   "free": false,
+   "table_price": null,
+   "tiers": [],
+   "ticket_url": "https://thebroadberry.com/event/%e2%8b%86%cb%99%e2%99%b1-preachers-daughters-lisbeth-vs-ethel-night-%e2%99%b1%cb%99%e2%8b%86-18/the-broadberry-2/richmond-virginia/"
+  },
+  {
    "id": "reveler-2027-01-03-reckoning-presents-workingman-s-beauty-3-00-pm",
    "title": "Reckoning Presents: Workingman'S Beauty",
    "date": "2027-01-03",
@@ -3423,6 +3347,23 @@
    "table_price": null,
    "tiers": [],
    "ticket_url": "https://thebroadberry.com/event/cash-only-tonys-w-lorraine-ostraca-and-gif-from-god/richmond-music-hall/richmond-virginia/"
+  },
+  {
+   "id": "reveler-2027-01-07-b-a-d-thursday-powerhouse-open-mic-for-vocalists-8-00-pm",
+   "title": "B.A.D. Thursday Powerhouse Open Mic For Vocalists",
+   "date": "2027-01-07",
+   "doors": "",
+   "show_time": "8:00 PM",
+   "venue": "Révéler",
+   "url": "https://www.revelerexperiences.com/event/b-a-d-thursday-01072027",
+   "kind": "m",
+   "age": "",
+   "address": "3108 W Cary St, Richmond, VA",
+   "price_display": "$25",
+   "free": false,
+   "table_price": null,
+   "tiers": [],
+   "ticket_url": "https://buytickets.at/reveler/2568755"
   },
   {
    "id": "hardywood-2027-01-09-tropical-christmas-3-with-kadencia-orchestra-three-kings-day",
@@ -4269,6 +4210,23 @@
    "ticket_url": "https://thebroadberry.com/event/dogpark-w-never-ending-fall/the-broadberry-2/richmond-virginia/"
   },
   {
+   "id": "cobra-2005970383416",
+   "title": "2/14/27 KNOLL at Cobra Cabana",
+   "date": "2027-02-14",
+   "doors": "",
+   "show_time": "6:00 PM",
+   "venue": "Cobra Cabana",
+   "url": "https://www.eventbrite.com/e/21427-knoll-at-cobra-cabana-tickets-2005970383416",
+   "kind": "m",
+   "age": "",
+   "address": "901 W Marshall St, Richmond, VA",
+   "price_display": "$21.05",
+   "free": false,
+   "table_price": null,
+   "tiers": [],
+   "ticket_url": "https://www.eventbrite.com/e/21427-knoll-at-cobra-cabana-tickets-2005970383416"
+  },
+  {
    "id": "beers-and-banjos-garden-variety-string-band-19-feb",
    "title": "Beers and Banjos: Garden Variety String Band",
    "date": "2027-02-19",
@@ -5078,15 +5036,7 @@
    "price_display": "Free · $15 tables",
    "free": true,
    "table_price": 15.0,
-   "tiers": [
-    {
-     "name": "Seats up to 4",
-     "base": 25.25,
-     "fee": 0.0,
-     "total": 25.25,
-     "status": ""
-    }
-   ],
+   "tiers": [],
    "ticket_url": "https://app.opendate.io/confirms/750117/web_orders/new"
   },
   {
@@ -5139,18 +5089,11 @@
    "table_price": null,
    "tiers": [
     {
-     "name": "Membership VIP",
-     "base": 25.25,
-     "fee": 0.0,
-     "total": 25.25,
-     "status": ""
-    },
-    {
      "name": "Advance",
      "base": 20.0,
      "fee": 5.25,
      "total": 25.25,
-     "status": "Sales start December 04, 2026"
+     "status": ""
     }
    ],
    "ticket_url": "https://app.opendate.io/confirms/795527/web_orders/new"

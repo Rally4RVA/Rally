@@ -1,26 +1,9 @@
 {
- "updated": "2026-12-03T17:19:11-05:00",
+ "updated": "2026-12-04T13:57:20-05:00",
  "venues": [
   "The Get Tight Lounge"
  ],
  "events": [
-  {
-   "id": "gettight-2026-12-03-house-night-xav-10-00-pm",
-   "title": "HOUSE NIGHT: XAV",
-   "date": "2026-12-03",
-   "doors": "",
-   "show_time": "10:00 PM",
-   "venue": "The Get Tight Lounge",
-   "url": "https://calendar.gettightrva.com/shows/house-night-elliott-03-dec",
-   "kind": "m",
-   "age": "21+",
-   "address": "Richmond, VA",
-   "price_display": "Free",
-   "free": true,
-   "table_price": null,
-   "tiers": [],
-   "ticket_url": "https://calendar.gettightrva.com/shows/house-night-elliott-03-dec"
-  },
   {
    "id": "gettight-2026-12-04-melodic-dj-10-00-pm",
    "title": "MELODIC (DJ)",
@@ -73,6 +56,23 @@
    "ticket_url": "https://calendar.gettightrva.com/shows/house-night-zanel-rozendo-10-dec"
   },
   {
+   "id": "gettight-2026-12-15-holiday-honky-tonk-9-00-pm",
+   "title": "HOLIDAY HONKY TONK!",
+   "date": "2026-12-15",
+   "doors": "",
+   "show_time": "9:00 PM",
+   "venue": "The Get Tight Lounge",
+   "url": "https://calendar.gettightrva.com/shows/holiday-honky-tonk-15-dec",
+   "kind": "m",
+   "age": "21+",
+   "address": "Richmond, VA",
+   "price_display": "Free",
+   "free": true,
+   "table_price": null,
+   "tiers": [],
+   "ticket_url": "https://calendar.gettightrva.com/shows/holiday-honky-tonk-15-dec"
+  },
+  {
    "id": "gettight-2026-12-16-acid-s-groove-presented-by-hip-hop-henry-billy-crystal-finge-9-00-pm",
    "title": "ACID’S GROOVE: PRESENTED BY HIP HOP HENRY, BILLY CRYSTAL FINGERS",
    "date": "2026-12-16",
@@ -122,6 +122,23 @@
    "table_price": null,
    "tiers": [],
    "ticket_url": "https://calendar.gettightrva.com/shows/hip-hop-henry-19-dec"
+  },
+  {
+   "id": "gettight-2026-12-21-5th-annual-get-tight-lounge-holiday-party-5-00-pm",
+   "title": "5TH ANNUAL GET TIGHT LOUNGE HOLIDAY PARTY",
+   "date": "2026-12-21",
+   "doors": "",
+   "show_time": "5:00 PM",
+   "venue": "The Get Tight Lounge",
+   "url": "https://calendar.gettightrva.com/shows/5th-annual-get-tight-lounge-holiday-party-21-dec",
+   "kind": "m",
+   "age": "All Ages",
+   "address": "Richmond, VA",
+   "price_display": "Free",
+   "free": true,
+   "table_price": null,
+   "tiers": [],
+   "ticket_url": "https://calendar.gettightrva.com/shows/5th-annual-get-tight-lounge-holiday-party-21-dec"
   },
   {
    "id": "gettight-2026-12-23-acid-s-groove-presented-by-hip-hop-henry-billy-crystal-finge-9-00-pm",

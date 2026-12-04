@@ -1,51 +1,9 @@
 {
- "updated": "2026-12-03T17:17:04-05:00",
+ "updated": "2026-12-04T13:55:14-05:00",
  "venues": [
   "The Camel"
  ],
  "events": [
-  {
-   "id": "literary-open-mic-03-dec",
-   "title": "Literary Open Mic",
-   "date": "2026-12-03",
-   "doors": "5:00 PM",
-   "show_time": "5:30 PM",
-   "venue": "The Camel",
-   "url": "https://www.thecamel.org/shows/literary-open-mic-03-dec",
-   "kind": "m",
-   "age": "All Ages",
-   "address": "1621 West Broad Street, Richmond, VA, 23220, US",
-   "price_display": "",
-   "free": false,
-   "table_price": null,
-   "tiers": [],
-   "ticket_url": "https://app.opendate.io/confirms/806090/web_orders/new"
-  },
-  {
-   "id": "benefit-show-for-john-dietz-feat-dilemmas-saint-frances-dawning-03-dec",
-   "title": "Benefit Show for John Dietz feat: Dilemmas, Saint Frances, Saccharine Bullshit Dog Photo, Dawning",
-   "date": "2026-12-03",
-   "doors": "7:00 PM",
-   "show_time": "8:00 PM",
-   "venue": "The Camel",
-   "url": "https://www.thecamel.org/shows/benefit-show-for-john-dietz-feat-dilemmas-saint-frances-dawning-03-dec",
-   "kind": "m",
-   "age": "All Ages",
-   "address": "1621 West Broad Street, Richmond, VA, 23220, US",
-   "price_display": "$13.22",
-   "free": false,
-   "table_price": null,
-   "tiers": [
-    {
-     "name": "General Admissions",
-     "base": 10.0,
-     "fee": 3.22,
-     "total": 13.22,
-     "status": ""
-    }
-   ],
-   "ticket_url": "https://app.opendate.io/confirms/798695/web_orders/new"
-  },
   {
    "id": "beers-banjos-slack-family-band-04-dec",
    "title": "Beers & Banjos: Slack Family Band",
@@ -74,7 +32,7 @@
    "kind": "m",
    "age": "All Ages",
    "address": "1621 West Broad Street, Richmond, VA, 23220, US",
-   "price_display": "$13.22",
+   "price_display": "$15.44 door",
    "free": false,
    "table_price": null,
    "tiers": [
@@ -83,6 +41,13 @@
      "base": 10.0,
      "fee": 3.22,
      "total": 13.22,
+     "status": "Sale ended"
+    },
+    {
+     "name": "Day of Show",
+     "base": 12.0,
+     "fee": 3.44,
+     "total": 15.44,
      "status": ""
     }
    ],
@@ -439,21 +404,13 @@
    "venue": "The Camel",
    "url": "https://www.thecamel.org/shows/kyrie-luna-light-wiskeygogo-16-dec",
    "kind": "m",
-   "age": "All Ages",
-   "address": "1621 West Broad Street, Richmond, VA, 23220, US",
-   "price_display": "$13.22",
+   "age": "",
+   "address": "",
+   "price_display": "",
    "free": false,
    "table_price": null,
-   "tiers": [
-    {
-     "name": "Advance (1)",
-     "base": 10.0,
-     "fee": 3.22,
-     "total": 13.22,
-     "status": ""
-    }
-   ],
-   "ticket_url": "https://app.opendate.io/confirms/795173/web_orders/new"
+   "tiers": [],
+   "ticket_url": "https://app.opendate.io/forms/c0596fb2-9f37-4685-bb53-4e6481ec6bed"
   },
   {
    "id": "rebecca-porter-kai-crowe-getty-pressley-laton-17-dec",
@@ -490,20 +447,12 @@
    "url": "https://www.thecamel.org/shows/beers-banjos-the-hot-seats-18-dec",
    "kind": "m",
    "age": "",
-   "address": "1621 West Broad Street, Richmond, VA, 23220, US",
+   "address": "",
    "price_display": "Free · $15 tables",
    "free": true,
    "table_price": 15.0,
-   "tiers": [
-    {
-     "name": "Seats up to 4",
-     "base": 18.54,
-     "fee": 0.0,
-     "total": 18.54,
-     "status": ""
-    }
-   ],
-   "ticket_url": "https://app.opendate.io/confirms/806095/web_orders/new"
+   "tiers": [],
+   "ticket_url": "https://app.opendate.io/forms/c0596fb2-9f37-4685-bb53-4e6481ec6bed"
   },
   {
    "id": "wes-parker-w-slow-funeral-18-dec",
@@ -558,18 +507,10 @@
    "kind": "m",
    "age": "All Ages",
    "address": "1621 West Broad Street, Richmond, VA, 23220, US",
-   "price_display": "$13.22",
+   "price_display": "",
    "free": false,
    "table_price": null,
-   "tiers": [
-    {
-     "name": "Advance (1)",
-     "base": 10.0,
-     "fee": 3.22,
-     "total": 13.22,
-     "status": ""
-    }
-   ],
+   "tiers": [],
    "ticket_url": "https://app.opendate.io/confirms/798097/web_orders/new"
   },
   {
@@ -1109,15 +1050,7 @@
    "price_display": "Free · $15 tables",
    "free": true,
    "table_price": 15.0,
-   "tiers": [
-    {
-     "name": "Seats up to 4",
-     "base": 25.25,
-     "fee": 0.0,
-     "total": 25.25,
-     "status": ""
-    }
-   ],
+   "tiers": [],
    "ticket_url": "https://app.opendate.io/confirms/750117/web_orders/new"
   },
   {
@@ -1136,18 +1069,11 @@
    "table_price": null,
    "tiers": [
     {
-     "name": "Membership VIP",
-     "base": 25.25,
-     "fee": 0.0,
-     "total": 25.25,
-     "status": ""
-    },
-    {
      "name": "Advance",
      "base": 20.0,
      "fee": 5.25,
      "total": 25.25,
-     "status": "Sales start December 04, 2026"
+     "status": ""
     }
    ],
    "ticket_url": "https://app.opendate.io/confirms/795527/web_orders/new"
