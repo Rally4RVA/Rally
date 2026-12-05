@@ -1,46 +1,10 @@
 {
- "updated": "2026-12-04T14:01:09-05:00",
+ "updated": "2026-12-05T13:50:55-05:00",
  "venues": [
-  "Cobra Cabana",
   "Odin's Underground",
-  "Solaire Rooftop",
   "The Beehive"
  ],
  "events": [
-  {
-   "id": "manual-sub-fb9d5baa",
-   "title": "Strawberry Moon, Housie, Receiver, Zima",
-   "date": "2026-12-04",
-   "doors": "7:00 PM",
-   "show_time": "8:00 PM",
-   "venue": "Cobra Cabana",
-   "url": "https://www.instagram.com/p/DfU3cGfBog-/?cplk=MXB2MnZmb3d3NDU3OQ==",
-   "kind": "m",
-   "age": "",
-   "address": "",
-   "price_display": "$10-20 sliding scale",
-   "free": false,
-   "table_price": null,
-   "tiers": [],
-   "ticket_url": "https://www.instagram.com/p/DfU3cGfBog-/?cplk=MXB2MnZmb3d3NDU3OQ=="
-  },
-  {
-   "id": "manual-sub-e3a2eb65",
-   "title": "Brandcenter Winter Party",
-   "date": "2026-12-04",
-   "doors": "7:00 PM",
-   "show_time": "7:00 PM",
-   "venue": "Solaire Rooftop",
-   "url": "https://docs.google.com/forms/d/e/1FAIpQLSfbKU1LekdzRyIsB5rh8oOHvNRlMSkV3yLxt_mVSFT_PTZ_Fw/viewform",
-   "kind": "m",
-   "age": "All ages",
-   "address": "",
-   "price_display": "$35",
-   "free": false,
-   "table_price": null,
-   "tiers": [],
-   "ticket_url": "https://docs.google.com/forms/d/e/1FAIpQLSfbKU1LekdzRyIsB5rh8oOHvNRlMSkV3yLxt_mVSFT_PTZ_Fw/viewform"
-  },
   {
    "id": "manual-sub-f604739e",
    "title": "Rainbow Sound Collective",

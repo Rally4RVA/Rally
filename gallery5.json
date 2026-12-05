@@ -1,26 +1,9 @@
 {
- "updated": "2026-12-04T13:56:07-05:00",
+ "updated": "2026-12-05T13:46:03-05:00",
  "venues": [
   "Gallery5"
  ],
  "events": [
-  {
-   "id": "gallery5-2026-12-04-first-fridays-yuletide-monsters-first-friday-kick-off",
-   "title": "First Fridays: Yuletide Monsters First Friday Kick-off!",
-   "date": "2026-12-04",
-   "doors": "",
-   "show_time": "5:00 PM",
-   "venue": "Gallery5",
-   "url": "https://gallery5arts.org/calendar/first-fridays-yuletide-monsters-first-friday-kick-off-rva-krampusnacht",
-   "kind": "m",
-   "age": "",
-   "address": "200 W Marshall St, Richmond, VA",
-   "price_display": "Free",
-   "free": true,
-   "table_price": null,
-   "tiers": [],
-   "ticket_url": "https://gallery5arts.org/calendar/first-fridays-yuletide-monsters-first-friday-kick-off-rva-krampusnacht"
-  },
   {
    "id": "gallery5-2026-12-05-rva-krampusnacht-holidaze-market",
    "title": "RVA Krampusnacht Holidaze Market!",

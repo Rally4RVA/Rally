@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T14:01:09-05:00",
+ "updated": "2026-12-05T13:50:55-05:00",
  "venues": [
   "The Camel",
   "Cobra Cabana",
@@ -11,9 +11,7 @@
   "Bandito's Burrito Lounge",
   "The Get Tight Lounge",
   "LOSO",
-  "Cobra Cabana",
   "Odin's Underground",
-  "Solaire Rooftop",
   "The Beehive",
   "Main Line Brewery",
   "Révéler",
@@ -23,259 +21,6 @@
   "Bottoms Up Pizza"
  ],
  "events": [
-  {
-   "id": "reveler-2026-12-04-black-janis-sam-reed-performs-the-music-of-janis-joplin-",
-   "title": "Black Janis Sam Reed Performs The Music Of Janis Joplin",
-   "date": "2026-12-04",
-   "doors": "",
-   "show_time": "",
-   "venue": "Révéler",
-   "url": "https://www.revelerexperiences.com/event/black-janis-122026",
-   "kind": "m",
-   "age": "",
-   "address": "3108 W Cary St, Richmond, VA",
-   "price_display": "$20",
-   "free": false,
-   "table_price": null,
-   "tiers": [],
-   "ticket_url": "https://buytickets.at/reveler/2530066"
-  },
-  {
-   "id": "northside-2026-12-04-first-fridays-karaoke",
-   "title": "First Fridays Karaoke",
-   "date": "2026-12-04",
-   "doors": "",
-   "show_time": "",
-   "venue": "Northside Grille",
-   "url": "https://www.thenorthsidegrille.com/band-calendar",
-   "kind": "m",
-   "age": "",
-   "address": "1217 Bellevue Ave, Richmond, VA",
-   "price_display": "Free",
-   "free": true,
-   "table_price": null,
-   "tiers": [],
-   "ticket_url": "https://www.thenorthsidegrille.com/band-calendar"
-  },
-  {
-   "id": "recurring-bottomsuppizza-2026-12-04",
-   "title": "Live music (see Instagram for the band)",
-   "date": "2026-12-04",
-   "doors": "",
-   "show_time": "",
-   "venue": "Bottoms Up Pizza",
-   "url": "https://www.instagram.com/bottomsuppizza/",
-   "kind": "m",
-   "age": "",
-   "address": "1700 Dock St, Richmond, VA",
-   "price_display": "Free",
-   "free": true,
-   "table_price": null,
-   "tiers": [],
-   "ticket_url": "https://www.instagram.com/bottomsuppizza/"
-  },
-  {
-   "id": "gallery5-2026-12-04-first-fridays-yuletide-monsters-first-friday-kick-off",
-   "title": "First Fridays: Yuletide Monsters First Friday Kick-off!",
-   "date": "2026-12-04",
-   "doors": "",
-   "show_time": "5:00 PM",
-   "venue": "Gallery5",
-   "url": "https://gallery5arts.org/calendar/first-fridays-yuletide-monsters-first-friday-kick-off-rva-krampusnacht",
-   "kind": "m",
-   "age": "",
-   "address": "200 W Marshall St, Richmond, VA",
-   "price_display": "Free",
-   "free": true,
-   "table_price": null,
-   "tiers": [],
-   "ticket_url": "https://gallery5arts.org/calendar/first-fridays-yuletide-monsters-first-friday-kick-off-rva-krampusnacht"
-  },
-  {
-   "id": "beers-banjos-slack-family-band-04-dec",
-   "title": "Beers & Banjos: Slack Family Band",
-   "date": "2026-12-04",
-   "doors": "6:00 PM",
-   "show_time": "6:00 PM",
-   "venue": "The Camel",
-   "url": "https://www.thecamel.org/shows/beers-banjos-slack-family-band-04-dec",
-   "kind": "m",
-   "age": "All Ages",
-   "address": "1621 West Broad Street, Richmond, VA, 23220, US",
-   "price_display": "Free · tables sold out",
-   "free": true,
-   "table_price": 15.0,
-   "tiers": [],
-   "ticket_url": "https://app.opendate.io/confirms/651255/web_orders/new"
-  },
-  {
-   "id": "bb-2026-12-04-the-lemon-twigs-danny-ayala",
-   "title": "THE LEMON TWIGS, DANNY AYALA",
-   "date": "2026-12-04",
-   "doors": "7:00 PM",
-   "show_time": "",
-   "venue": "The Broadberry",
-   "url": "https://thebroadberry.com/event/the-lemon-twigs-w-danny-ayala/the-broadberry-2/richmond-virginia/",
-   "kind": "m",
-   "age": "",
-   "address": "",
-   "price_display": "Pricier tickets",
-   "free": false,
-   "table_price": null,
-   "tiers": [],
-   "ticket_url": "https://thebroadberry.com/event/the-lemon-twigs-w-danny-ayala/the-broadberry-2/richmond-virginia/"
-  },
-  {
-   "id": "manual-sub-e3a2eb65",
-   "title": "Brandcenter Winter Party",
-   "date": "2026-12-04",
-   "doors": "7:00 PM",
-   "show_time": "7:00 PM",
-   "venue": "Solaire Rooftop",
-   "url": "https://docs.google.com/forms/d/e/1FAIpQLSfbKU1LekdzRyIsB5rh8oOHvNRlMSkV3yLxt_mVSFT_PTZ_Fw/viewform",
-   "kind": "m",
-   "age": "All ages",
-   "address": "",
-   "price_display": "$35",
-   "free": false,
-   "table_price": null,
-   "tiers": [],
-   "ticket_url": "https://docs.google.com/forms/d/e/1FAIpQLSfbKU1LekdzRyIsB5rh8oOHvNRlMSkV3yLxt_mVSFT_PTZ_Fw/viewform"
-  },
-  {
-   "id": "mainline-2026-12-04-route-64-band",
-   "title": "Route 64 Band",
-   "date": "2026-12-04",
-   "doors": "",
-   "show_time": "7:00 PM",
-   "venue": "Main Line Brewery",
-   "url": "https://www.mainlinerva.com/eventsatmainline/route-64-band-2",
-   "kind": "m",
-   "age": "",
-   "address": "1603 Ownby Ln, Richmond, VA",
-   "price_display": "Free",
-   "free": true,
-   "table_price": null,
-   "tiers": [],
-   "ticket_url": "https://www.mainlinerva.com/eventsatmainline/route-64-band-2"
-  },
-  {
-   "id": "canalclub-2026-12-04-king-tuff-sheer-mag-mod-lang",
-   "title": "KING TUFF, SHEER MAG, Mod Lang",
-   "date": "2026-12-04",
-   "doors": "6:00 PM",
-   "show_time": "7:00 PM",
-   "venue": "The Canal Club",
-   "url": "https://www.tixr.com/groups/thecanalclub/events/king-tuff-sheer-mag-206057",
-   "kind": "m",
-   "age": "",
-   "address": "Richmond, VA",
-   "price_display": "",
-   "free": false,
-   "table_price": null,
-   "tiers": [],
-   "ticket_url": "https://www.tixr.com/groups/thecanalclub/events/king-tuff-sheer-mag-206057"
-  },
-  {
-   "id": "bandito-2026-12-04-brain-tourniquet-malform-exsanguinary",
-   "title": "Brain Tourniquet, Malform, Exsanguinary",
-   "date": "2026-12-04",
-   "doors": "7:00 PM",
-   "show_time": "8:00 PM",
-   "venue": "Bandito's Burrito Lounge",
-   "url": "https://app.opendate.io/e/brain-tourniquet-malform-exsanguinary-december-04-2026-798816",
-   "kind": "m",
-   "age": "18+",
-   "address": "2905 Patterson Ave, Richmond, VA",
-   "price_display": "",
-   "free": false,
-   "table_price": null,
-   "tiers": [],
-   "ticket_url": "https://app.opendate.io/e/brain-tourniquet-malform-exsanguinary-december-04-2026-798816"
-  },
-  {
-   "id": "manual-sub-fb9d5baa",
-   "title": "Strawberry Moon, Housie, Receiver, Zima",
-   "date": "2026-12-04",
-   "doors": "7:00 PM",
-   "show_time": "8:00 PM",
-   "venue": "Cobra Cabana",
-   "url": "https://www.instagram.com/p/DfU3cGfBog-/?cplk=MXB2MnZmb3d3NDU3OQ==",
-   "kind": "m",
-   "age": "",
-   "address": "",
-   "price_display": "$10-20 sliding scale",
-   "free": false,
-   "table_price": null,
-   "tiers": [],
-   "ticket_url": "https://www.instagram.com/p/DfU3cGfBog-/?cplk=MXB2MnZmb3d3NDU3OQ=="
-  },
-  {
-   "id": "manual-loso-2026-12-04-planet-had2-dedro",
-   "title": "Planet Had2: Dedro",
-   "date": "2026-12-04",
-   "doors": "",
-   "show_time": "9:00 PM",
-   "venue": "LOSO",
-   "url": "https://shotgun.live/en/events/planet-had2-dedro",
-   "kind": "m",
-   "age": "",
-   "address": "2727 W Broad St, Richmond, VA",
-   "price_display": "$12-$25",
-   "free": false,
-   "table_price": null,
-   "tiers": [],
-   "ticket_url": "https://shotgun.live/en/events/planet-had2-dedro"
-  },
-  {
-   "id": "box-factory-s-first-friday-w-latchkey-siren-wells-04-dec",
-   "title": "Box Factory's First Friday w/ Latchkey, Siren Wells",
-   "date": "2026-12-04",
-   "doors": "9:00 PM",
-   "show_time": "9:30 PM",
-   "venue": "The Camel",
-   "url": "https://www.thecamel.org/shows/box-factory-s-first-friday-w-latchkey-siren-wells-04-dec",
-   "kind": "m",
-   "age": "All Ages",
-   "address": "1621 West Broad Street, Richmond, VA, 23220, US",
-   "price_display": "$15.44 door",
-   "free": false,
-   "table_price": null,
-   "tiers": [
-    {
-     "name": "Advance",
-     "base": 10.0,
-     "fee": 3.22,
-     "total": 13.22,
-     "status": "Sale ended"
-    },
-    {
-     "name": "Day of Show",
-     "base": 12.0,
-     "fee": 3.44,
-     "total": 15.44,
-     "status": ""
-    }
-   ],
-   "ticket_url": "https://app.opendate.io/confirms/623021/web_orders/new"
-  },
-  {
-   "id": "gettight-2026-12-04-melodic-dj-10-00-pm",
-   "title": "MELODIC (DJ)",
-   "date": "2026-12-04",
-   "doors": "",
-   "show_time": "10:00 PM",
-   "venue": "The Get Tight Lounge",
-   "url": "https://calendar.gettightrva.com/shows/melodic-dj-04-dec",
-   "kind": "m",
-   "age": "21+",
-   "address": "Richmond, VA",
-   "price_display": "Free",
-   "free": true,
-   "table_price": null,
-   "tiers": [],
-   "ticket_url": "https://calendar.gettightrva.com/shows/melodic-dj-04-dec"
-  },
   {
    "id": "northside-2026-12-05-club-tubb-presents-fuzzy-prophets",
    "title": "Club Tubb presents: Fuzzy Prophets",
@@ -336,21 +81,13 @@
    "venue": "The Camel",
    "url": "https://www.thecamel.org/shows/chords-for-a-cause-charity-event-w-sorry-excuse-saturn-has-ears-ataraxia-amherst-red-light-fever-05-dec",
    "kind": "m",
-   "age": "All Ages",
-   "address": "1621 West Broad Street, Richmond, VA, 23220, US",
-   "price_display": "$15.44",
+   "age": "",
+   "address": "",
+   "price_display": "",
    "free": false,
    "table_price": null,
-   "tiers": [
-    {
-     "name": "General Admission",
-     "base": 12.0,
-     "fee": 3.44,
-     "total": 15.44,
-     "status": ""
-    }
-   ],
-   "ticket_url": "https://app.opendate.io/confirms/794314/web_orders/new"
+   "tiers": [],
+   "ticket_url": "https://app.opendate.io/forms/c0596fb2-9f37-4685-bb53-4e6481ec6bed"
   },
   {
    "id": "mainline-2026-12-05-everwild",
@@ -482,7 +219,7 @@
    "kind": "m",
    "age": "All Ages",
    "address": "1621 West Broad Street, Richmond, VA, 23220, US",
-   "price_display": "$18.54",
+   "price_display": "$25.25 door",
    "free": false,
    "table_price": null,
    "tiers": [
@@ -491,6 +228,13 @@
      "base": 15.0,
      "fee": 3.54,
      "total": 18.54,
+     "status": "Sale ended"
+    },
+    {
+     "name": "Day Of Show",
+     "base": 20.0,
+     "fee": 5.25,
+     "total": 25.25,
      "status": ""
     }
    ],
@@ -1926,13 +1670,21 @@
    "venue": "The Camel",
    "url": "https://www.thecamel.org/shows/kyrie-luna-light-wiskeygogo-16-dec",
    "kind": "m",
-   "age": "",
-   "address": "",
-   "price_display": "",
+   "age": "All Ages",
+   "address": "1621 West Broad Street, Richmond, VA, 23220, US",
+   "price_display": "$13.22",
    "free": false,
    "table_price": null,
-   "tiers": [],
-   "ticket_url": "https://app.opendate.io/forms/c0596fb2-9f37-4685-bb53-4e6481ec6bed"
+   "tiers": [
+    {
+     "name": "Advance (1)",
+     "base": 10.0,
+     "fee": 3.22,
+     "total": 13.22,
+     "status": ""
+    }
+   ],
+   "ticket_url": "https://app.opendate.io/confirms/795173/web_orders/new"
   },
   {
    "id": "gettight-2026-12-16-acid-s-groove-presented-by-hip-hop-henry-billy-crystal-finge-9-00-pm",
@@ -2139,12 +1891,12 @@
    "url": "https://www.thecamel.org/shows/beers-banjos-the-hot-seats-18-dec",
    "kind": "m",
    "age": "",
-   "address": "",
+   "address": "1621 West Broad Street, Richmond, VA, 23220, US",
    "price_display": "Free · $15 tables",
    "free": true,
    "table_price": 15.0,
    "tiers": [],
-   "ticket_url": "https://app.opendate.io/forms/c0596fb2-9f37-4685-bb53-4e6481ec6bed"
+   "ticket_url": "https://app.opendate.io/confirms/806095/web_orders/new"
   },
   {
    "id": "mainline-2026-12-18-raizin-caine",
@@ -2298,6 +2050,23 @@
    "table_price": null,
    "tiers": [],
    "ticket_url": "https://www.thenorthsidegrille.com/band-calendar"
+  },
+  {
+   "id": "recurring-bottomsuppizza-2026-12-19",
+   "title": "Live music (see Instagram for the band)",
+   "date": "2026-12-19",
+   "doors": "",
+   "show_time": "",
+   "venue": "Bottoms Up Pizza",
+   "url": "https://www.instagram.com/bottomsuppizza/",
+   "kind": "m",
+   "age": "",
+   "address": "1700 Dock St, Richmond, VA",
+   "price_display": "Free",
+   "free": true,
+   "table_price": null,
+   "tiers": [],
+   "ticket_url": "https://www.instagram.com/bottomsuppizza/"
   },
   {
    "id": "reveler-2026-12-19-richmond-synth-collective-3-00-pm",
@@ -2488,10 +2257,18 @@
    "kind": "m",
    "age": "All Ages",
    "address": "1621 West Broad Street, Richmond, VA, 23220, US",
-   "price_display": "",
+   "price_display": "$13.22",
    "free": false,
    "table_price": null,
-   "tiers": [],
+   "tiers": [
+    {
+     "name": "Advance (1)",
+     "base": 10.0,
+     "fee": 3.22,
+     "total": 13.22,
+     "status": ""
+    }
+   ],
    "ticket_url": "https://app.opendate.io/confirms/798097/web_orders/new"
   },
   {
@@ -4240,15 +4017,7 @@
    "price_display": "Free · $15 tables",
    "free": true,
    "table_price": 15.0,
-   "tiers": [
-    {
-     "name": "Seats up to 4",
-     "base": 18.54,
-     "fee": 0.0,
-     "total": 18.54,
-     "status": ""
-    }
-   ],
+   "tiers": [],
    "ticket_url": "https://app.opendate.io/confirms/750098/web_orders/new"
   },
   {

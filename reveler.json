@@ -1,26 +1,9 @@
 {
- "updated": "2026-12-04T13:58:22-05:00",
+ "updated": "2026-12-05T13:48:12-05:00",
  "venues": [
   "Révéler"
  ],
  "events": [
-  {
-   "id": "reveler-2026-12-04-black-janis-sam-reed-performs-the-music-of-janis-joplin-",
-   "title": "Black Janis Sam Reed Performs The Music Of Janis Joplin",
-   "date": "2026-12-04",
-   "doors": "",
-   "show_time": "",
-   "venue": "Révéler",
-   "url": "https://www.revelerexperiences.com/event/black-janis-122026",
-   "kind": "m",
-   "age": "",
-   "address": "3108 W Cary St, Richmond, VA",
-   "price_display": "$20",
-   "free": false,
-   "table_price": null,
-   "tiers": [],
-   "ticket_url": "https://buytickets.at/reveler/2530066"
-  },
   {
    "id": "reveler-2026-12-05-nicole-mitchell-joe-westerlund-3-00-pm",
    "title": "Nicole Mitchell + Joe Westerlund",

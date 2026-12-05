@@ -1,26 +1,9 @@
 {
- "updated": "2026-12-04T13:59:36-05:00",
+ "updated": "2026-12-05T13:49:21-05:00",
  "venues": [
   "The Canal Club"
  ],
  "events": [
-  {
-   "id": "canalclub-2026-12-04-king-tuff-sheer-mag-mod-lang",
-   "title": "KING TUFF, SHEER MAG, Mod Lang",
-   "date": "2026-12-04",
-   "doors": "6:00 PM",
-   "show_time": "7:00 PM",
-   "venue": "The Canal Club",
-   "url": "https://www.tixr.com/groups/thecanalclub/events/king-tuff-sheer-mag-206057",
-   "kind": "m",
-   "age": "",
-   "address": "Richmond, VA",
-   "price_display": "",
-   "free": false,
-   "table_price": null,
-   "tiers": [],
-   "ticket_url": "https://www.tixr.com/groups/thecanalclub/events/king-tuff-sheer-mag-206057"
-  },
   {
    "id": "canalclub-2026-12-05-punks-for-presents",
    "title": "PUNKS FOR PRESENTS",
