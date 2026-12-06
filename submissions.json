@@ -1,27 +1,9 @@
 {
- "updated": "2026-12-05T13:50:55-05:00",
+ "updated": "2026-12-06T13:45:34-05:00",
  "venues": [
-  "Odin's Underground",
-  "The Beehive"
+  "Odin's Underground"
  ],
  "events": [
-  {
-   "id": "manual-sub-f604739e",
-   "title": "Rainbow Sound Collective",
-   "date": "2026-12-05",
-   "doors": "",
-   "show_time": "7:00 PM",
-   "venue": "The Beehive",
-   "url": "https://www.instagram.com/p/DgNnHKQNwMU/?lqvp=Y2E1MmlmMjZjbWx0",
-   "kind": "m",
-   "age": "18+",
-   "address": "",
-   "price_display": "Free",
-   "free": true,
-   "table_price": null,
-   "tiers": [],
-   "ticket_url": "https://www.instagram.com/p/DgNnHKQNwMU/?lqvp=Y2E1MmlmMjZjbWx0"
-  },
   {
    "id": "manual-sub-3245a987",
    "title": "Freakquency (it’s a DJ show + my band is quasarcore)",

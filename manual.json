@@ -1,26 +1,9 @@
 {
- "updated": "2026-12-05T13:50:54-05:00",
+ "updated": "2026-12-06T13:45:33-05:00",
  "venues": [
   "LOSO"
  ],
  "events": [
-  {
-   "id": "manual-loso-2026-12-05-ysheso",
-   "title": "Ysheso_",
-   "date": "2026-12-05",
-   "doors": "",
-   "show_time": "9:00 PM",
-   "venue": "LOSO",
-   "url": "https://shotgun.live/en/events/ysheso",
-   "kind": "m",
-   "age": "",
-   "address": "2727 W Broad St, Richmond, VA",
-   "price_display": "$12-$25",
-   "free": false,
-   "table_price": null,
-   "tiers": [],
-   "ticket_url": "https://shotgun.live/en/events/ysheso"
-  },
   {
    "id": "manual-loso-2026-12-12-bridge",
    "title": "Bridge",

@@ -1,43 +1,9 @@
 {
- "updated": "2026-12-05T13:46:32-05:00",
+ "updated": "2026-12-06T13:41:16-05:00",
  "venues": [
   "Main Line Brewery"
  ],
  "events": [
-  {
-   "id": "mainline-2026-12-05-everwild",
-   "title": "Everwild",
-   "date": "2026-12-05",
-   "doors": "",
-   "show_time": "2:00 PM",
-   "venue": "Main Line Brewery",
-   "url": "https://www.mainlinerva.com/eventsatmainline/everwild-1",
-   "kind": "m",
-   "age": "",
-   "address": "1603 Ownby Ln, Richmond, VA",
-   "price_display": "Free",
-   "free": true,
-   "table_price": null,
-   "tiers": [],
-   "ticket_url": "https://www.mainlinerva.com/eventsatmainline/everwild-1"
-  },
-  {
-   "id": "mainline-2026-12-05-three-days-ride-from-bakersfield",
-   "title": "Three Days Ride from bakersfield",
-   "date": "2026-12-05",
-   "doors": "",
-   "show_time": "6:30 PM",
-   "venue": "Main Line Brewery",
-   "url": "https://www.mainlinerva.com/eventsatmainline/three-days-ride",
-   "kind": "m",
-   "age": "",
-   "address": "1603 Ownby Ln, Richmond, VA",
-   "price_display": "Free",
-   "free": true,
-   "table_price": null,
-   "tiers": [],
-   "ticket_url": "https://www.mainlinerva.com/eventsatmainline/three-days-ride"
-  },
   {
    "id": "mainline-2026-12-06-the-jonesin-souls-trio",
    "title": "The Jonesin' Souls Trio",

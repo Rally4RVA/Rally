@@ -1,58 +1,9 @@
 {
- "updated": "2026-12-05T13:45:12-05:00",
+ "updated": "2026-12-06T13:40:00-05:00",
  "venues": [
   "The Camel"
  ],
  "events": [
-  {
-   "id": "chords-for-a-cause-charity-event-w-sorry-excuse-saturn-has-ears-ataraxia-amherst-red-light-fever-05-dec",
-   "title": "Chords For a Cause Charity Event w/ Sorry Excuse, Saturn Has Ears, Ataraxia, Amherst, Red Light Fever",
-   "date": "2026-12-05",
-   "doors": "1:00 PM",
-   "show_time": "1:30 PM",
-   "venue": "The Camel",
-   "url": "https://www.thecamel.org/shows/chords-for-a-cause-charity-event-w-sorry-excuse-saturn-has-ears-ataraxia-amherst-red-light-fever-05-dec",
-   "kind": "m",
-   "age": "",
-   "address": "",
-   "price_display": "",
-   "free": false,
-   "table_price": null,
-   "tiers": [],
-   "ticket_url": "https://app.opendate.io/forms/c0596fb2-9f37-4685-bb53-4e6481ec6bed"
-  },
-  {
-   "id": "dalton-dash-album-release-w-hotpants-erin-lunsford-trio-05-dec",
-   "title": "Dalton Dash Album Release w/ HOTPANTS, Erin Lunsford",
-   "date": "2026-12-05",
-   "doors": "8:00 PM",
-   "show_time": "9:00 PM",
-   "venue": "The Camel",
-   "url": "https://www.thecamel.org/shows/dalton-dash-album-release-w-hotpants-erin-lunsford-trio-05-dec",
-   "kind": "m",
-   "age": "All Ages",
-   "address": "1621 West Broad Street, Richmond, VA, 23220, US",
-   "price_display": "$25.25 door",
-   "free": false,
-   "table_price": null,
-   "tiers": [
-    {
-     "name": "General Admissions",
-     "base": 15.0,
-     "fee": 3.54,
-     "total": 18.54,
-     "status": "Sale ended"
-    },
-    {
-     "name": "Day Of Show",
-     "base": 20.0,
-     "fee": 5.25,
-     "total": 25.25,
-     "status": ""
-    }
-   ],
-   "ticket_url": "https://app.opendate.io/confirms/709069/web_orders/new"
-  },
   {
    "id": "brunch-mosh-w-eyes-peeled-white-beast-fantazma-brash-06-dec",
    "title": "Brunch Mosh w/ Eyes Peeled, White Beast, Fantazma, Brash",
@@ -62,21 +13,13 @@
    "venue": "The Camel",
    "url": "https://www.thecamel.org/shows/brunch-mosh-w-eyes-peeled-white-beast-fantazma-brash-06-dec",
    "kind": "m",
-   "age": "All Ages",
-   "address": "1621 West Broad Street, Richmond, VA, 23220, US",
-   "price_display": "$13.22",
+   "age": "",
+   "address": "",
+   "price_display": "",
    "free": false,
    "table_price": null,
-   "tiers": [
-    {
-     "name": "General Admission",
-     "base": 10.0,
-     "fee": 3.22,
-     "total": 13.22,
-     "status": ""
-    }
-   ],
-   "ticket_url": "https://app.opendate.io/confirms/799048/web_orders/new"
+   "tiers": [],
+   "ticket_url": "https://app.opendate.io/forms/c0596fb2-9f37-4685-bb53-4e6481ec6bed"
   },
   {
    "id": "hoof-the-scudz-jordan-rein-06-dec",
@@ -409,7 +352,15 @@
    "price_display": "Free · $15 tables",
    "free": true,
    "table_price": 15.0,
-   "tiers": [],
+   "tiers": [
+    {
+     "name": "Seats up to 4",
+     "base": 18.54,
+     "fee": 0.0,
+     "total": 18.54,
+     "status": ""
+    }
+   ],
    "ticket_url": "https://app.opendate.io/confirms/806095/web_orders/new"
   },
   {
@@ -781,7 +732,15 @@
    "price_display": "Free · $15 tables",
    "free": true,
    "table_price": 15.0,
-   "tiers": [],
+   "tiers": [
+    {
+     "name": "Seats up to 4",
+     "base": 18.54,
+     "fee": 0.0,
+     "total": 18.54,
+     "status": ""
+    }
+   ],
    "ticket_url": "https://app.opendate.io/confirms/750098/web_orders/new"
   },
   {
@@ -1008,7 +967,15 @@
    "price_display": "Free · $15 tables",
    "free": true,
    "table_price": 15.0,
-   "tiers": [],
+   "tiers": [
+    {
+     "name": "Seats up to 4",
+     "base": 25.25,
+     "fee": 0.0,
+     "total": 25.25,
+     "status": ""
+    }
+   ],
    "ticket_url": "https://app.opendate.io/confirms/750117/web_orders/new"
   },
   {

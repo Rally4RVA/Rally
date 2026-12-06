@@ -1,43 +1,9 @@
 {
- "updated": "2026-12-05T13:48:12-05:00",
+ "updated": "2026-12-06T13:42:53-05:00",
  "venues": [
   "Révéler"
  ],
  "events": [
-  {
-   "id": "reveler-2026-12-05-nicole-mitchell-joe-westerlund-3-00-pm",
-   "title": "Nicole Mitchell + Joe Westerlund",
-   "date": "2026-12-05",
-   "doors": "",
-   "show_time": "3:00 PM",
-   "venue": "Révéler",
-   "url": "https://www.revelerexperiences.com/event/nicole-mitchell-joe-westerlund-12052026",
-   "kind": "m",
-   "age": "",
-   "address": "3108 W Cary St, Richmond, VA",
-   "price_display": "$17.50",
-   "free": false,
-   "table_price": null,
-   "tiers": [],
-   "ticket_url": "https://buytickets.at/reveler/2531603"
-  },
-  {
-   "id": "reveler-2026-12-05-crazy-chester-a-nc-tribute-to-the-band-the-last-waltz-50th-a-8-00-pm",
-   "title": "Crazy Chester A Nc Tribute To The Band & The Last Waltz - 50Th Anniversary Tour",
-   "date": "2026-12-05",
-   "doors": "",
-   "show_time": "8:00 PM",
-   "venue": "Révéler",
-   "url": "https://www.revelerexperiences.com/event/crazy-chester-12052026",
-   "kind": "m",
-   "age": "",
-   "address": "3108 W Cary St, Richmond, VA",
-   "price_display": "$25",
-   "free": false,
-   "table_price": null,
-   "tiers": [],
-   "ticket_url": "https://buytickets.at/reveler/2518742"
-  },
   {
    "id": "reveler-2026-12-06-michael-winograd-and-the-honorable-mentshn-sponsored-by-the--4-00-pm",
    "title": "Michael Winograd And The Honorable Mentshn Sponsored By The Center For Cultural Vibrancy",

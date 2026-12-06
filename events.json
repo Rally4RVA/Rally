@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T13:50:55-05:00",
+ "updated": "2026-12-06T13:45:34-05:00",
  "venues": [
   "The Camel",
   "Cobra Cabana",
@@ -12,7 +12,6 @@
   "The Get Tight Lounge",
   "LOSO",
   "Odin's Underground",
-  "The Beehive",
   "Main Line Brewery",
   "Révéler",
   "The Canal Club",
@@ -21,242 +20,6 @@
   "Bottoms Up Pizza"
  ],
  "events": [
-  {
-   "id": "northside-2026-12-05-club-tubb-presents-fuzzy-prophets",
-   "title": "Club Tubb presents: Fuzzy Prophets",
-   "date": "2026-12-05",
-   "doors": "",
-   "show_time": "",
-   "venue": "Northside Grille",
-   "url": "https://www.thenorthsidegrille.com/band-calendar",
-   "kind": "m",
-   "age": "",
-   "address": "1217 Bellevue Ave, Richmond, VA",
-   "price_display": "Free",
-   "free": true,
-   "table_price": null,
-   "tiers": [],
-   "ticket_url": "https://www.thenorthsidegrille.com/band-calendar"
-  },
-  {
-   "id": "recurring-bottomsuppizza-2026-12-05",
-   "title": "Live music (see Instagram for the band)",
-   "date": "2026-12-05",
-   "doors": "",
-   "show_time": "",
-   "venue": "Bottoms Up Pizza",
-   "url": "https://www.instagram.com/bottomsuppizza/",
-   "kind": "m",
-   "age": "",
-   "address": "1700 Dock St, Richmond, VA",
-   "price_display": "Free",
-   "free": true,
-   "table_price": null,
-   "tiers": [],
-   "ticket_url": "https://www.instagram.com/bottomsuppizza/"
-  },
-  {
-   "id": "gallery5-2026-12-05-rva-krampusnacht-holidaze-market",
-   "title": "RVA Krampusnacht Holidaze Market!",
-   "date": "2026-12-05",
-   "doors": "",
-   "show_time": "11:00 AM",
-   "venue": "Gallery5",
-   "url": "https://gallery5arts.org/calendar/rva-krampusnacht-holidaze-market-2026",
-   "kind": "o",
-   "age": "",
-   "address": "200 W Marshall St, Richmond, VA",
-   "price_display": "Free",
-   "free": true,
-   "table_price": null,
-   "tiers": [],
-   "ticket_url": "https://gallery5arts.org/calendar/rva-krampusnacht-holidaze-market-2026"
-  },
-  {
-   "id": "chords-for-a-cause-charity-event-w-sorry-excuse-saturn-has-ears-ataraxia-amherst-red-light-fever-05-dec",
-   "title": "Chords For a Cause Charity Event w/ Sorry Excuse, Saturn Has Ears, Ataraxia, Amherst, Red Light Fever",
-   "date": "2026-12-05",
-   "doors": "1:00 PM",
-   "show_time": "1:30 PM",
-   "venue": "The Camel",
-   "url": "https://www.thecamel.org/shows/chords-for-a-cause-charity-event-w-sorry-excuse-saturn-has-ears-ataraxia-amherst-red-light-fever-05-dec",
-   "kind": "m",
-   "age": "",
-   "address": "",
-   "price_display": "",
-   "free": false,
-   "table_price": null,
-   "tiers": [],
-   "ticket_url": "https://app.opendate.io/forms/c0596fb2-9f37-4685-bb53-4e6481ec6bed"
-  },
-  {
-   "id": "mainline-2026-12-05-everwild",
-   "title": "Everwild",
-   "date": "2026-12-05",
-   "doors": "",
-   "show_time": "2:00 PM",
-   "venue": "Main Line Brewery",
-   "url": "https://www.mainlinerva.com/eventsatmainline/everwild-1",
-   "kind": "m",
-   "age": "",
-   "address": "1603 Ownby Ln, Richmond, VA",
-   "price_display": "Free",
-   "free": true,
-   "table_price": null,
-   "tiers": [],
-   "ticket_url": "https://www.mainlinerva.com/eventsatmainline/everwild-1"
-  },
-  {
-   "id": "reveler-2026-12-05-nicole-mitchell-joe-westerlund-3-00-pm",
-   "title": "Nicole Mitchell + Joe Westerlund",
-   "date": "2026-12-05",
-   "doors": "",
-   "show_time": "3:00 PM",
-   "venue": "Révéler",
-   "url": "https://www.revelerexperiences.com/event/nicole-mitchell-joe-westerlund-12052026",
-   "kind": "m",
-   "age": "",
-   "address": "3108 W Cary St, Richmond, VA",
-   "price_display": "$17.50",
-   "free": false,
-   "table_price": null,
-   "tiers": [],
-   "ticket_url": "https://buytickets.at/reveler/2531603"
-  },
-  {
-   "id": "mainline-2026-12-05-three-days-ride-from-bakersfield",
-   "title": "Three Days Ride from bakersfield",
-   "date": "2026-12-05",
-   "doors": "",
-   "show_time": "6:30 PM",
-   "venue": "Main Line Brewery",
-   "url": "https://www.mainlinerva.com/eventsatmainline/three-days-ride",
-   "kind": "m",
-   "age": "",
-   "address": "1603 Ownby Ln, Richmond, VA",
-   "price_display": "Free",
-   "free": true,
-   "table_price": null,
-   "tiers": [],
-   "ticket_url": "https://www.mainlinerva.com/eventsatmainline/three-days-ride"
-  },
-  {
-   "id": "bb-2026-12-05-suggesting-rhythm-the-old-dominion-tour",
-   "title": "SUGGESTING RHYTHM: THE OLD DOMINION TOUR",
-   "date": "2026-12-05",
-   "doors": "7:00 PM",
-   "show_time": "",
-   "venue": "The Broadberry",
-   "url": "https://thebroadberry.com/event/suggesting-rhythm-the-old-dominion-tour-4/the-broadberry-2/richmond-virginia/",
-   "kind": "m",
-   "age": "",
-   "address": "",
-   "price_display": "Pricier tickets",
-   "free": false,
-   "table_price": null,
-   "tiers": [],
-   "ticket_url": "https://thebroadberry.com/event/suggesting-rhythm-the-old-dominion-tour-4/the-broadberry-2/richmond-virginia/"
-  },
-  {
-   "id": "manual-sub-f604739e",
-   "title": "Rainbow Sound Collective",
-   "date": "2026-12-05",
-   "doors": "",
-   "show_time": "7:00 PM",
-   "venue": "The Beehive",
-   "url": "https://www.instagram.com/p/DgNnHKQNwMU/?lqvp=Y2E1MmlmMjZjbWx0",
-   "kind": "m",
-   "age": "18+",
-   "address": "",
-   "price_display": "Free",
-   "free": true,
-   "table_price": null,
-   "tiers": [],
-   "ticket_url": "https://www.instagram.com/p/DgNnHKQNwMU/?lqvp=Y2E1MmlmMjZjbWx0"
-  },
-  {
-   "id": "canalclub-2026-12-05-punks-for-presents",
-   "title": "PUNKS FOR PRESENTS",
-   "date": "2026-12-05",
-   "doors": "6:00 PM",
-   "show_time": "7:00 PM",
-   "venue": "The Canal Club",
-   "url": "https://www.tixr.com/groups/thecanalclub/events/punks-for-presents-215683",
-   "kind": "m",
-   "age": "",
-   "address": "Richmond, VA",
-   "price_display": "",
-   "free": false,
-   "table_price": null,
-   "tiers": [],
-   "ticket_url": "https://www.tixr.com/groups/thecanalclub/events/punks-for-presents-215683"
-  },
-  {
-   "id": "reveler-2026-12-05-crazy-chester-a-nc-tribute-to-the-band-the-last-waltz-50th-a-8-00-pm",
-   "title": "Crazy Chester A Nc Tribute To The Band & The Last Waltz - 50Th Anniversary Tour",
-   "date": "2026-12-05",
-   "doors": "",
-   "show_time": "8:00 PM",
-   "venue": "Révéler",
-   "url": "https://www.revelerexperiences.com/event/crazy-chester-12052026",
-   "kind": "m",
-   "age": "",
-   "address": "3108 W Cary St, Richmond, VA",
-   "price_display": "$25",
-   "free": false,
-   "table_price": null,
-   "tiers": [],
-   "ticket_url": "https://buytickets.at/reveler/2518742"
-  },
-  {
-   "id": "dalton-dash-album-release-w-hotpants-erin-lunsford-trio-05-dec",
-   "title": "Dalton Dash Album Release w/ HOTPANTS, Erin Lunsford",
-   "date": "2026-12-05",
-   "doors": "8:00 PM",
-   "show_time": "9:00 PM",
-   "venue": "The Camel",
-   "url": "https://www.thecamel.org/shows/dalton-dash-album-release-w-hotpants-erin-lunsford-trio-05-dec",
-   "kind": "m",
-   "age": "All Ages",
-   "address": "1621 West Broad Street, Richmond, VA, 23220, US",
-   "price_display": "$25.25 door",
-   "free": false,
-   "table_price": null,
-   "tiers": [
-    {
-     "name": "General Admissions",
-     "base": 15.0,
-     "fee": 3.54,
-     "total": 18.54,
-     "status": "Sale ended"
-    },
-    {
-     "name": "Day Of Show",
-     "base": 20.0,
-     "fee": 5.25,
-     "total": 25.25,
-     "status": ""
-    }
-   ],
-   "ticket_url": "https://app.opendate.io/confirms/709069/web_orders/new"
-  },
-  {
-   "id": "manual-loso-2026-12-05-ysheso",
-   "title": "Ysheso_",
-   "date": "2026-12-05",
-   "doors": "",
-   "show_time": "9:00 PM",
-   "venue": "LOSO",
-   "url": "https://shotgun.live/en/events/ysheso",
-   "kind": "m",
-   "age": "",
-   "address": "2727 W Broad St, Richmond, VA",
-   "price_display": "$12-$25",
-   "free": false,
-   "table_price": null,
-   "tiers": [],
-   "ticket_url": "https://shotgun.live/en/events/ysheso"
-  },
   {
    "id": "northside-2026-12-06-mike-lucas",
    "title": "Mike Lucas",
@@ -283,21 +46,13 @@
    "venue": "The Camel",
    "url": "https://www.thecamel.org/shows/brunch-mosh-w-eyes-peeled-white-beast-fantazma-brash-06-dec",
    "kind": "m",
-   "age": "All Ages",
-   "address": "1621 West Broad Street, Richmond, VA, 23220, US",
-   "price_display": "$13.22",
+   "age": "",
+   "address": "",
+   "price_display": "",
    "free": false,
    "table_price": null,
-   "tiers": [
-    {
-     "name": "General Admission",
-     "base": 10.0,
-     "fee": 3.22,
-     "total": 13.22,
-     "status": ""
-    }
-   ],
-   "ticket_url": "https://app.opendate.io/confirms/799048/web_orders/new"
+   "tiers": [],
+   "ticket_url": "https://app.opendate.io/forms/c0596fb2-9f37-4685-bb53-4e6481ec6bed"
   },
   {
    "id": "mainline-2026-12-06-the-jonesin-souls-trio",
@@ -1875,8 +1630,8 @@
    "kind": "o",
    "age": "",
    "address": "200 W Marshall St, Richmond, VA",
-   "price_display": "Free",
-   "free": true,
+   "price_display": "",
+   "free": false,
    "table_price": null,
    "tiers": [],
    "ticket_url": "https://www.eventbrite.com/e/creative-community-happy-hour-tickets-2005397751659"
@@ -1895,7 +1650,15 @@
    "price_display": "Free · $15 tables",
    "free": true,
    "table_price": 15.0,
-   "tiers": [],
+   "tiers": [
+    {
+     "name": "Seats up to 4",
+     "base": 18.54,
+     "fee": 0.0,
+     "total": 18.54,
+     "status": ""
+    }
+   ],
    "ticket_url": "https://app.opendate.io/confirms/806095/web_orders/new"
   },
   {
@@ -4017,7 +3780,15 @@
    "price_display": "Free · $15 tables",
    "free": true,
    "table_price": 15.0,
-   "tiers": [],
+   "tiers": [
+    {
+     "name": "Seats up to 4",
+     "base": 18.54,
+     "fee": 0.0,
+     "total": 18.54,
+     "status": ""
+    }
+   ],
    "ticket_url": "https://app.opendate.io/confirms/750098/web_orders/new"
   },
   {
@@ -4805,7 +4576,15 @@
    "price_display": "Free · $15 tables",
    "free": true,
    "table_price": 15.0,
-   "tiers": [],
+   "tiers": [
+    {
+     "name": "Seats up to 4",
+     "base": 25.25,
+     "fee": 0.0,
+     "total": 25.25,
+     "status": ""
+    }
+   ],
    "ticket_url": "https://app.opendate.io/confirms/750117/web_orders/new"
   },
   {

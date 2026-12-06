@@ -1,26 +1,9 @@
 {
- "updated": "2026-12-05T13:46:03-05:00",
+ "updated": "2026-12-06T13:40:50-05:00",
  "venues": [
   "Gallery5"
  ],
  "events": [
-  {
-   "id": "gallery5-2026-12-05-rva-krampusnacht-holidaze-market",
-   "title": "RVA Krampusnacht Holidaze Market!",
-   "date": "2026-12-05",
-   "doors": "",
-   "show_time": "11:00 AM",
-   "venue": "Gallery5",
-   "url": "https://gallery5arts.org/calendar/rva-krampusnacht-holidaze-market-2026",
-   "kind": "o",
-   "age": "",
-   "address": "200 W Marshall St, Richmond, VA",
-   "price_display": "Free",
-   "free": true,
-   "table_price": null,
-   "tiers": [],
-   "ticket_url": "https://gallery5arts.org/calendar/rva-krampusnacht-holidaze-market-2026"
-  },
   {
    "id": "gallery5-2026-12-06-rival-booking-blazoner-heemeyer-nuke-lord-cannabyss",
    "title": "RIVAL BOOKING: Blazoner, Heemeyer, Nuke Lord, Cannabyss",
@@ -134,8 +117,8 @@
    "kind": "o",
    "age": "",
    "address": "200 W Marshall St, Richmond, VA",
-   "price_display": "Free",
-   "free": true,
+   "price_display": "",
+   "free": false,
    "table_price": null,
    "tiers": [],
    "ticket_url": "https://www.eventbrite.com/e/creative-community-happy-hour-tickets-2005397751659"
