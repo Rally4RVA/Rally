@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T13:45:34-05:00",
+ "updated": "2026-12-07T18:50:04-05:00",
  "venues": [
   "The Camel",
   "Cobra Cabana",
@@ -20,167 +20,6 @@
   "Bottoms Up Pizza"
  ],
  "events": [
-  {
-   "id": "northside-2026-12-06-mike-lucas",
-   "title": "Mike Lucas",
-   "date": "2026-12-06",
-   "doors": "",
-   "show_time": "",
-   "venue": "Northside Grille",
-   "url": "https://www.thenorthsidegrille.com/band-calendar",
-   "kind": "m",
-   "age": "",
-   "address": "1217 Bellevue Ave, Richmond, VA",
-   "price_display": "Free",
-   "free": true,
-   "table_price": null,
-   "tiers": [],
-   "ticket_url": "https://www.thenorthsidegrille.com/band-calendar"
-  },
-  {
-   "id": "brunch-mosh-w-eyes-peeled-white-beast-fantazma-brash-06-dec",
-   "title": "Brunch Mosh w/ Eyes Peeled, White Beast, Fantazma, Brash",
-   "date": "2026-12-06",
-   "doors": "1:00 PM",
-   "show_time": "1:30 PM",
-   "venue": "The Camel",
-   "url": "https://www.thecamel.org/shows/brunch-mosh-w-eyes-peeled-white-beast-fantazma-brash-06-dec",
-   "kind": "m",
-   "age": "",
-   "address": "",
-   "price_display": "",
-   "free": false,
-   "table_price": null,
-   "tiers": [],
-   "ticket_url": "https://app.opendate.io/forms/c0596fb2-9f37-4685-bb53-4e6481ec6bed"
-  },
-  {
-   "id": "mainline-2026-12-06-the-jonesin-souls-trio",
-   "title": "The Jonesin' Souls Trio",
-   "date": "2026-12-06",
-   "doors": "",
-   "show_time": "3:00 PM",
-   "venue": "Main Line Brewery",
-   "url": "https://www.mainlinerva.com/eventsatmainline/the-jonesin-souls-trio",
-   "kind": "m",
-   "age": "",
-   "address": "1603 Ownby Ln, Richmond, VA",
-   "price_display": "Free",
-   "free": true,
-   "table_price": null,
-   "tiers": [],
-   "ticket_url": "https://www.mainlinerva.com/eventsatmainline/the-jonesin-souls-trio"
-  },
-  {
-   "id": "mainline-2026-12-06-new-friend-social",
-   "title": "New Friend Social",
-   "date": "2026-12-06",
-   "doors": "",
-   "show_time": "3:00 PM",
-   "venue": "Main Line Brewery",
-   "url": "https://www.mainlinerva.com/eventsatmainline/new-friend-social-2",
-   "kind": "m",
-   "age": "",
-   "address": "1603 Ownby Ln, Richmond, VA",
-   "price_display": "Free",
-   "free": true,
-   "table_price": null,
-   "tiers": [],
-   "ticket_url": "https://www.mainlinerva.com/eventsatmainline/new-friend-social-2"
-  },
-  {
-   "id": "reveler-2026-12-06-michael-winograd-and-the-honorable-mentshn-sponsored-by-the--4-00-pm",
-   "title": "Michael Winograd And The Honorable Mentshn Sponsored By The Center For Cultural Vibrancy",
-   "date": "2026-12-06",
-   "doors": "",
-   "show_time": "4:00 PM",
-   "venue": "Révéler",
-   "url": "https://www.revelerexperiences.com/event/michael-winograd-and-the-honorable-mentshn-12062026",
-   "kind": "m",
-   "age": "21+",
-   "address": "3108 W Cary St, Richmond, VA",
-   "price_display": "$30",
-   "free": false,
-   "table_price": null,
-   "tiers": [],
-   "ticket_url": "https://buytickets.at/reveler/2466376"
-  },
-  {
-   "id": "gallery5-2026-12-06-rival-booking-blazoner-heemeyer-nuke-lord-cannabyss",
-   "title": "RIVAL BOOKING: Blazoner, Heemeyer, Nuke Lord, Cannabyss",
-   "date": "2026-12-06",
-   "doors": "",
-   "show_time": "6:00 PM",
-   "venue": "Gallery5",
-   "url": "https://gallery5arts.org/calendar/rival-booking-blazoner-heemeyer-nuke-lord-cannabyss",
-   "kind": "m",
-   "age": "",
-   "address": "200 W Marshall St, Richmond, VA",
-   "price_display": "$10",
-   "free": false,
-   "table_price": null,
-   "tiers": [],
-   "ticket_url": "https://gallery5arts.org/calendar/rival-booking-blazoner-heemeyer-nuke-lord-cannabyss"
-  },
-  {
-   "id": "reveler-2026-12-06-jazz-workshop-a-jam-session-with-mike-hawkins-dr-weldon-hill-7-00-pm",
-   "title": "Jazz Workshop A Jam Session With Mike Hawkins, Dr. Weldon Hill, And Karl Tietze",
-   "date": "2026-12-06",
-   "doors": "",
-   "show_time": "7:00 PM",
-   "venue": "Révéler",
-   "url": "https://www.revelerexperiences.com/event/jazz-workshop-12062026",
-   "kind": "m",
-   "age": "21+",
-   "address": "3108 W Cary St, Richmond, VA",
-   "price_display": "$8",
-   "free": false,
-   "table_price": null,
-   "tiers": [],
-   "ticket_url": "https://buytickets.at/reveler/1029950"
-  },
-  {
-   "id": "hoof-the-scudz-jordan-rein-06-dec",
-   "title": "Jordan Rein, HOOF, The Scudz",
-   "date": "2026-12-06",
-   "doors": "7:00 PM",
-   "show_time": "8:00 PM",
-   "venue": "The Camel",
-   "url": "https://www.thecamel.org/shows/hoof-the-scudz-jordan-rein-06-dec",
-   "kind": "m",
-   "age": "All Ages",
-   "address": "1621 West Broad Street, Richmond, VA, 23220, US",
-   "price_display": "$13.22",
-   "free": false,
-   "table_price": null,
-   "tiers": [
-    {
-     "name": "General Admissions",
-     "base": 10.0,
-     "fee": 3.22,
-     "total": 13.22,
-     "status": ""
-    }
-   ],
-   "ticket_url": "https://app.opendate.io/confirms/758419/web_orders/new"
-  },
-  {
-   "id": "bandito-2026-12-06-halloween-so-alive-morpha-too",
-   "title": "Halloween, So Alive, Morpha Too",
-   "date": "2026-12-06",
-   "doors": "7:00 PM",
-   "show_time": "8:00 PM",
-   "venue": "Bandito's Burrito Lounge",
-   "url": "https://app.opendate.io/e/halloween-so-alive-morpha-too-december-06-2026-798997",
-   "kind": "m",
-   "age": "18+",
-   "address": "2905 Patterson Ave, Richmond, VA",
-   "price_display": "",
-   "free": false,
-   "table_price": null,
-   "tiers": [],
-   "ticket_url": "https://app.opendate.io/e/halloween-so-alive-morpha-too-december-06-2026-798997"
-  },
   {
    "id": "vcu-jazz-combos-07-dec",
    "title": "VCU Jazz Combos",
@@ -1493,6 +1332,23 @@
    "ticket_url": "https://www.hardywood.com/richmond-events/hardywood-presents-6-decades-of-the-dead-w-suggesting-rhythm-xcz9w-bydxc-9knfc-ga69d-27d73"
   },
   {
+   "id": "mainline-2026-12-17-804-band",
+   "title": "804 Band",
+   "date": "2026-12-17",
+   "doors": "",
+   "show_time": "6:30 PM",
+   "venue": "Main Line Brewery",
+   "url": "https://www.mainlinerva.com/eventsatmainline/804-band-1",
+   "kind": "m",
+   "age": "",
+   "address": "1603 Ownby Ln, Richmond, VA",
+   "price_display": "Free",
+   "free": true,
+   "table_price": null,
+   "tiers": [],
+   "ticket_url": "https://www.mainlinerva.com/eventsatmainline/804-band-1"
+  },
+  {
    "id": "bb-2026-12-17-away-with-words-x-my-precious-solitude-harsh-intention",
    "title": "AWAY WITH WORDS X MY PRECIOUS SOLITUDE, HARSH INTENTION",
    "date": "2026-12-17",
@@ -1630,8 +1486,8 @@
    "kind": "o",
    "age": "",
    "address": "200 W Marshall St, Richmond, VA",
-   "price_display": "",
-   "free": false,
+   "price_display": "Free",
+   "free": true,
    "table_price": null,
    "tiers": [],
    "ticket_url": "https://www.eventbrite.com/e/creative-community-happy-hour-tickets-2005397751659"
@@ -2821,6 +2677,31 @@
    "ticket_url": "https://gallery5arts.org/calendar/rival-booking-remembrance-doomhauer-plutonium-womb-biscuitslut-sc"
   },
   {
+   "id": "the-glares-album-release-w-shagg-carpet-gleex-becoming-03-jan",
+   "title": "The Glares Album Release w/Shagg Carpet, Gleex, Becoming",
+   "date": "2027-01-03",
+   "doors": "6:00 PM",
+   "show_time": "7:00 PM",
+   "venue": "The Camel",
+   "url": "https://www.thecamel.org/shows/the-glares-album-release-w-shagg-carpet-gleex-becoming-03-jan",
+   "kind": "m",
+   "age": "All Ages",
+   "address": "1621 West Broad Street, Richmond, VA, 23220, US",
+   "price_display": "$13.22",
+   "free": false,
+   "table_price": null,
+   "tiers": [
+    {
+     "name": "General Admissions",
+     "base": 10.0,
+     "fee": 3.22,
+     "total": 13.22,
+     "status": ""
+    }
+   ],
+   "ticket_url": "https://app.opendate.io/confirms/788604/web_orders/new"
+  },
+  {
    "id": "reveler-2027-01-03-reckoning-presents-workingman-s-beauty-7-30-pm",
    "title": "Reckoning Presents: Workingman'S Beauty",
    "date": "2027-01-03",
@@ -2853,6 +2734,31 @@
    "table_price": null,
    "tiers": [],
    "ticket_url": "https://buytickets.at/reveler/2487135"
+  },
+  {
+   "id": "dusty-rug-the-barons-n-e-w-t-the-suntubes-04-jan",
+   "title": "Dusty Rug, The Barons, N.E.W.T, The Suntubes",
+   "date": "2027-01-04",
+   "doors": "7:00 PM",
+   "show_time": "8:00 PM",
+   "venue": "The Camel",
+   "url": "https://www.thecamel.org/shows/dusty-rug-the-barons-n-e-w-t-the-suntubes-04-jan",
+   "kind": "m",
+   "age": "All Ages",
+   "address": "1621 West Broad Street, Richmond, VA, 23220, US",
+   "price_display": "$13.22",
+   "free": false,
+   "table_price": null,
+   "tiers": [
+    {
+     "name": "General Admissions",
+     "base": 10.0,
+     "fee": 3.22,
+     "total": 13.22,
+     "status": ""
+    }
+   ],
+   "ticket_url": "https://app.opendate.io/confirms/801887/web_orders/new"
   },
   {
    "id": "reveler-2027-01-05-reckoning-presents-workingman-s-beauty-7-30-pm",
@@ -2955,6 +2861,31 @@
    "table_price": null,
    "tiers": [],
    "ticket_url": "https://www.tixr.com/groups/thecanalclub/events/depeche-mode-and-cure-tribute-night-195167"
+  },
+  {
+   "id": "way-she-goes-single-release-w-heavy-friends-false-nectar-luna-light-09-jan",
+   "title": "Way She Goes Single Release w/Heavy Friends, False Nectar, Luna Light",
+   "date": "2027-01-09",
+   "doors": "8:00 PM",
+   "show_time": "9:00 PM",
+   "venue": "The Camel",
+   "url": "https://www.thecamel.org/shows/way-she-goes-single-release-w-heavy-friends-false-nectar-luna-light-09-jan",
+   "kind": "m",
+   "age": "All Ages",
+   "address": "1621 West Broad Street, Richmond, VA, 23220, US",
+   "price_display": "$13.22",
+   "free": false,
+   "table_price": null,
+   "tiers": [
+    {
+     "name": "Advance (1)",
+     "base": 10.0,
+     "fee": 3.22,
+     "total": 13.22,
+     "status": ""
+    }
+   ],
+   "ticket_url": "https://app.opendate.io/confirms/801920/web_orders/new"
   },
   {
    "id": "bb-2027-01-11-dot-dot-curve-it-was-never-a-phase-tour-lil-reigndrop-and-sa",
@@ -3312,7 +3243,7 @@
    "kind": "m",
    "age": "",
    "address": "",
-   "price_display": "Pricier tickets",
+   "price_display": "Sold out",
    "free": false,
    "table_price": null,
    "tiers": [],
@@ -3780,15 +3711,7 @@
    "price_display": "Free · $15 tables",
    "free": true,
    "table_price": 15.0,
-   "tiers": [
-    {
-     "name": "Seats up to 4",
-     "base": 18.54,
-     "fee": 0.0,
-     "total": 18.54,
-     "status": ""
-    }
-   ],
+   "tiers": [],
    "ticket_url": "https://app.opendate.io/confirms/750098/web_orders/new"
   },
   {
@@ -4251,6 +4174,23 @@
    "ticket_url": "https://www.tixr.com/groups/thecanalclub/events/narrow-head-214856"
   },
   {
+   "id": "bb-2027-03-17-robyn-hitchcock-live-electric-full-band-show",
+   "title": "ROBYN HITCHCOCK: LIVE & ELECTRIC – FULL BAND SHOW",
+   "date": "2027-03-17",
+   "doors": "7:00 PM",
+   "show_time": "",
+   "venue": "Richmond Music Hall",
+   "url": "https://thebroadberry.com/event/robyn-hitchcock-live-electric-full-band-show/richmond-music-hall/richmond-virginia/",
+   "kind": "m",
+   "age": "",
+   "address": "",
+   "price_display": "Pricier tickets",
+   "free": false,
+   "table_price": null,
+   "tiers": [],
+   "ticket_url": "https://thebroadberry.com/event/robyn-hitchcock-live-electric-full-band-show/richmond-music-hall/richmond-virginia/"
+  },
+  {
    "id": "hardywood-2027-03-18-richmond-symphony-at-hardywood-richmond",
    "title": "Richmond Symphony at Hardywood Richmond",
    "date": "2027-03-18",
@@ -4603,6 +4543,38 @@
    "table_price": null,
    "tiers": [],
    "ticket_url": "https://thebroadberry.com/event/windhand-w-bat/the-broadberry-2/richmond-virginia/"
+  },
+  {
+   "id": "knifeplay-w-dogwood-tales-28-apr",
+   "title": "Knifeplay",
+   "date": "2027-04-28",
+   "doors": "7:00 PM",
+   "show_time": "8:00 PM",
+   "venue": "The Camel",
+   "url": "https://www.thecamel.org/shows/knifeplay-w-dogwood-tales-28-apr",
+   "kind": "m",
+   "age": "All Ages",
+   "address": "1621 West Broad Street, Richmond, VA, 23220, US",
+   "price_display": "$18.54",
+   "free": false,
+   "table_price": null,
+   "tiers": [
+    {
+     "name": "Membership Presale",
+     "base": 18.54,
+     "fee": 0.0,
+     "total": 18.54,
+     "status": ""
+    },
+    {
+     "name": "Advance (1)",
+     "base": 15.0,
+     "fee": 3.54,
+     "total": 18.54,
+     "status": "Sales start December 11, 2026"
+    }
+   ],
+   "ticket_url": "https://app.opendate.io/confirms/801511/web_orders/new"
   },
   {
    "id": "bb-2027-04-30-cursive-happy-hollow-20th-anniversary-small-brown-bike",

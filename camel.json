@@ -1,51 +1,9 @@
 {
- "updated": "2026-12-06T13:40:00-05:00",
+ "updated": "2026-12-07T18:44:37-05:00",
  "venues": [
   "The Camel"
  ],
  "events": [
-  {
-   "id": "brunch-mosh-w-eyes-peeled-white-beast-fantazma-brash-06-dec",
-   "title": "Brunch Mosh w/ Eyes Peeled, White Beast, Fantazma, Brash",
-   "date": "2026-12-06",
-   "doors": "1:00 PM",
-   "show_time": "1:30 PM",
-   "venue": "The Camel",
-   "url": "https://www.thecamel.org/shows/brunch-mosh-w-eyes-peeled-white-beast-fantazma-brash-06-dec",
-   "kind": "m",
-   "age": "",
-   "address": "",
-   "price_display": "",
-   "free": false,
-   "table_price": null,
-   "tiers": [],
-   "ticket_url": "https://app.opendate.io/forms/c0596fb2-9f37-4685-bb53-4e6481ec6bed"
-  },
-  {
-   "id": "hoof-the-scudz-jordan-rein-06-dec",
-   "title": "Jordan Rein, HOOF, The Scudz",
-   "date": "2026-12-06",
-   "doors": "7:00 PM",
-   "show_time": "8:00 PM",
-   "venue": "The Camel",
-   "url": "https://www.thecamel.org/shows/hoof-the-scudz-jordan-rein-06-dec",
-   "kind": "m",
-   "age": "All Ages",
-   "address": "1621 West Broad Street, Richmond, VA, 23220, US",
-   "price_display": "$13.22",
-   "free": false,
-   "table_price": null,
-   "tiers": [
-    {
-     "name": "General Admissions",
-     "base": 10.0,
-     "fee": 3.22,
-     "total": 13.22,
-     "status": ""
-    }
-   ],
-   "ticket_url": "https://app.opendate.io/confirms/758419/web_orders/new"
-  },
   {
    "id": "vcu-jazz-combos-07-dec",
    "title": "VCU Jazz Combos",
@@ -563,6 +521,81 @@
    "ticket_url": "https://app.opendate.io/confirms/730722/web_orders/new"
   },
   {
+   "id": "the-glares-album-release-w-shagg-carpet-gleex-becoming-03-jan",
+   "title": "The Glares Album Release w/Shagg Carpet, Gleex, Becoming",
+   "date": "2027-01-03",
+   "doors": "6:00 PM",
+   "show_time": "7:00 PM",
+   "venue": "The Camel",
+   "url": "https://www.thecamel.org/shows/the-glares-album-release-w-shagg-carpet-gleex-becoming-03-jan",
+   "kind": "m",
+   "age": "All Ages",
+   "address": "1621 West Broad Street, Richmond, VA, 23220, US",
+   "price_display": "$13.22",
+   "free": false,
+   "table_price": null,
+   "tiers": [
+    {
+     "name": "General Admissions",
+     "base": 10.0,
+     "fee": 3.22,
+     "total": 13.22,
+     "status": ""
+    }
+   ],
+   "ticket_url": "https://app.opendate.io/confirms/788604/web_orders/new"
+  },
+  {
+   "id": "dusty-rug-the-barons-n-e-w-t-the-suntubes-04-jan",
+   "title": "Dusty Rug, The Barons, N.E.W.T, The Suntubes",
+   "date": "2027-01-04",
+   "doors": "7:00 PM",
+   "show_time": "8:00 PM",
+   "venue": "The Camel",
+   "url": "https://www.thecamel.org/shows/dusty-rug-the-barons-n-e-w-t-the-suntubes-04-jan",
+   "kind": "m",
+   "age": "All Ages",
+   "address": "1621 West Broad Street, Richmond, VA, 23220, US",
+   "price_display": "$13.22",
+   "free": false,
+   "table_price": null,
+   "tiers": [
+    {
+     "name": "General Admissions",
+     "base": 10.0,
+     "fee": 3.22,
+     "total": 13.22,
+     "status": ""
+    }
+   ],
+   "ticket_url": "https://app.opendate.io/confirms/801887/web_orders/new"
+  },
+  {
+   "id": "way-she-goes-single-release-w-heavy-friends-false-nectar-luna-light-09-jan",
+   "title": "Way She Goes Single Release w/Heavy Friends, False Nectar, Luna Light",
+   "date": "2027-01-09",
+   "doors": "8:00 PM",
+   "show_time": "9:00 PM",
+   "venue": "The Camel",
+   "url": "https://www.thecamel.org/shows/way-she-goes-single-release-w-heavy-friends-false-nectar-luna-light-09-jan",
+   "kind": "m",
+   "age": "All Ages",
+   "address": "1621 West Broad Street, Richmond, VA, 23220, US",
+   "price_display": "$13.22",
+   "free": false,
+   "table_price": null,
+   "tiers": [
+    {
+     "name": "Advance (1)",
+     "base": 10.0,
+     "fee": 3.22,
+     "total": 13.22,
+     "status": ""
+    }
+   ],
+   "ticket_url": "https://app.opendate.io/confirms/801920/web_orders/new"
+  },
+  {
    "id": "kazha-13-jan",
    "title": "Kazha w/ Merciful Zero, Her Majesty",
    "date": "2027-01-13",
@@ -732,15 +765,7 @@
    "price_display": "Free · $15 tables",
    "free": true,
    "table_price": 15.0,
-   "tiers": [
-    {
-     "name": "Seats up to 4",
-     "base": 18.54,
-     "fee": 0.0,
-     "total": 18.54,
-     "status": ""
-    }
-   ],
+   "tiers": [],
    "ticket_url": "https://app.opendate.io/confirms/750098/web_orders/new"
   },
   {
@@ -977,6 +1002,38 @@
     }
    ],
    "ticket_url": "https://app.opendate.io/confirms/750117/web_orders/new"
+  },
+  {
+   "id": "knifeplay-w-dogwood-tales-28-apr",
+   "title": "Knifeplay",
+   "date": "2027-04-28",
+   "doors": "7:00 PM",
+   "show_time": "8:00 PM",
+   "venue": "The Camel",
+   "url": "https://www.thecamel.org/shows/knifeplay-w-dogwood-tales-28-apr",
+   "kind": "m",
+   "age": "All Ages",
+   "address": "1621 West Broad Street, Richmond, VA, 23220, US",
+   "price_display": "$18.54",
+   "free": false,
+   "table_price": null,
+   "tiers": [
+    {
+     "name": "Membership Presale",
+     "base": 18.54,
+     "fee": 0.0,
+     "total": 18.54,
+     "status": ""
+    },
+    {
+     "name": "Advance (1)",
+     "base": 15.0,
+     "fee": 3.54,
+     "total": 18.54,
+     "status": "Sales start December 11, 2026"
+    }
+   ],
+   "ticket_url": "https://app.opendate.io/confirms/801511/web_orders/new"
   },
   {
    "id": "shayfer-james-w-candi-carpenter-06-may",

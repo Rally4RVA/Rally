@@ -1,43 +1,9 @@
 {
- "updated": "2026-12-06T13:42:53-05:00",
+ "updated": "2026-12-07T18:47:24-05:00",
  "venues": [
   "Révéler"
  ],
  "events": [
-  {
-   "id": "reveler-2026-12-06-michael-winograd-and-the-honorable-mentshn-sponsored-by-the--4-00-pm",
-   "title": "Michael Winograd And The Honorable Mentshn Sponsored By The Center For Cultural Vibrancy",
-   "date": "2026-12-06",
-   "doors": "",
-   "show_time": "4:00 PM",
-   "venue": "Révéler",
-   "url": "https://www.revelerexperiences.com/event/michael-winograd-and-the-honorable-mentshn-12062026",
-   "kind": "m",
-   "age": "21+",
-   "address": "3108 W Cary St, Richmond, VA",
-   "price_display": "$30",
-   "free": false,
-   "table_price": null,
-   "tiers": [],
-   "ticket_url": "https://buytickets.at/reveler/2466376"
-  },
-  {
-   "id": "reveler-2026-12-06-jazz-workshop-a-jam-session-with-mike-hawkins-dr-weldon-hill-7-00-pm",
-   "title": "Jazz Workshop A Jam Session With Mike Hawkins, Dr. Weldon Hill, And Karl Tietze",
-   "date": "2026-12-06",
-   "doors": "",
-   "show_time": "7:00 PM",
-   "venue": "Révéler",
-   "url": "https://www.revelerexperiences.com/event/jazz-workshop-12062026",
-   "kind": "m",
-   "age": "21+",
-   "address": "3108 W Cary St, Richmond, VA",
-   "price_display": "$8",
-   "free": false,
-   "table_price": null,
-   "tiers": [],
-   "ticket_url": "https://buytickets.at/reveler/1029950"
-  },
   {
    "id": "reveler-2026-12-07-jazzvillainy-an-instrumental-tribute-to-mf-doom-7-30-pm",
    "title": "Jazzvillainy An Instrumental Tribute To Mf Doom",

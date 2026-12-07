@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T13:40:21-05:00",
+ "updated": "2026-12-07T18:44:57-05:00",
  "venues": [
   "Richmond Music Hall",
   "The Broadberry",
@@ -527,7 +527,7 @@
    "kind": "m",
    "age": "",
    "address": "",
-   "price_display": "Pricier tickets",
+   "price_display": "Sold out",
    "free": false,
    "table_price": null,
    "tiers": [],
@@ -906,6 +906,23 @@
    "table_price": null,
    "tiers": [],
    "ticket_url": "https://thebroadberry.com/event/dizgo/the-broadberry-2/richmond-virginia/"
+  },
+  {
+   "id": "bb-2027-03-17-robyn-hitchcock-live-electric-full-band-show",
+   "title": "ROBYN HITCHCOCK: LIVE & ELECTRIC – FULL BAND SHOW",
+   "date": "2027-03-17",
+   "doors": "7:00 PM",
+   "show_time": "",
+   "venue": "Richmond Music Hall",
+   "url": "https://thebroadberry.com/event/robyn-hitchcock-live-electric-full-band-show/richmond-music-hall/richmond-virginia/",
+   "kind": "m",
+   "age": "",
+   "address": "",
+   "price_display": "Pricier tickets",
+   "free": false,
+   "table_price": null,
+   "tiers": [],
+   "ticket_url": "https://thebroadberry.com/event/robyn-hitchcock-live-electric-full-band-show/richmond-music-hall/richmond-virginia/"
   },
   {
    "id": "bb-2027-03-19-jared-benjamin",

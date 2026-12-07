@@ -1,43 +1,9 @@
 {
- "updated": "2026-12-06T13:41:16-05:00",
+ "updated": "2026-12-07T18:45:52-05:00",
  "venues": [
   "Main Line Brewery"
  ],
  "events": [
-  {
-   "id": "mainline-2026-12-06-the-jonesin-souls-trio",
-   "title": "The Jonesin' Souls Trio",
-   "date": "2026-12-06",
-   "doors": "",
-   "show_time": "3:00 PM",
-   "venue": "Main Line Brewery",
-   "url": "https://www.mainlinerva.com/eventsatmainline/the-jonesin-souls-trio",
-   "kind": "m",
-   "age": "",
-   "address": "1603 Ownby Ln, Richmond, VA",
-   "price_display": "Free",
-   "free": true,
-   "table_price": null,
-   "tiers": [],
-   "ticket_url": "https://www.mainlinerva.com/eventsatmainline/the-jonesin-souls-trio"
-  },
-  {
-   "id": "mainline-2026-12-06-new-friend-social",
-   "title": "New Friend Social",
-   "date": "2026-12-06",
-   "doors": "",
-   "show_time": "3:00 PM",
-   "venue": "Main Line Brewery",
-   "url": "https://www.mainlinerva.com/eventsatmainline/new-friend-social-2",
-   "kind": "m",
-   "age": "",
-   "address": "1603 Ownby Ln, Richmond, VA",
-   "price_display": "Free",
-   "free": true,
-   "table_price": null,
-   "tiers": [],
-   "ticket_url": "https://www.mainlinerva.com/eventsatmainline/new-friend-social-2"
-  },
   {
    "id": "mainline-2026-12-11-jingle-jangle-jamboree",
    "title": "Jingle Jangle Jamboree",
@@ -71,6 +37,23 @@
    "table_price": null,
    "tiers": [],
    "ticket_url": "https://www.mainlinerva.com/eventsatmainline/river-city-wranglerz-holiday-party-toys-for-tots-collection-lighted-jeep-show"
+  },
+  {
+   "id": "mainline-2026-12-17-804-band",
+   "title": "804 Band",
+   "date": "2026-12-17",
+   "doors": "",
+   "show_time": "6:30 PM",
+   "venue": "Main Line Brewery",
+   "url": "https://www.mainlinerva.com/eventsatmainline/804-band-1",
+   "kind": "m",
+   "age": "",
+   "address": "1603 Ownby Ln, Richmond, VA",
+   "price_display": "Free",
+   "free": true,
+   "table_price": null,
+   "tiers": [],
+   "ticket_url": "https://www.mainlinerva.com/eventsatmainline/804-band-1"
   },
   {
    "id": "mainline-2026-12-18-raizin-caine",
