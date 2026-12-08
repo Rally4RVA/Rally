@@ -1,26 +1,9 @@
 {
- "updated": "2026-12-07T18:46:19-05:00",
+ "updated": "2026-12-08T16:55:52-05:00",
  "venues": [
   "Bandito's Burrito Lounge"
  ],
  "events": [
-  {
-   "id": "bandito-2026-12-07-the-nu-viles-funeral-agents-pigname-crash-test",
-   "title": "The Nu-Viles, Funeral Agents, Pigname, Crash Test",
-   "date": "2026-12-07",
-   "doors": "7:00 PM",
-   "show_time": "8:00 PM",
-   "venue": "Bandito's Burrito Lounge",
-   "url": "https://app.opendate.io/e/the-nu-viles-funeral-agents-pigname-crash-test-december-07-2026-804738",
-   "kind": "m",
-   "age": "18+",
-   "address": "2905 Patterson Ave, Richmond, VA",
-   "price_display": "",
-   "free": false,
-   "table_price": null,
-   "tiers": [],
-   "ticket_url": "https://app.opendate.io/e/the-nu-viles-funeral-agents-pigname-crash-test-december-07-2026-804738"
-  },
   {
    "id": "bandito-2026-12-10-dusty-rug-blush-face-jordan-rein",
    "title": "Dusty Rug, Blush Face, Jordan Rein",

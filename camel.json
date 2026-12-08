@@ -1,26 +1,9 @@
 {
- "updated": "2026-12-07T18:44:37-05:00",
+ "updated": "2026-12-08T16:53:57-05:00",
  "venues": [
   "The Camel"
  ],
  "events": [
-  {
-   "id": "vcu-jazz-combos-07-dec",
-   "title": "VCU Jazz Combos",
-   "date": "2026-12-07",
-   "doors": "7:00 PM",
-   "show_time": "7:30 PM",
-   "venue": "The Camel",
-   "url": "https://www.thecamel.org/shows/vcu-jazz-combos-07-dec",
-   "kind": "m",
-   "age": "All Ages",
-   "address": "1621 West Broad Street, Richmond, VA, 23220, US",
-   "price_display": "Free",
-   "free": true,
-   "table_price": null,
-   "tiers": [],
-   "ticket_url": "https://app.opendate.io/confirms/806088/web_orders/new"
-  },
   {
    "id": "voodoo-mother-a-shrewdness-of-apes-americans-abroad-good-mother-lizard-08-dec",
    "title": "Voodoo Mother, A Shrewdness of Apes, Americans Abroad, Good Mother Lizard",
@@ -32,16 +15,23 @@
    "kind": "m",
    "age": "All Ages",
    "address": "1621 West Broad Street, Richmond, VA, 23220, US",
-   "price_display": "$13.22",
+   "price_display": "$15.44 door",
    "free": false,
    "table_price": null,
    "tiers": [
+    {
+     "name": "Day Of Show",
+     "base": 12.0,
+     "fee": 3.44,
+     "total": 15.44,
+     "status": ""
+    },
     {
      "name": "Advance",
      "base": 10.0,
      "fee": 3.22,
      "total": 13.22,
-     "status": ""
+     "status": "Sale ended"
     }
    ],
    "ticket_url": "https://app.opendate.io/confirms/750364/web_orders/new"
@@ -496,6 +486,31 @@
    "ticket_url": "https://app.opendate.io/confirms/630348/web_orders/new"
   },
   {
+   "id": "handsome-grandson-megafauna-cyrussx-29-dec",
+   "title": "Handsome Grandson, Chameleon, Megafauna, Cyrussx",
+   "date": "2026-12-29",
+   "doors": "7:00 PM",
+   "show_time": "8:00 PM",
+   "venue": "The Camel",
+   "url": "https://www.thecamel.org/shows/handsome-grandson-megafauna-cyrussx-29-dec",
+   "kind": "m",
+   "age": "All Ages",
+   "address": "1621 West Broad Street, Richmond, VA, 23220, US",
+   "price_display": "$13.22",
+   "free": false,
+   "table_price": null,
+   "tiers": [
+    {
+     "name": "Advance",
+     "base": 10.0,
+     "fee": 3.22,
+     "total": 13.22,
+     "status": ""
+    }
+   ],
+   "ticket_url": "https://app.opendate.io/confirms/802939/web_orders/new"
+  },
+  {
    "id": "new-year-s-eve-w-ma-am-buffie-31-dec",
    "title": "New Year's Eve w/ Bucko, Ma'am, Buffie",
    "date": "2026-12-31",
@@ -519,6 +534,31 @@
     }
    ],
    "ticket_url": "https://app.opendate.io/confirms/730722/web_orders/new"
+  },
+  {
+   "id": "champagne-campaign-w-the-big-payback-a-tribute-to-james-brown-02-jan",
+   "title": "Champagne Campaign w/ The Big Payback: A Tribute to James Brown",
+   "date": "2027-01-02",
+   "doors": "8:00 PM",
+   "show_time": "9:00 PM",
+   "venue": "The Camel",
+   "url": "https://www.thecamel.org/shows/champagne-campaign-w-the-big-payback-a-tribute-to-james-brown-02-jan",
+   "kind": "m",
+   "age": "All Ages",
+   "address": "1621 West Broad Street, Richmond, VA, 23220, US",
+   "price_display": "$18.54",
+   "free": false,
+   "table_price": null,
+   "tiers": [
+    {
+     "name": "Advance (1)",
+     "base": 15.0,
+     "fee": 3.54,
+     "total": 18.54,
+     "status": ""
+    }
+   ],
+   "ticket_url": "https://app.opendate.io/confirms/814839/web_orders/new"
   },
   {
    "id": "the-glares-album-release-w-shagg-carpet-gleex-becoming-03-jan",
@@ -765,7 +805,15 @@
    "price_display": "Free · $15 tables",
    "free": true,
    "table_price": 15.0,
-   "tiers": [],
+   "tiers": [
+    {
+     "name": "Seats up to 4",
+     "base": 18.54,
+     "fee": 0.0,
+     "total": 18.54,
+     "status": ""
+    }
+   ],
    "ticket_url": "https://app.opendate.io/confirms/750098/web_orders/new"
   },
   {
@@ -992,15 +1040,7 @@
    "price_display": "Free · $15 tables",
    "free": true,
    "table_price": 15.0,
-   "tiers": [
-    {
-     "name": "Seats up to 4",
-     "base": 25.25,
-     "fee": 0.0,
-     "total": 25.25,
-     "status": ""
-    }
-   ],
+   "tiers": [],
    "ticket_url": "https://app.opendate.io/confirms/750117/web_orders/new"
   },
   {

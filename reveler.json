@@ -1,26 +1,9 @@
 {
- "updated": "2026-12-07T18:47:24-05:00",
+ "updated": "2026-12-08T16:56:56-05:00",
  "venues": [
   "Révéler"
  ],
  "events": [
-  {
-   "id": "reveler-2026-12-07-jazzvillainy-an-instrumental-tribute-to-mf-doom-7-30-pm",
-   "title": "Jazzvillainy An Instrumental Tribute To Mf Doom",
-   "date": "2026-12-07",
-   "doors": "",
-   "show_time": "7:30 PM",
-   "venue": "Révéler",
-   "url": "https://www.revelerexperiences.com/event/jazzvilliany-12072026",
-   "kind": "m",
-   "age": "",
-   "address": "3108 W Cary St, Richmond, VA",
-   "price_display": "Sold out",
-   "free": false,
-   "table_price": null,
-   "tiers": [],
-   "ticket_url": "https://buytickets.at/reveler/2519243"
-  },
   {
    "id": "reveler-2026-12-08-fuse-ensemble-both-sides-of-the-mirror-with-curt-sydnor-pipp-7-00-pm",
    "title": "Fuse Ensemble: Both Sides Of The Mirror With Curt Sydnor + Pippin Barnett",
@@ -56,21 +39,21 @@
    "ticket_url": "https://buytickets.at/reveler/2523599"
   },
   {
-   "id": "reveler-2026-12-10-maria-mazzotta-presented-by-secret-planet-richmond-8-00-pm",
-   "title": "Maria Mazzotta Presented By Secret Planet Richmond",
+   "id": "reveler-2026-12-10-therochelle-sign-o-the-times-8-00-pm",
+   "title": "Therochelle + Sign 'O' The Times",
    "date": "2026-12-10",
    "doors": "",
    "show_time": "8:00 PM",
    "venue": "Révéler",
-   "url": "https://www.revelerexperiences.com/event/maria-mazzotta-12102026",
+   "url": "https://www.revelerexperiences.com/event/therochelle-sign-o-the-times",
    "kind": "m",
-   "age": "",
+   "age": "20+",
    "address": "3108 W Cary St, Richmond, VA",
-   "price_display": "$22.50",
+   "price_display": "$12.50",
    "free": false,
    "table_price": null,
    "tiers": [],
-   "ticket_url": "https://buytickets.at/reveler/2516977"
+   "ticket_url": "https://buytickets.at/reveler/2574412"
   },
   {
    "id": "reveler-2026-12-11-blue-orpheus-orchestra-7-30-pm",

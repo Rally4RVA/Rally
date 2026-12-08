@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T18:48:30-05:00",
+ "updated": "2026-12-08T16:58:06-05:00",
  "venues": [
   "The Canal Club"
  ],
@@ -328,6 +328,23 @@
    "ticket_url": "https://www.tixr.com/groups/thecanalclub/events/narrow-head-214856"
   },
   {
+   "id": "canalclub-2027-03-17-gorilla-biscuits-terror-negative-approach-naysayer-lose-sigh",
+   "title": "GORILLA BISCUITS/TERROR, Negative Approach, Naysayer, Lose Sight",
+   "date": "2027-03-17",
+   "doors": "5:30 PM",
+   "show_time": "6:30 PM",
+   "venue": "The Canal Club",
+   "url": "https://www.tixr.com/groups/thecanalclub/events/gorilla-biscuits-terror-217016",
+   "kind": "m",
+   "age": "",
+   "address": "Richmond, VA",
+   "price_display": "",
+   "free": false,
+   "table_price": null,
+   "tiers": [],
+   "ticket_url": "https://www.tixr.com/groups/thecanalclub/events/gorilla-biscuits-terror-217016"
+  },
+  {
    "id": "canalclub-2027-03-21-melrose-avenue-nate-vickers-bailey-spinn-v-mpp",
    "title": "MELROSE AVENUE, Nate Vickers, Bailey Spinn, vämpp",
    "date": "2027-03-21",
@@ -362,8 +379,8 @@
    "ticket_url": "https://www.tixr.com/groups/thecanalclub/events/slow-crush-214452"
   },
   {
-   "id": "canalclub-2027-04-02-millington-summer-wars",
-   "title": "MILLINGTON, Summer Wars",
+   "id": "canalclub-2027-04-02-millington-summer-wars-235-ways",
+   "title": "MILLINGTON, Summer Wars , 235-Ways",
    "date": "2027-04-02",
    "doors": "6:00 PM",
    "show_time": "7:00 PM",
