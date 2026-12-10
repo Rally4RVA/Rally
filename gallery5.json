@@ -1,26 +1,9 @@
 {
- "updated": "2026-12-08T16:54:47-05:00",
+ "updated": "2026-12-09T19:47:01-05:00",
  "venues": [
   "Gallery5"
  ],
  "events": [
-  {
-   "id": "gallery5-2026-12-08-activism-in-action-critiquing-ai-a-student-research-showcase",
-   "title": "Activism in Action - Critiquing AI: a Student Research Showcase",
-   "date": "2026-12-08",
-   "doors": "",
-   "show_time": "6:30 PM",
-   "venue": "Gallery5",
-   "url": "https://gallery5arts.org/calendar/activism-in-action-critiquing-ai-student-research-showcase",
-   "kind": "m",
-   "age": "",
-   "address": "200 W Marshall St, Richmond, VA",
-   "price_display": "Free",
-   "free": true,
-   "table_price": null,
-   "tiers": [],
-   "ticket_url": "https://gallery5arts.org/calendar/activism-in-action-critiquing-ai-student-research-showcase"
-  },
   {
    "id": "gallery5-2026-12-10-nerdy-thirsty-thursdays-18",
    "title": "Nerdy Thirsty Thursdays | 18+",
@@ -100,8 +83,8 @@
    "kind": "o",
    "age": "",
    "address": "200 W Marshall St, Richmond, VA",
-   "price_display": "Free",
-   "free": true,
+   "price_display": "",
+   "free": false,
    "table_price": null,
    "tiers": [],
    "ticket_url": "https://www.eventbrite.com/e/creative-community-happy-hour-tickets-2005397751659"
@@ -173,6 +156,23 @@
    "table_price": null,
    "tiers": [],
    "ticket_url": "https://www.eventbrite.com/e/morgan-garrett-with-navi-and-white-beast-tickets-2004393909139"
+  },
+  {
+   "id": "gallery5-2027-02-13-cold-heat-a-pole-showcase",
+   "title": "Cold Heat: A Pole Showcase",
+   "date": "2027-02-13",
+   "doors": "",
+   "show_time": "8:00 PM",
+   "venue": "Gallery5",
+   "url": "https://gallery5arts.org/calendar/2027/2/13/cold-heat-a-pole-showcase",
+   "kind": "m",
+   "age": "18+",
+   "address": "200 W Marshall St, Richmond, VA",
+   "price_display": "$33.85–$81.88",
+   "free": false,
+   "table_price": null,
+   "tiers": [],
+   "ticket_url": "https://www.eventbrite.com/e/cold-heat-tickets-2006341843463?aff=oddtdtcreator"
   }
  ]
 }

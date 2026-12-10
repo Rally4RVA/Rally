@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T16:59:40-05:00",
+ "updated": "2026-12-09T19:51:58-05:00",
  "venues": [
   "The Camel",
   "Cobra Cabana",
@@ -20,123 +20,6 @@
   "Bottoms Up Pizza"
  ],
  "events": [
-  {
-   "id": "brambly-2026-12-08-trivia-in-the-restaurant",
-   "title": "Trivia in the Restaurant",
-   "date": "2026-12-08",
-   "doors": "",
-   "show_time": "",
-   "venue": "Brambly Park",
-   "url": "https://www.bramblypark.com/eventscalendar",
-   "kind": "o",
-   "age": "",
-   "address": "1708 Belleville St, Richmond, VA",
-   "price_display": "",
-   "free": false,
-   "table_price": null,
-   "tiers": [],
-   "ticket_url": "https://www.bramblypark.com/eventscalendar"
-  },
-  {
-   "id": "gallery5-2026-12-08-activism-in-action-critiquing-ai-a-student-research-showcase",
-   "title": "Activism in Action - Critiquing AI: a Student Research Showcase",
-   "date": "2026-12-08",
-   "doors": "",
-   "show_time": "6:30 PM",
-   "venue": "Gallery5",
-   "url": "https://gallery5arts.org/calendar/activism-in-action-critiquing-ai-student-research-showcase",
-   "kind": "m",
-   "age": "",
-   "address": "200 W Marshall St, Richmond, VA",
-   "price_display": "Free",
-   "free": true,
-   "table_price": null,
-   "tiers": [],
-   "ticket_url": "https://gallery5arts.org/calendar/activism-in-action-critiquing-ai-student-research-showcase"
-  },
-  {
-   "id": "bb-2026-12-08-quarters-the-criticals-and-roughshod",
-   "title": "QUARTERS, THE CRITICALS AND ROUGHSHOD",
-   "date": "2026-12-08",
-   "doors": "7:00 PM",
-   "show_time": "",
-   "venue": "Richmond Music Hall",
-   "url": "https://thebroadberry.com/event/quarters-w-the-criticals-and-roughshod/richmond-music-hall/richmond-virginia/",
-   "kind": "m",
-   "age": "",
-   "address": "",
-   "price_display": "Pricier tickets",
-   "free": false,
-   "table_price": null,
-   "tiers": [],
-   "ticket_url": "https://thebroadberry.com/event/quarters-w-the-criticals-and-roughshod/richmond-music-hall/richmond-virginia/"
-  },
-  {
-   "id": "hardywood-2026-12-08-high-five-trivia-every-tuesday",
-   "title": "High Five Trivia - Every Tuesday!",
-   "date": "2026-12-08",
-   "doors": "",
-   "show_time": "7:00 PM",
-   "venue": "Hardywood",
-   "url": "https://www.hardywood.com/richmond-events/ap4rdll4634ayfn-36n7g-tmc58-y4t5y-7bn9a-xdw8g-cwb7j-elbwk-mhyr7-3xzwm-5sy7k-bkr3j-gxaez-59mn2-khdap-7mg2w-bl4jj-hdznl-gpt2a-aak9z-7c3y7-pzltz-el58y-gejxg-jl9cw-rcp5a",
-   "kind": "o",
-   "age": "",
-   "address": "2410 Ownby Ln, Richmond, VA",
-   "price_display": "Free",
-   "free": true,
-   "table_price": null,
-   "tiers": [],
-   "ticket_url": "https://www.hardywood.com/richmond-events/ap4rdll4634ayfn-36n7g-tmc58-y4t5y-7bn9a-xdw8g-cwb7j-elbwk-mhyr7-3xzwm-5sy7k-bkr3j-gxaez-59mn2-khdap-7mg2w-bl4jj-hdznl-gpt2a-aak9z-7c3y7-pzltz-el58y-gejxg-jl9cw-rcp5a"
-  },
-  {
-   "id": "reveler-2026-12-08-fuse-ensemble-both-sides-of-the-mirror-with-curt-sydnor-pipp-7-00-pm",
-   "title": "Fuse Ensemble: Both Sides Of The Mirror With Curt Sydnor + Pippin Barnett",
-   "date": "2026-12-08",
-   "doors": "",
-   "show_time": "7:00 PM",
-   "venue": "Révéler",
-   "url": "https://www.revelerexperiences.com/event/fuse-ensemble-both-sides-of-the-mirror-122026",
-   "kind": "m",
-   "age": "",
-   "address": "3108 W Cary St, Richmond, VA",
-   "price_display": "$17.50",
-   "free": false,
-   "table_price": null,
-   "tiers": [],
-   "ticket_url": "https://buytickets.at/reveler/2532149"
-  },
-  {
-   "id": "voodoo-mother-a-shrewdness-of-apes-americans-abroad-good-mother-lizard-08-dec",
-   "title": "Voodoo Mother, A Shrewdness of Apes, Americans Abroad, Good Mother Lizard",
-   "date": "2026-12-08",
-   "doors": "7:00 PM",
-   "show_time": "8:00 PM",
-   "venue": "The Camel",
-   "url": "https://www.thecamel.org/shows/voodoo-mother-a-shrewdness-of-apes-americans-abroad-good-mother-lizard-08-dec",
-   "kind": "m",
-   "age": "All Ages",
-   "address": "1621 West Broad Street, Richmond, VA, 23220, US",
-   "price_display": "$15.44 door",
-   "free": false,
-   "table_price": null,
-   "tiers": [
-    {
-     "name": "Day Of Show",
-     "base": 12.0,
-     "fee": 3.44,
-     "total": 15.44,
-     "status": ""
-    },
-    {
-     "name": "Advance",
-     "base": 10.0,
-     "fee": 3.22,
-     "total": 13.22,
-     "status": "Sale ended"
-    }
-   ],
-   "ticket_url": "https://app.opendate.io/confirms/750364/web_orders/new"
-  },
   {
    "id": "northside-2026-12-09-sasha-landon",
    "title": "Sasha Landon",
@@ -199,7 +82,7 @@
    "kind": "m",
    "age": "",
    "address": "3108 W Cary St, Richmond, VA",
-   "price_display": "$17.50",
+   "price_display": "Sold out",
    "free": false,
    "table_price": null,
    "tiers": [],
@@ -214,21 +97,13 @@
    "venue": "The Camel",
    "url": "https://www.thecamel.org/shows/whiskey-gogo-sami-garnder-envy-aubrey-s-ashes-09-dec",
    "kind": "m",
-   "age": "All Ages",
-   "address": "1621 West Broad Street, Richmond, VA, 23220, US",
-   "price_display": "$15.44",
+   "age": "",
+   "address": "",
+   "price_display": "",
    "free": false,
    "table_price": null,
-   "tiers": [
-    {
-     "name": "General Admissions",
-     "base": 12.0,
-     "fee": 3.44,
-     "total": 15.44,
-     "status": ""
-    }
-   ],
-   "ticket_url": "https://app.opendate.io/confirms/788247/web_orders/new"
+   "tiers": [],
+   "ticket_url": "https://app.opendate.io/forms/c0596fb2-9f37-4685-bb53-4e6481ec6bed"
   },
   {
    "id": "gettight-2026-12-09-acid-s-groove-presented-by-hip-hop-henry-billy-crystal-finge-9-00-pm",
@@ -1356,6 +1231,23 @@
    "ticket_url": "https://www.thenorthsidegrille.com/band-calendar"
   },
   {
+   "id": "literary-open-mic-17-dec-815859",
+   "title": "Literary Open Mic",
+   "date": "2026-12-17",
+   "doors": "5:00 PM",
+   "show_time": "5:30 PM",
+   "venue": "The Camel",
+   "url": "https://www.thecamel.org/shows/literary-open-mic-17-dec-815859",
+   "kind": "m",
+   "age": "All Ages",
+   "address": "1621 West Broad Street, Richmond, VA, 23220, US",
+   "price_display": "",
+   "free": false,
+   "table_price": null,
+   "tiers": [],
+   "ticket_url": "https://app.opendate.io/confirms/815859/web_orders/new"
+  },
+  {
    "id": "hardywood-2026-12-17-hardywood-presents-6-decades-of-the-dead-w-suggesting-rhythm",
    "title": "Hardywood Presents -- 6 Decades Of The Dead, Suggesting Rhythm",
    "date": "2026-12-17",
@@ -1527,8 +1419,8 @@
    "kind": "o",
    "age": "",
    "address": "200 W Marshall St, Richmond, VA",
-   "price_display": "Free",
-   "free": true,
+   "price_display": "",
+   "free": false,
    "table_price": null,
    "tiers": [],
    "ticket_url": "https://www.eventbrite.com/e/creative-community-happy-hour-tickets-2005397751659"
@@ -1547,15 +1439,7 @@
    "price_display": "Free · $15 tables",
    "free": true,
    "table_price": 15.0,
-   "tiers": [
-    {
-     "name": "Seats up to 4",
-     "base": 18.54,
-     "fee": 0.0,
-     "total": 18.54,
-     "status": ""
-    }
-   ],
+   "tiers": [],
    "ticket_url": "https://app.opendate.io/confirms/806095/web_orders/new"
   },
   {
@@ -1973,6 +1857,23 @@
    "table_price": null,
    "tiers": [],
    "ticket_url": "https://www.mainlinerva.com/eventsatmainline/danny-kensey-and-barefoot-joe"
+  },
+  {
+   "id": "reveler-2026-12-20-royce-campbell-trio-4-00-pm",
+   "title": "Royce Campbell Trio",
+   "date": "2026-12-20",
+   "doors": "",
+   "show_time": "4:00 PM",
+   "venue": "Révéler",
+   "url": "https://www.revelerexperiences.com/event/royce-campbell-trio",
+   "kind": "m",
+   "age": "",
+   "address": "3108 W Cary St, Richmond, VA",
+   "price_display": "$15",
+   "free": false,
+   "table_price": null,
+   "tiers": [],
+   "ticket_url": "https://buytickets.at/reveler/2578179"
   },
   {
    "id": "zhtml-nomillionaires-dhemo-20-dec",
@@ -2550,7 +2451,7 @@
   },
   {
    "id": "handsome-grandson-megafauna-cyrussx-29-dec",
-   "title": "Handsome Grandson, Chameleon, Megafauna, Cyrussx",
+   "title": "Handsome Grandson, Chameleon, Megafauna",
    "date": "2026-12-29",
    "doors": "7:00 PM",
    "show_time": "8:00 PM",
@@ -3022,6 +2923,23 @@
    "ticket_url": "https://buytickets.at/reveler/2568755"
   },
   {
+   "id": "beers-banjos-slack-family-band-08-jan",
+   "title": "Beers & Banjos: Slack Family Band",
+   "date": "2027-01-08",
+   "doors": "5:45 PM",
+   "show_time": "6:00 PM",
+   "venue": "The Camel",
+   "url": "https://www.thecamel.org/shows/beers-banjos-slack-family-band-08-jan",
+   "kind": "m",
+   "age": "",
+   "address": "",
+   "price_display": "Free · $15 tables",
+   "free": true,
+   "table_price": 15.0,
+   "tiers": [],
+   "ticket_url": "https://app.opendate.io/forms/c0596fb2-9f37-4685-bb53-4e6481ec6bed"
+  },
+  {
    "id": "hardywood-2027-01-09-tropical-christmas-3-with-kadencia-orchestra-three-kings-day",
    "title": "Tropical Christmas 3 with Kadencia Orchestra – Three Kings Day edition",
    "date": "2027-01-09",
@@ -3142,25 +3060,10 @@
    "kind": "m",
    "age": "All Ages",
    "address": "1621 West Broad Street, Richmond, VA, 23220, US",
-   "price_display": "$13.22 adv · $15.44 door",
+   "price_display": "",
    "free": false,
    "table_price": null,
-   "tiers": [
-    {
-     "name": "Day of Show",
-     "base": 12.0,
-     "fee": 3.44,
-     "total": 15.44,
-     "status": "Sales start January 13, 2027"
-    },
-    {
-     "name": "Advance",
-     "base": 10.0,
-     "fee": 3.22,
-     "total": 13.22,
-     "status": ""
-    }
-   ],
+   "tiers": [],
    "ticket_url": "https://app.opendate.io/confirms/796469/web_orders/new"
   },
   {
@@ -3187,6 +3090,23 @@
     }
    ],
    "ticket_url": "https://app.opendate.io/e/division-of-mind-special-move-outta-pocket-brawler-unit-january-13-2027-798798"
+  },
+  {
+   "id": "beers-and-banjos-creek-mill-grass-co-15-jan",
+   "title": "Beers and Banjos: Creek Mill Grass Co.",
+   "date": "2027-01-15",
+   "doors": "5:45 PM",
+   "show_time": "6:00 PM",
+   "venue": "The Camel",
+   "url": "https://www.thecamel.org/shows/beers-and-banjos-creek-mill-grass-co-15-jan",
+   "kind": "m",
+   "age": "",
+   "address": "",
+   "price_display": "Free · $15 tables",
+   "free": true,
+   "table_price": 15.0,
+   "tiers": [],
+   "ticket_url": "https://app.opendate.io/confirms/759208/web_orders/new"
   },
   {
    "id": "canalclub-2027-01-15-house-of-heavy",
@@ -3316,21 +3236,13 @@
    "venue": "The Camel",
    "url": "https://www.thecamel.org/shows/sicard-hollow-21-jan",
    "kind": "m",
-   "age": "All Ages",
-   "address": "1621 West Broad Street, Richmond, VA, 23220, US",
-   "price_display": "$15.44",
+   "age": "",
+   "address": "",
+   "price_display": "",
    "free": false,
    "table_price": null,
-   "tiers": [
-    {
-     "name": "Advance",
-     "base": 12.0,
-     "fee": 3.44,
-     "total": 15.44,
-     "status": ""
-    }
-   ],
-   "ticket_url": "https://app.opendate.io/confirms/755590/web_orders/new"
+   "tiers": [],
+   "ticket_url": "https://app.opendate.io/forms/c0596fb2-9f37-4685-bb53-4e6481ec6bed"
   },
   {
    "id": "canalclub-2027-01-22-shovelhead-a-d-the-ziggurat-spiral-fracture-wolf-legion-bata",
@@ -3689,6 +3601,23 @@
    "ticket_url": "https://app.opendate.io/confirms/750791/web_orders/new"
   },
   {
+   "id": "beers-banjos-slack-family-band-05-feb",
+   "title": "Beers & Banjos: Slack Family Band",
+   "date": "2027-02-05",
+   "doors": "5:45 PM",
+   "show_time": "6:00 PM",
+   "venue": "The Camel",
+   "url": "https://www.thecamel.org/shows/beers-banjos-slack-family-band-05-feb",
+   "kind": "m",
+   "age": "All Ages",
+   "address": "1621 West Broad Street, Richmond, VA, 23220, US",
+   "price_display": "Free · tables sold out",
+   "free": true,
+   "table_price": 15.0,
+   "tiers": [],
+   "ticket_url": "https://app.opendate.io/confirms/816201/web_orders/new"
+  },
+  {
    "id": "bb-2027-02-05-gage-saylor-the-creekside-boys",
    "title": "GAGE SAYLOR & THE CREEKSIDE BOYS",
    "date": "2027-02-05",
@@ -3852,25 +3781,10 @@
    "kind": "m",
    "age": "All Ages",
    "address": "1621 West Broad Street, Richmond, VA, 23220, US",
-   "price_display": "$13.22 adv · $18.54 door",
+   "price_display": "",
    "free": false,
    "table_price": null,
-   "tiers": [
-    {
-     "name": "Day Of Show",
-     "base": 15.0,
-     "fee": 3.54,
-     "total": 18.54,
-     "status": "Sales start February 10, 2027"
-    },
-    {
-     "name": "Advance (1)",
-     "base": 10.0,
-     "fee": 3.22,
-     "total": 13.22,
-     "status": ""
-    }
-   ],
+   "tiers": [],
    "ticket_url": "https://app.opendate.io/confirms/801520/web_orders/new"
   },
   {
@@ -3908,6 +3822,55 @@
    "ticket_url": "https://thebroadberry.com/event/dogpark-w-never-ending-fall/the-broadberry-2/richmond-virginia/"
   },
   {
+   "id": "gallery5-2027-02-13-cold-heat-a-pole-showcase",
+   "title": "Cold Heat: A Pole Showcase",
+   "date": "2027-02-13",
+   "doors": "",
+   "show_time": "8:00 PM",
+   "venue": "Gallery5",
+   "url": "https://gallery5arts.org/calendar/2027/2/13/cold-heat-a-pole-showcase",
+   "kind": "m",
+   "age": "18+",
+   "address": "200 W Marshall St, Richmond, VA",
+   "price_display": "$33.85–$81.88",
+   "free": false,
+   "table_price": null,
+   "tiers": [],
+   "ticket_url": "https://www.eventbrite.com/e/cold-heat-tickets-2006341843463?aff=oddtdtcreator"
+  },
+  {
+   "id": "riffing-for-love-richmond-edition-14-feb",
+   "title": "Riffing for Love: Richmond Edition",
+   "date": "2027-02-14",
+   "doors": "3:00 PM",
+   "show_time": "3:30 PM",
+   "venue": "The Camel",
+   "url": "https://www.thecamel.org/shows/riffing-for-love-richmond-edition-14-feb",
+   "kind": "m",
+   "age": "All Ages",
+   "address": "1621 West Broad Street, Richmond, VA, 23220, US",
+   "price_display": "$18.54 adv · $25.25 door",
+   "free": false,
+   "table_price": null,
+   "tiers": [
+    {
+     "name": "Advance",
+     "base": 15.0,
+     "fee": 3.54,
+     "total": 18.54,
+     "status": ""
+    },
+    {
+     "name": "Day of Show",
+     "base": 20.0,
+     "fee": 5.25,
+     "total": 25.25,
+     "status": "Sales start February 14, 2027"
+    }
+   ],
+   "ticket_url": "https://app.opendate.io/confirms/814505/web_orders/new"
+  },
+  {
    "id": "cobra-2005970383416",
    "title": "2/14/27 KNOLL at Cobra Cabana",
    "date": "2027-02-14",
@@ -3938,15 +3901,7 @@
    "price_display": "Free · $15 tables",
    "free": true,
    "table_price": 15.0,
-   "tiers": [
-    {
-     "name": "Seats up to 4",
-     "base": 18.54,
-     "fee": 0.0,
-     "total": 18.54,
-     "status": ""
-    }
-   ],
+   "tiers": [],
    "ticket_url": "https://app.opendate.io/confirms/750098/web_orders/new"
   },
   {
@@ -3967,13 +3922,13 @@
    "ticket_url": "https://www.eventbrite.com/e/21927-onslaught-w-profanatica-void-at-cobra-cabana-tickets-2005602876192"
   },
   {
-   "id": "bb-2027-02-19-raynes",
-   "title": "RAYNES",
+   "id": "bb-2027-02-19-raynes-kohanna",
+   "title": "RAYNES, KOHANNA",
    "date": "2027-02-19",
    "doors": "7:00 PM",
    "show_time": "",
    "venue": "Richmond Music Hall",
-   "url": "https://thebroadberry.com/event/raynes/richmond-music-hall/richmond-virginia/",
+   "url": "https://thebroadberry.com/event/raynes-w-kohanna/richmond-music-hall/richmond-virginia/",
    "kind": "m",
    "age": "",
    "address": "",
@@ -3981,7 +3936,7 @@
    "free": false,
    "table_price": null,
    "tiers": [],
-   "ticket_url": "https://thebroadberry.com/event/raynes/richmond-music-hall/richmond-virginia/"
+   "ticket_url": "https://thebroadberry.com/event/raynes-w-kohanna/richmond-music-hall/richmond-virginia/"
   },
   {
    "id": "bb-2027-02-19-full-moon-fever-a-tom-petty-tribute-siam-soul",
@@ -4160,32 +4115,10 @@
    "kind": "m",
    "age": "All Ages",
    "address": "1621 West Broad Street, Richmond, VA, 23220, US",
-   "price_display": "$22.15–$78.71 adv · $27.32 door",
+   "price_display": "",
    "free": false,
    "table_price": null,
-   "tiers": [
-    {
-     "name": "Advance",
-     "base": 17.0,
-     "fee": 5.15,
-     "total": 22.15,
-     "status": ""
-    },
-    {
-     "name": "Day Of Show",
-     "base": 22.0,
-     "fee": 5.32,
-     "total": 27.32,
-     "status": "Sales start February 26, 2027"
-    },
-    {
-     "name": "Oversharing VIP Package",
-     "base": 67.0,
-     "fee": 11.71,
-     "total": 78.71,
-     "status": ""
-    }
-   ],
+   "tiers": [],
    "ticket_url": "https://app.opendate.io/confirms/788192/web_orders/new"
   },
   {
@@ -4263,6 +4196,48 @@
    "table_price": null,
    "tiers": [],
    "ticket_url": "https://thebroadberry.com/event/little-stranger-broken-hearted-boys-tour-w-shwayze-and-damn-skippy/the-broadberry-2/richmond-virginia/"
+  },
+  {
+   "id": "remember-sports-gladie-02-mar",
+   "title": "Remember Sports, Gladie",
+   "date": "2027-03-02",
+   "doors": "7:00 PM",
+   "show_time": "8:00 PM",
+   "venue": "The Camel",
+   "url": "https://www.thecamel.org/shows/remember-sports-gladie-02-mar",
+   "kind": "m",
+   "age": "All Ages",
+   "address": "1621 West Broad Street, Richmond, VA, 23220, US",
+   "price_display": "$27.32",
+   "free": false,
+   "table_price": null,
+   "tiers": [
+    {
+     "name": "Advance (1)",
+     "base": 22.0,
+     "fee": 5.32,
+     "total": 27.32,
+     "status": "Sales start December 10, 2026"
+    }
+   ],
+   "ticket_url": "https://app.opendate.io/confirms/811593/web_orders/new"
+  },
+  {
+   "id": "beers-banjos-slack-family-band-05-mar",
+   "title": "Beers & Banjos: Slack Family Band",
+   "date": "2027-03-05",
+   "doors": "5:45 PM",
+   "show_time": "6:00 PM",
+   "venue": "The Camel",
+   "url": "https://www.thecamel.org/shows/beers-banjos-slack-family-band-05-mar",
+   "kind": "m",
+   "age": "",
+   "address": "1621 West Broad Street, Richmond, VA, 23220, US",
+   "price_display": "Free · $15 tables",
+   "free": true,
+   "table_price": 15.0,
+   "tiers": [],
+   "ticket_url": "https://app.opendate.io/confirms/816206/web_orders/new"
   },
   {
    "id": "manual-loso-2027-03-05-planet-had2-k3oni",
@@ -4477,6 +4452,23 @@
    "ticket_url": "https://thebroadberry.com/event/jared-benjamin/richmond-music-hall/richmond-virginia/"
   },
   {
+   "id": "canalclub-2027-03-19-versus-me-twist-it",
+   "title": "VERSUS ME, Twist It",
+   "date": "2027-03-19",
+   "doors": "6:00 PM",
+   "show_time": "7:00 PM",
+   "venue": "The Canal Club",
+   "url": "https://www.tixr.com/groups/thecanalclub/events/versus-me-217709",
+   "kind": "m",
+   "age": "",
+   "address": "Richmond, VA",
+   "price_display": "",
+   "free": false,
+   "table_price": null,
+   "tiers": [],
+   "ticket_url": "https://www.tixr.com/groups/thecanalclub/events/versus-me-217709"
+  },
+  {
    "id": "bb-2027-03-21-comehelpglo-whos-whybie-tour-shlumpy-and-comehelpmae-moved-t",
    "title": "COMEHELPGLO: “WHOS WHYBIE?” TOUR, SHLUMPY AND COMEHELPMAE ***MOVED TO THE BROADBERRY***",
    "date": "2027-03-21",
@@ -4609,6 +4601,40 @@
    "table_price": null,
    "tiers": [],
    "ticket_url": "https://thebroadberry.com/event/sqwerv/richmond-music-hall/richmond-virginia/"
+  },
+  {
+   "id": "beers-banjos-slack-family-band-02-apr",
+   "title": "Beers & Banjos: Slack Family Band",
+   "date": "2027-04-02",
+   "doors": "5:45 PM",
+   "show_time": "6:00 PM",
+   "venue": "The Camel",
+   "url": "https://www.thecamel.org/shows/beers-banjos-slack-family-band-02-apr",
+   "kind": "m",
+   "age": "",
+   "address": "1621 West Broad Street, Richmond, VA, 23220, US",
+   "price_display": "Free · $15 tables",
+   "free": true,
+   "table_price": 15.0,
+   "tiers": [],
+   "ticket_url": "https://app.opendate.io/confirms/816208/web_orders/new"
+  },
+  {
+   "id": "bb-2027-04-02-margaret-glaspy-the-i-am-both-tour",
+   "title": "MARGARET GLASPY: THE I AM BOTH TOUR",
+   "date": "2027-04-02",
+   "doors": "7:00 PM",
+   "show_time": "",
+   "venue": "Richmond Music Hall",
+   "url": "https://thebroadberry.com/event/margaret-glaspy-the-i-am-both-tour/richmond-music-hall/richmond-virginia/",
+   "kind": "m",
+   "age": "",
+   "address": "",
+   "price_display": "Pricier tickets",
+   "free": false,
+   "table_price": null,
+   "tiers": [],
+   "ticket_url": "https://thebroadberry.com/event/margaret-glaspy-the-i-am-both-tour/richmond-music-hall/richmond-virginia/"
   },
   {
    "id": "canalclub-2027-04-02-millington-summer-wars-235-ways",
@@ -4806,6 +4832,23 @@
    "ticket_url": "https://thebroadberry.com/event/windhand-w-bat/the-broadberry-2/richmond-virginia/"
   },
   {
+   "id": "bb-2027-04-18-marc-scibilia-buffalo-summer-world-tour-2027",
+   "title": "MARC SCIBILIA: BUFFALO SUMMER WORLD TOUR 2027",
+   "date": "2027-04-18",
+   "doors": "7:00 PM",
+   "show_time": "",
+   "venue": "The Broadberry",
+   "url": "https://thebroadberry.com/event/marc-scibilia-buffalo-summer-world-tour-2027/the-broadberry-2/richmond-virginia/",
+   "kind": "m",
+   "age": "",
+   "address": "",
+   "price_display": "Pricier tickets",
+   "free": false,
+   "table_price": null,
+   "tiers": [],
+   "ticket_url": "https://thebroadberry.com/event/marc-scibilia-buffalo-summer-world-tour-2027/the-broadberry-2/richmond-virginia/"
+  },
+  {
    "id": "knifeplay-w-dogwood-tales-28-apr",
    "title": "Knifeplay",
    "date": "2027-04-28",
@@ -4880,6 +4923,23 @@
    "ticket_url": "https://app.opendate.io/confirms/795527/web_orders/new"
   },
   {
+   "id": "beers-banjos-slack-family-band-07-may",
+   "title": "Beers & Banjos: Slack Family Band",
+   "date": "2027-05-07",
+   "doors": "5:45 PM",
+   "show_time": "6:00 PM",
+   "venue": "The Camel",
+   "url": "https://www.thecamel.org/shows/beers-banjos-slack-family-band-07-may",
+   "kind": "m",
+   "age": "",
+   "address": "1621 West Broad Street, Richmond, VA, 23220, US",
+   "price_display": "Free · $15 tables",
+   "free": true,
+   "table_price": 15.0,
+   "tiers": [],
+   "ticket_url": "https://app.opendate.io/confirms/816207/web_orders/new"
+  },
+  {
    "id": "manual-loso-2027-05-07-planet-had2-ghost-friends",
    "title": "Planet Had2: Ghost & Friends",
    "date": "2027-05-07",
@@ -4948,6 +5008,23 @@
    "ticket_url": "https://app.opendate.io/e/almost-a-m-may-15-2027-799392"
   },
   {
+   "id": "beers-banjos-slack-family-band-04-jun",
+   "title": "Beers & Banjos: Slack Family Band",
+   "date": "2027-06-04",
+   "doors": "6:00 PM",
+   "show_time": "6:00 PM",
+   "venue": "The Camel",
+   "url": "https://www.thecamel.org/shows/beers-banjos-slack-family-band-04-jun",
+   "kind": "m",
+   "age": "",
+   "address": "1621 West Broad Street, Richmond, VA, 23220, US",
+   "price_display": "Free · $15 tables",
+   "free": true,
+   "table_price": 15.0,
+   "tiers": [],
+   "ticket_url": "https://app.opendate.io/confirms/816209/web_orders/new"
+  },
+  {
    "id": "bb-2027-06-04-fun-lovin-criminals-rob-eberle",
    "title": "FUN LOVIN’ CRIMINALS, ROB EBERLE",
    "date": "2027-06-04",
@@ -4999,6 +5076,23 @@
    "ticket_url": "https://thebroadberry.com/event/dad-rock-night-2000s-rock-party/the-broadberry-2/richmond-virginia/"
   },
   {
+   "id": "beers-banjos-slack-family-band-02-jul",
+   "title": "Beers & Banjos: Slack Family Band",
+   "date": "2027-07-02",
+   "doors": "6:00 PM",
+   "show_time": "6:00 PM",
+   "venue": "The Camel",
+   "url": "https://www.thecamel.org/shows/beers-banjos-slack-family-band-02-jul",
+   "kind": "m",
+   "age": "",
+   "address": "1621 West Broad Street, Richmond, VA, 23220, US",
+   "price_display": "Free · $15 tables",
+   "free": true,
+   "table_price": 15.0,
+   "tiers": [],
+   "ticket_url": "https://app.opendate.io/confirms/816205/web_orders/new"
+  },
+  {
    "id": "manual-loso-2027-07-02-planet-had2",
    "title": "Planet Had2: ???",
    "date": "2027-07-02",
@@ -5016,6 +5110,57 @@
    "ticket_url": "https://shotgun.live/en/events/planet-had2-level-12"
   },
   {
+   "id": "beers-banjos-slack-family-band-06-aug",
+   "title": "Beers & Banjos: Slack Family Band",
+   "date": "2027-08-06",
+   "doors": "6:00 PM",
+   "show_time": "6:00 PM",
+   "venue": "The Camel",
+   "url": "https://www.thecamel.org/shows/beers-banjos-slack-family-band-06-aug",
+   "kind": "m",
+   "age": "",
+   "address": "1621 West Broad Street, Richmond, VA, 23220, US",
+   "price_display": "Free · $15 tables",
+   "free": true,
+   "table_price": 15.0,
+   "tiers": [],
+   "ticket_url": "https://app.opendate.io/confirms/816211/web_orders/new"
+  },
+  {
+   "id": "beers-banjos-slack-family-band-03-sep",
+   "title": "Beers & Banjos: Slack Family Band",
+   "date": "2027-09-03",
+   "doors": "6:00 PM",
+   "show_time": "6:00 PM",
+   "venue": "The Camel",
+   "url": "https://www.thecamel.org/shows/beers-banjos-slack-family-band-03-sep",
+   "kind": "m",
+   "age": "",
+   "address": "1621 West Broad Street, Richmond, VA, 23220, US",
+   "price_display": "Free · $15 tables",
+   "free": true,
+   "table_price": 15.0,
+   "tiers": [],
+   "ticket_url": "https://app.opendate.io/confirms/816202/web_orders/new"
+  },
+  {
+   "id": "beers-banjos-slack-family-band-01-oct",
+   "title": "Beers & Banjos: Slack Family Band",
+   "date": "2027-10-01",
+   "doors": "6:00 PM",
+   "show_time": "6:00 PM",
+   "venue": "The Camel",
+   "url": "https://www.thecamel.org/shows/beers-banjos-slack-family-band-01-oct",
+   "kind": "m",
+   "age": "",
+   "address": "1621 West Broad Street, Richmond, VA, 23220, US",
+   "price_display": "Free · $15 tables",
+   "free": true,
+   "table_price": 15.0,
+   "tiers": [],
+   "ticket_url": "https://app.opendate.io/confirms/816210/web_orders/new"
+  },
+  {
    "id": "bb-2027-10-19-osees",
    "title": "OSEES",
    "date": "2027-10-19",
@@ -5031,6 +5176,40 @@
    "table_price": null,
    "tiers": [],
    "ticket_url": "https://thebroadberry.com/event/osees/the-broadberry-2/richmond-virginia/"
+  },
+  {
+   "id": "beers-banjos-slack-family-band-05-nov",
+   "title": "Beers & Banjos: Slack Family Band",
+   "date": "2027-11-05",
+   "doors": "6:00 PM",
+   "show_time": "6:00 PM",
+   "venue": "The Camel",
+   "url": "https://www.thecamel.org/shows/beers-banjos-slack-family-band-05-nov",
+   "kind": "m",
+   "age": "",
+   "address": "1621 West Broad Street, Richmond, VA, 23220, US",
+   "price_display": "Free · $15 tables",
+   "free": true,
+   "table_price": 15.0,
+   "tiers": [],
+   "ticket_url": "https://app.opendate.io/confirms/816204/web_orders/new"
+  },
+  {
+   "id": "beers-banjos-slack-family-band-03-dec",
+   "title": "Beers & Banjos: Slack Family Band",
+   "date": "2027-12-03",
+   "doors": "6:00 PM",
+   "show_time": "6:00 PM",
+   "venue": "The Camel",
+   "url": "https://www.thecamel.org/shows/beers-banjos-slack-family-band-03-dec",
+   "kind": "m",
+   "age": "",
+   "address": "",
+   "price_display": "Free · $15 tables",
+   "free": true,
+   "table_price": 15.0,
+   "tiers": [],
+   "ticket_url": "https://app.opendate.io/confirms/816212/web_orders/new"
   }
  ]
 }
