@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T19:48:02-05:00",
+ "updated": "2026-12-10T22:14:56-05:00",
  "venues": [
   "Bandito's Burrito Lounge"
  ],
@@ -97,6 +97,56 @@
    "ticket_url": "https://app.opendate.io/e/magic-tuber-stringband-crazy-doberman-molasses-industries-december-14-2026-746745"
   },
   {
+   "id": "bandito-2026-12-16-feller-john-doe-morpha-too-missangelbird",
+   "title": "Feller, John Doe, Morpha Too, Missangelbird",
+   "date": "2026-12-16",
+   "doors": "7:00 PM",
+   "show_time": "8:00 PM",
+   "venue": "Bandito's Burrito Lounge",
+   "url": "https://app.opendate.io/e/feller-john-doe-morpha-too-missangelbird-december-16-2026-817005",
+   "kind": "m",
+   "age": "18+",
+   "address": "2905 Patterson Ave, Richmond, VA",
+   "price_display": "$10 door",
+   "free": false,
+   "table_price": null,
+   "tiers": [
+    {
+     "name": "Doors 7pm // Show 8pm",
+     "base": 10.0,
+     "fee": 0.0,
+     "total": 10.0,
+     "status": ""
+    }
+   ],
+   "ticket_url": "https://app.opendate.io/e/feller-john-doe-morpha-too-missangelbird-december-16-2026-817005"
+  },
+  {
+   "id": "bandito-2026-12-17-blisters-evil-eye-auto-icon",
+   "title": "Blisters, Evil Eye, Auto-Icon",
+   "date": "2026-12-17",
+   "doors": "7:00 PM",
+   "show_time": "8:00 PM",
+   "venue": "Bandito's Burrito Lounge",
+   "url": "https://app.opendate.io/e/blisters-evil-eye-auto-icon-december-17-2026-817006",
+   "kind": "m",
+   "age": "18+",
+   "address": "2905 Patterson Ave, Richmond, VA",
+   "price_display": "$12 door",
+   "free": false,
+   "table_price": null,
+   "tiers": [
+    {
+     "name": "Doors 7pm // Show 8pm",
+     "base": 12.0,
+     "fee": 0.0,
+     "total": 12.0,
+     "status": ""
+    }
+   ],
+   "ticket_url": "https://app.opendate.io/e/blisters-evil-eye-auto-icon-december-17-2026-817006"
+  },
+  {
    "id": "bandito-2027-01-02-ffo-chillin-suntitle-sowing-floodwall",
    "title": "FFO: Chillin, Suntitle, sowing, Floodwall",
    "date": "2027-01-02",
@@ -145,6 +195,23 @@
     }
    ],
    "ticket_url": "https://app.opendate.io/e/division-of-mind-special-move-outta-pocket-brawler-unit-january-13-2027-798798"
+  },
+  {
+   "id": "bandito-2027-04-20-dummy-touch-girl-apple-blossom-canaries",
+   "title": "Dummy, Touch Girl Apple Blossom, Canaries",
+   "date": "2027-04-20",
+   "doors": "7:00 PM",
+   "show_time": "8:00 PM",
+   "venue": "Bandito's Burrito Lounge",
+   "url": "https://app.opendate.io/e/dummy-touch-girl-apple-blossom-canaries-april-20-2027-803152",
+   "kind": "m",
+   "age": "18+",
+   "address": "2905 Patterson Ave, Richmond, VA",
+   "price_display": "",
+   "free": false,
+   "table_price": null,
+   "tiers": [],
+   "ticket_url": "https://app.opendate.io/e/dummy-touch-girl-apple-blossom-canaries-april-20-2027-803152"
   },
   {
    "id": "bandito-2027-05-15-almost-a-m",

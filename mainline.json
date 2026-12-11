@@ -1,26 +1,9 @@
 {
- "updated": "2026-12-09T19:47:36-05:00",
+ "updated": "2026-12-10T22:14:24-05:00",
  "venues": [
   "Main Line Brewery"
  ],
  "events": [
-  {
-   "id": "mainline-2026-12-09-open-mic-night",
-   "title": "Open Mic Night!",
-   "date": "2026-12-09",
-   "doors": "",
-   "show_time": "6:30 PM",
-   "venue": "Main Line Brewery",
-   "url": "https://www.mainlinerva.com/eventsatmainline/nc39cfbdmtghey2amk2ez4zgfr25fh",
-   "kind": "m",
-   "age": "",
-   "address": "1603 Ownby Ln, Richmond, VA",
-   "price_display": "Free",
-   "free": true,
-   "table_price": null,
-   "tiers": [],
-   "ticket_url": "https://www.mainlinerva.com/eventsatmainline/nc39cfbdmtghey2amk2ez4zgfr25fh"
-  },
   {
    "id": "mainline-2026-12-10-christopher-guthrie-solo",
    "title": "Christopher Guthrie Solo",
@@ -107,8 +90,8 @@
    "ticket_url": "https://www.mainlinerva.com/eventsatmainline/river-city-wranglerz-holiday-party-toys-for-tots-collection-lighted-jeep-show"
   },
   {
-   "id": "mainline-2026-12-13-hazeltone",
-   "title": "Hazeltone",
+   "id": "mainline-2026-12-13-dj-andy-love",
+   "title": "dj andy love",
    "date": "2026-12-13",
    "doors": "",
    "show_time": "3:00 PM",

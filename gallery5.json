@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T19:47:01-05:00",
+ "updated": "2026-12-10T22:13:50-05:00",
  "venues": [
   "Gallery5"
  ],
@@ -73,6 +73,23 @@
    "ticket_url": "https://www.eventbrite.com/e/radqueer-productions-present-sadqueer-tickets-2004800709891"
   },
   {
+   "id": "gallery5-2026-12-17-dumb-waiter-snack-truck-known-bloom",
+   "title": "Dumb Waiter, Snack Truck, Known Bloom",
+   "date": "2026-12-17",
+   "doors": "",
+   "show_time": "7:00 PM",
+   "venue": "Gallery5",
+   "url": "https://gallery5arts.org/calendar/dumb-waiter-snack-truck-known-bloom",
+   "kind": "m",
+   "age": "",
+   "address": "200 W Marshall St, Richmond, VA",
+   "price_display": "$12.51",
+   "free": false,
+   "table_price": null,
+   "tiers": [],
+   "ticket_url": "https://www.eventbrite.com/e/dumb-waiter-snack-truck-known-bloom-tickets-2006095770452"
+  },
+  {
    "id": "gallery5-2026-12-18-creative-community-happy-hour",
    "title": "Creative Community Happy Hour!",
    "date": "2026-12-18",
@@ -83,8 +100,8 @@
    "kind": "o",
    "age": "",
    "address": "200 W Marshall St, Richmond, VA",
-   "price_display": "",
-   "free": false,
+   "price_display": "Free",
+   "free": true,
    "table_price": null,
    "tiers": [],
    "ticket_url": "https://www.eventbrite.com/e/creative-community-happy-hour-tickets-2005397751659"
@@ -122,6 +139,23 @@
    "table_price": null,
    "tiers": [],
    "ticket_url": "https://www.eventbrite.com/e/lovely-holiday-four-tickets-1975036048989?utm_campaign=social&utm_content=attendeeshare&utm_medium=discovery&utm_term=listing&aff=ebdsshcopyurl"
+  },
+  {
+   "id": "gallery5-2026-12-20-hailey-reese-sami-gardner-acelia-beya",
+   "title": "Hailey Reese, Sami Gardner, Acelia, Beya",
+   "date": "2026-12-20",
+   "doors": "",
+   "show_time": "7:00 PM",
+   "venue": "Gallery5",
+   "url": "https://gallery5arts.org/calendar/hailey-reese-sami-gardner-acelia-beya",
+   "kind": "m",
+   "age": "",
+   "address": "200 W Marshall St, Richmond, VA",
+   "price_display": "$14.64",
+   "free": false,
+   "table_price": null,
+   "tiers": [],
+   "ticket_url": "https://www.eventbrite.com/e/hailey-reese-sami-gardner-acelia-beya-tickets-2006096649080"
   },
   {
    "id": "gallery5-2027-01-03-rival-booking-remembrance-doomhauer-plutonium-womb-biscuitsl",

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T19:46:27-05:00",
+ "updated": "2026-12-10T22:12:54-05:00",
  "venues": [
   "Richmond Music Hall",
   "The Broadberry",
@@ -126,8 +126,8 @@
    "ticket_url": "https://thebroadberry.com/event/away-with-words-x-my-precious-solitude-w-harsh-intention/richmond-music-hall/richmond-virginia/"
   },
   {
-   "id": "bb-2026-12-17-santa-rave-18",
-   "title": "SANTA RAVE 🎅 (18+)",
+   "id": "bb-2026-12-17-limited-early-bird-tickets-available-santa-rave-18",
+   "title": "LIMITED EARLY BIRD TICKETS AVAILABLE SANTA RAVE 🎅 (18+)",
    "date": "2026-12-17",
    "doors": "8:00 PM",
    "show_time": "",
@@ -381,8 +381,8 @@
    "ticket_url": "https://thebroadberry.com/event/eddie-9v-rescheduled-date/the-broadberry-2/richmond-virginia/"
   },
   {
-   "id": "bb-2027-01-15-house-party-18",
-   "title": "HOUSE PARTY (18+)",
+   "id": "bb-2027-01-15-limited-early-bird-tickets-available-house-party-18",
+   "title": "LIMITED EARLY BIRD TICKETS AVAILABLE HOUSE PARTY (18+)",
    "date": "2027-01-15",
    "doors": "9:00 PM",
    "show_time": "",
@@ -415,8 +415,8 @@
    "ticket_url": "https://thebroadberry.com/event/better-off-dead/the-broadberry-2/richmond-virginia/"
   },
   {
-   "id": "bb-2027-01-16-folk-night-out-the-indie-folk-dj-night-18",
-   "title": "FOLK NIGHT OUT: THE INDIE FOLK DJ NIGHT (18+)",
+   "id": "bb-2027-01-16-limited-early-bird-tickets-available-folk-night-out-the-indi",
+   "title": "LIMITED EARLY BIRD TICKETS AVAILABLE FOLK NIGHT OUT: THE INDIE FOLK DJ NIGHT (18+)",
    "date": "2027-01-16",
    "doors": "8:00 PM",
    "show_time": "",
@@ -449,8 +449,8 @@
    "ticket_url": "https://thebroadberry.com/event/my-friend-phish-tribute/richmond-music-hall/richmond-virginia/"
   },
   {
-   "id": "bb-2027-01-22-shrek-rave-18",
-   "title": "SHREK RAVE (18+)",
+   "id": "bb-2027-01-22-limited-early-bird-tickets-available-shrek-rave-18",
+   "title": "LIMITED EARLY BIRD TICKETS AVAILABLE SHREK RAVE (18+)",
    "date": "2027-01-22",
    "doors": "9:00 PM",
    "show_time": "",
@@ -551,8 +551,8 @@
    "ticket_url": "https://thebroadberry.com/event/kpop-night-18-7/richmond-music-hall/richmond-virginia/"
   },
   {
-   "id": "bb-2027-01-29-blade-rave-18",
-   "title": "BLADE RAVE (18+)",
+   "id": "bb-2027-01-29-limited-early-bird-tickets-available-blade-rave-18",
+   "title": "LIMITED EARLY BIRD TICKETS AVAILABLE BLADE RAVE (18+)",
    "date": "2027-01-29",
    "doors": "8:30 PM",
    "show_time": "",
@@ -585,8 +585,8 @@
    "ticket_url": "https://thebroadberry.com/event/corduroy-cadets-live-in-concert/richmond-music-hall/richmond-virginia/"
   },
   {
-   "id": "bb-2027-01-30-blisspop-presents-hot-in-herre-2000s-dance-party-18",
-   "title": "Blisspop Presents HOT IN HERRE: 2000S DANCE PARTY (18+)",
+   "id": "bb-2027-01-30-limited-early-bird-tickets-available-blisspop-presents-hot-i",
+   "title": "LIMITED EARLY BIRD TICKETS AVAILABLE Blisspop Presents HOT IN HERRE: 2000S DANCE PARTY (18+)",
    "date": "2027-01-30",
    "doors": "7:30 PM",
    "show_time": "",
@@ -670,13 +670,13 @@
    "ticket_url": "https://thebroadberry.com/event/10th-annual-mighty-marley-celebration-feat-mighty-joshua-double-tiger/the-broadberry-2/richmond-virginia/"
   },
   {
-   "id": "bb-2027-02-06-party-iconic-presents-heated-rivalry-night-18",
-   "title": "party iconic presents: HEATED RIVALRY NIGHT (18+)",
+   "id": "bb-2027-02-06-limited-early-bird-tickets-available-party-iconic-presents-h",
+   "title": "LIMITED EARLY BIRD TICKETS AVAILABLE party iconic presents: HEATED DANCE PARTY: THE ULTIMATE RIVALRY NIGHT (18+)",
    "date": "2027-02-06",
    "doors": "8:00 PM",
    "show_time": "",
    "venue": "Richmond Music Hall",
-   "url": "https://thebroadberry.com/event/heated-rivalry-night-18/richmond-music-hall/richmond-virginia/",
+   "url": "https://thebroadberry.com/event/heated-dance-party-the-ultimate-rivalry-night-18/richmond-music-hall/richmond-virginia/",
    "kind": "m",
    "age": "18+",
    "address": "",
@@ -684,7 +684,7 @@
    "free": false,
    "table_price": null,
    "tiers": [],
-   "ticket_url": "https://thebroadberry.com/event/heated-rivalry-night-18/richmond-music-hall/richmond-virginia/"
+   "ticket_url": "https://thebroadberry.com/event/heated-dance-party-the-ultimate-rivalry-night-18/richmond-music-hall/richmond-virginia/"
   },
   {
    "id": "bb-2027-02-07-penelope-road-arts-fishing-club",
@@ -755,8 +755,8 @@
    "ticket_url": "https://thebroadberry.com/event/full-moon-fever-a-tom-petty-tribute-w-siam-soul/the-broadberry-2/richmond-virginia/"
   },
   {
-   "id": "bb-2027-02-20-after-dark-rva-presents-dark-fantasy-ball-a-morbid-masquerad",
-   "title": "After Dark RVA Presents DARK FANTASY BALL: A MORBID MASQUERADE (21+)",
+   "id": "bb-2027-02-20-limited-early-bird-tickets-available-after-dark-rva-presents",
+   "title": "LIMITED EARLY BIRD TICKETS AVAILABLE After Dark RVA Presents DARK FANTASY BALL: A MORBID MASQUERADE (21+)",
    "date": "2027-02-20",
    "doors": "8:00 PM",
    "show_time": "",

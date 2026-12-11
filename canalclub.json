@@ -1,15 +1,15 @@
 {
- "updated": "2026-12-09T19:50:22-05:00",
+ "updated": "2026-12-10T22:17:13-05:00",
  "venues": [
   "The Canal Club"
  ],
  "events": [
   {
-   "id": "canalclub-2026-12-10-the-crimson-armada-thus-spoke-zarathustra-bonewretch-a-kiss-",
-   "title": "THE CRIMSON ARMADA, Thus Spoke Zarathustra, Bonewretch, A Kiss Before Burial",
+   "id": "canalclub-2026-12-10-the-crimson-armada-thus-spoke-zarathustra-bonewretch",
+   "title": "THE CRIMSON ARMADA, Thus Spoke Zarathustra, Bonewretch",
    "date": "2026-12-10",
-   "doors": "6:00 PM",
-   "show_time": "7:00 PM",
+   "doors": "6:30 PM",
+   "show_time": "7:30 PM",
    "venue": "The Canal Club",
    "url": "https://www.tixr.com/groups/thecanalclub/events/the-crimson-armada-211566",
    "kind": "m",
