@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T22:18:47-05:00",
+ "updated": "2026-12-11T22:17:02-05:00",
  "venues": [
   "The Camel",
   "Cobra Cabana",
@@ -20,159 +20,6 @@
   "Bottoms Up Pizza"
  ],
  "events": [
-  {
-   "id": "northside-2026-12-10-dash-rip-rock",
-   "title": "Dash Rip Rock",
-   "date": "2026-12-10",
-   "doors": "",
-   "show_time": "",
-   "venue": "Northside Grille",
-   "url": "https://www.thenorthsidegrille.com/band-calendar",
-   "kind": "m",
-   "age": "",
-   "address": "1217 Bellevue Ave, Richmond, VA",
-   "price_display": "Free",
-   "free": true,
-   "table_price": null,
-   "tiers": [],
-   "ticket_url": "https://www.thenorthsidegrille.com/band-calendar"
-  },
-  {
-   "id": "hardywood-2026-12-10-drag-bingo-at-hardywood-richmond",
-   "title": "Drag Bingo At Hardywood Richmond",
-   "date": "2026-12-10",
-   "doors": "",
-   "show_time": "6:00 PM",
-   "venue": "Hardywood",
-   "url": "https://www.hardywood.com/richmond-events/drag-bingo-08-zlmh5-s3xdy-tea5d-97z69-54fc2-c7mrg-4he4d-mlkmc-p8ygr-fjd2b-57zx8-4es2z-m566e-nlxsx-nzb4y-wxjg6-xhba8-4hh2a-jkpgz-z9693-szg5p-fmcsb-6k5cl-skz9t-mg6l2",
-   "kind": "o",
-   "age": "",
-   "address": "2410 Ownby Ln, Richmond, VA",
-   "price_display": "Free",
-   "free": true,
-   "table_price": null,
-   "tiers": [],
-   "ticket_url": "https://www.hardywood.com/richmond-events/drag-bingo-08-zlmh5-s3xdy-tea5d-97z69-54fc2-c7mrg-4he4d-mlkmc-p8ygr-fjd2b-57zx8-4es2z-m566e-nlxsx-nzb4y-wxjg6-xhba8-4hh2a-jkpgz-z9693-szg5p-fmcsb-6k5cl-skz9t-mg6l2"
-  },
-  {
-   "id": "mainline-2026-12-10-christopher-guthrie-solo",
-   "title": "Christopher Guthrie Solo",
-   "date": "2026-12-10",
-   "doors": "",
-   "show_time": "6:30 PM",
-   "venue": "Main Line Brewery",
-   "url": "https://www.mainlinerva.com/eventsatmainline/christopher-guthrie-solo",
-   "kind": "m",
-   "age": "",
-   "address": "1603 Ownby Ln, Richmond, VA",
-   "price_display": "Free",
-   "free": true,
-   "table_price": null,
-   "tiers": [],
-   "ticket_url": "https://www.mainlinerva.com/eventsatmainline/christopher-guthrie-solo"
-  },
-  {
-   "id": "canalclub-2026-12-10-the-crimson-armada-thus-spoke-zarathustra-bonewretch",
-   "title": "THE CRIMSON ARMADA, Thus Spoke Zarathustra, Bonewretch",
-   "date": "2026-12-10",
-   "doors": "6:30 PM",
-   "show_time": "7:30 PM",
-   "venue": "The Canal Club",
-   "url": "https://www.tixr.com/groups/thecanalclub/events/the-crimson-armada-211566",
-   "kind": "m",
-   "age": "",
-   "address": "Richmond, VA",
-   "price_display": "",
-   "free": false,
-   "table_price": null,
-   "tiers": [],
-   "ticket_url": "https://www.tixr.com/groups/thecanalclub/events/the-crimson-armada-211566"
-  },
-  {
-   "id": "queer-country-roots-night-w-johanna-wacker-acelia-lucy-nelligan-10-dec",
-   "title": "Queer Country & Roots Night w/ Johanna Wacker & Acelia, Lucy Nelligan",
-   "date": "2026-12-10",
-   "doors": "7:00 PM",
-   "show_time": "8:00 PM",
-   "venue": "The Camel",
-   "url": "https://www.thecamel.org/shows/queer-country-roots-night-w-johanna-wacker-acelia-lucy-nelligan-10-dec",
-   "kind": "m",
-   "age": "",
-   "address": "",
-   "price_display": "",
-   "free": false,
-   "table_price": null,
-   "tiers": [],
-   "ticket_url": "https://app.opendate.io/forms/c0596fb2-9f37-4685-bb53-4e6481ec6bed"
-  },
-  {
-   "id": "gallery5-2026-12-10-nerdy-thirsty-thursdays-18",
-   "title": "Nerdy Thirsty Thursdays | 18+",
-   "date": "2026-12-10",
-   "doors": "",
-   "show_time": "8:00 PM",
-   "venue": "Gallery5",
-   "url": "https://gallery5arts.org/calendar/2026/1/20/nerdy-thirsty-thursdays-december",
-   "kind": "m",
-   "age": "18+",
-   "address": "200 W Marshall St, Richmond, VA",
-   "price_display": "Free",
-   "free": true,
-   "table_price": null,
-   "tiers": [],
-   "ticket_url": "https://gallery5arts.org/calendar/2026/1/20/nerdy-thirsty-thursdays-december"
-  },
-  {
-   "id": "bandito-2026-12-10-dusty-rug-blush-face-jordan-rein",
-   "title": "Dusty Rug, Blush Face, Jordan Rein",
-   "date": "2026-12-10",
-   "doors": "7:00 PM",
-   "show_time": "8:00 PM",
-   "venue": "Bandito's Burrito Lounge",
-   "url": "https://app.opendate.io/e/dusty-rug-blush-face-jordan-rein-december-10-2026-754581",
-   "kind": "m",
-   "age": "18+",
-   "address": "2905 Patterson Ave, Richmond, VA",
-   "price_display": "",
-   "free": false,
-   "table_price": null,
-   "tiers": [],
-   "ticket_url": "https://app.opendate.io/e/dusty-rug-blush-face-jordan-rein-december-10-2026-754581"
-  },
-  {
-   "id": "reveler-2026-12-10-therochelle-sign-o-the-times-8-00-pm",
-   "title": "Therochelle + Sign 'O' The Times",
-   "date": "2026-12-10",
-   "doors": "",
-   "show_time": "8:00 PM",
-   "venue": "Révéler",
-   "url": "https://www.revelerexperiences.com/event/therochelle-sign-o-the-times",
-   "kind": "m",
-   "age": "20+",
-   "address": "3108 W Cary St, Richmond, VA",
-   "price_display": "$12.50",
-   "free": false,
-   "table_price": null,
-   "tiers": [],
-   "ticket_url": "https://buytickets.at/reveler/2574412"
-  },
-  {
-   "id": "gettight-2026-12-10-house-night-zanel-rozendo-10-00-pm",
-   "title": "HOUSE NIGHT: ZANEL ROZENDO",
-   "date": "2026-12-10",
-   "doors": "",
-   "show_time": "10:00 PM",
-   "venue": "The Get Tight Lounge",
-   "url": "https://calendar.gettightrva.com/shows/house-night-zanel-rozendo-10-dec",
-   "kind": "m",
-   "age": "21+",
-   "address": "Richmond, VA",
-   "price_display": "Free",
-   "free": true,
-   "table_price": null,
-   "tiers": [],
-   "ticket_url": "https://calendar.gettightrva.com/shows/house-night-zanel-rozendo-10-dec"
-  },
   {
    "id": "northside-2026-12-11-the-bookkeepers",
    "title": "The Bookkeepers",
@@ -217,20 +64,12 @@
    "url": "https://www.thecamel.org/shows/blues-brews-the-goodes-11-dec",
    "kind": "m",
    "age": "",
-   "address": "1621 West Broad Street, Richmond, VA, 23220, US",
+   "address": "",
    "price_display": "Free · $15 tables",
    "free": true,
    "table_price": 15.0,
-   "tiers": [
-    {
-     "name": "Seats up to 4",
-     "base": 18.54,
-     "fee": 0.0,
-     "total": 18.54,
-     "status": ""
-    }
-   ],
-   "ticket_url": "https://app.opendate.io/confirms/806091/web_orders/new"
+   "tiers": [],
+   "ticket_url": "https://app.opendate.io/forms/c0596fb2-9f37-4685-bb53-4e6481ec6bed"
   },
   {
    "id": "bb-2026-12-11-los-hermanos-alacranes-the-sky-chiefs-duo",
@@ -385,21 +224,13 @@
    "venue": "The Camel",
    "url": "https://www.thecamel.org/shows/punks-4-presents-smashing-presents-ritual-navideno-sheryl-snow-11-dec",
    "kind": "m",
-   "age": "All Ages",
-   "address": "1621 West Broad Street, Richmond, VA, 23220, US",
-   "price_display": "$13.22",
+   "age": "",
+   "address": "",
+   "price_display": "",
    "free": false,
    "table_price": null,
-   "tiers": [
-    {
-     "name": "General Admissions",
-     "base": 10.0,
-     "fee": 3.22,
-     "total": 13.22,
-     "status": ""
-    }
-   ],
-   "ticket_url": "https://app.opendate.io/confirms/685595/web_orders/new"
+   "tiers": [],
+   "ticket_url": "https://app.opendate.io/forms/c0596fb2-9f37-4685-bb53-4e6481ec6bed"
   },
   {
    "id": "northside-2026-12-12-crack-fox-grouser",
@@ -1553,8 +1384,8 @@
    "ticket_url": "https://app.opendate.io/confirms/750593/web_orders/new"
   },
   {
-   "id": "northside-2026-12-19-ant-the-symbol-record-release",
-   "title": "Ant the Symbol Record Release",
+   "id": "northside-2026-12-19-ant-the-symbol",
+   "title": "Ant the Symbol",
    "date": "2026-12-19",
    "doors": "",
    "show_time": "",
@@ -1782,8 +1613,8 @@
    "ticket_url": "https://calendar.gettightrva.com/shows/hip-hop-henry-19-dec"
   },
   {
-   "id": "northside-2026-12-20-janet-martin",
-   "title": "Janet Martin",
+   "id": "northside-2026-12-20-caroline-bowling",
+   "title": "Caroline Bowling",
    "date": "2026-12-20",
    "doors": "",
    "show_time": "",
@@ -2102,8 +1933,8 @@
    "ticket_url": "https://buytickets.at/reveler/2547644"
   },
   {
-   "id": "northside-2026-12-23-armisteads-armi",
-   "title": "Armisteads Armi",
+   "id": "northside-2026-12-23-flash-the-band",
+   "title": "Flash the Band",
    "date": "2026-12-23",
    "doors": "",
    "show_time": "",
@@ -2204,8 +2035,25 @@
    "ticket_url": "https://www.mainlinerva.com/eventsatmainline/closed"
   },
   {
-   "id": "northside-2026-12-26-brandon-wayne-his-lonesome-drifters",
-   "title": "Brandon Wayne & His Lonesome Drifters",
+   "id": "recurring-bottomsuppizza-2026-12-25",
+   "title": "Live music (see Instagram for the band)",
+   "date": "2026-12-25",
+   "doors": "",
+   "show_time": "",
+   "venue": "Bottoms Up Pizza",
+   "url": "https://www.instagram.com/bottomsuppizza/",
+   "kind": "m",
+   "age": "",
+   "address": "1700 Dock St, Richmond, VA",
+   "price_display": "Free",
+   "free": true,
+   "table_price": null,
+   "tiers": [],
+   "ticket_url": "https://www.instagram.com/bottomsuppizza/"
+  },
+  {
+   "id": "northside-2026-12-26-scott-morese-the-live-wire-blues-review",
+   "title": "Scott Morese & The Live Wire Blues Review",
    "date": "2026-12-26",
    "doors": "",
    "show_time": "",
@@ -2914,6 +2762,23 @@
    "ticket_url": "https://app.opendate.io/confirms/816203/web_orders/new"
   },
   {
+   "id": "reveler-2027-01-08-mekong-xpress-the-get-fresh-horns-8-00-pm",
+   "title": "Mekong Xpress + The Get Fresh Horns",
+   "date": "2027-01-08",
+   "doors": "",
+   "show_time": "8:00 PM",
+   "venue": "Révéler",
+   "url": "https://www.revelerexperiences.com/event/mekong-xpress-the-get-fresh-horns-2027",
+   "kind": "m",
+   "age": "",
+   "address": "3108 W Cary St, Richmond, VA",
+   "price_display": "$20",
+   "free": false,
+   "table_price": null,
+   "tiers": [],
+   "ticket_url": "https://buytickets.at/reveler/2582317"
+  },
+  {
    "id": "hardywood-2027-01-09-tropical-christmas-3-with-kadencia-orchestra-three-kings-day",
    "title": "Tropical Christmas 3 with Kadencia Orchestra – Three Kings Day edition",
    "date": "2027-01-09",
@@ -2946,6 +2811,23 @@
    "table_price": null,
    "tiers": [],
    "ticket_url": "https://thebroadberry.com/event/life-on-mars-a-tribute-to-david-bowie-w-the-notorious-byrd/the-broadberry-2/richmond-virginia/"
+  },
+  {
+   "id": "reveler-2027-01-09-zarove-8-00-pm",
+   "title": "Zarove",
+   "date": "2027-01-09",
+   "doors": "",
+   "show_time": "8:00 PM",
+   "venue": "Révéler",
+   "url": "https://www.revelerexperiences.com/event/zarove-012027",
+   "kind": "m",
+   "age": "",
+   "address": "3108 W Cary St, Richmond, VA",
+   "price_display": "$17.50",
+   "free": false,
+   "table_price": null,
+   "tiers": [],
+   "ticket_url": "https://buytickets.at/reveler/2582324"
   },
   {
    "id": "canalclub-2027-01-09-depeche-mode-and-cure-tribute-night-burn-the-cure-experience",
@@ -3090,7 +2972,7 @@
    "url": "https://www.thecamel.org/shows/beers-and-banjos-creek-mill-grass-co-15-jan",
    "kind": "m",
    "age": "",
-   "address": "",
+   "address": "1621 West Broad Street, Richmond, VA, 23220, US",
    "price_display": "Free · $15 tables",
    "free": true,
    "table_price": 15.0,
@@ -3149,8 +3031,8 @@
    "ticket_url": "https://thebroadberry.com/event/better-off-dead/the-broadberry-2/richmond-virginia/"
   },
   {
-   "id": "bb-2027-01-16-limited-early-bird-tickets-available-folk-night-out-the-indi",
-   "title": "LIMITED EARLY BIRD TICKETS AVAILABLE FOLK NIGHT OUT: THE INDIE FOLK DJ NIGHT (18+)",
+   "id": "bb-2027-01-16-folk-night-out-the-indie-folk-dj-night-18",
+   "title": "FOLK NIGHT OUT: THE INDIE FOLK DJ NIGHT (18+)",
    "date": "2027-01-16",
    "doors": "8:00 PM",
    "show_time": "",
@@ -3310,6 +3192,23 @@
    "ticket_url": "https://thebroadberry.com/event/the-jack-wharff-band-the-coming-home-world-tour-2027/the-broadberry-2/richmond-virginia/"
   },
   {
+   "id": "bandito-2027-01-23-benefit-for-community-fridges-bloxectomy-private-hell-contac",
+   "title": "Benefit for Community Fridges: Bloxectomy, Private Hell, Contact, False Sense, Lay Waste, Coded",
+   "date": "2027-01-23",
+   "doors": "6:00 PM",
+   "show_time": "7:00 PM",
+   "venue": "Bandito's Burrito Lounge",
+   "url": "https://app.opendate.io/e/benefit-for-community-fridges-bloxectomy-private-hell-contact-false-sense-lay-waste-coded-january-23-2027-817475",
+   "kind": "m",
+   "age": "18+",
+   "address": "2905 Patterson Ave, Richmond, VA",
+   "price_display": "",
+   "free": false,
+   "table_price": null,
+   "tiers": [],
+   "ticket_url": "https://app.opendate.io/e/benefit-for-community-fridges-bloxectomy-private-hell-contact-false-sense-lay-waste-coded-january-23-2027-817475"
+  },
+  {
    "id": "grateful-jed-23-jan",
    "title": "Grateful Jed",
    "date": "2027-01-23",
@@ -3418,6 +3317,31 @@
    "table_price": null,
    "tiers": [],
    "ticket_url": "https://www.tixr.com/groups/thecanalclub/events/madball-216186"
+  },
+  {
+   "id": "bandito-2027-01-28-n-man-commitment-private-hell-terror-cell",
+   "title": "NØ MAN, Commitment, Private Hell, Terror Cell",
+   "date": "2027-01-28",
+   "doors": "7:00 PM",
+   "show_time": "8:00 PM",
+   "venue": "Bandito's Burrito Lounge",
+   "url": "https://app.opendate.io/e/no-man-commitment-private-hell-terror-cell-january-28-2027-817472",
+   "kind": "m",
+   "age": "18+",
+   "address": "2905 Patterson Ave, Richmond, VA",
+   "price_display": "$15 door",
+   "free": false,
+   "table_price": null,
+   "tiers": [
+    {
+     "name": "Doors 7pm // Show 8pm",
+     "base": 15.0,
+     "fee": 0.0,
+     "total": 15.0,
+     "status": ""
+    }
+   ],
+   "ticket_url": "https://app.opendate.io/e/no-man-commitment-private-hell-terror-cell-january-28-2027-817472"
   },
   {
    "id": "reveler-2027-01-29-skydog-unplugged-",
@@ -3615,13 +3539,13 @@
    "ticket_url": "https://app.opendate.io/confirms/816201/web_orders/new"
   },
   {
-   "id": "bb-2027-02-05-gage-saylor-the-creekside-boys",
-   "title": "GAGE SAYLOR & THE CREEKSIDE BOYS",
+   "id": "bb-2027-02-05-gage-saylor-the-creekside-boys-jacob-paul-allen",
+   "title": "GAGE SAYLOR & THE CREEKSIDE BOYS, JACOB PAUL ALLEN",
    "date": "2027-02-05",
    "doors": "7:00 PM",
    "show_time": "",
    "venue": "Richmond Music Hall",
-   "url": "https://thebroadberry.com/event/gage-saylor-the-creekside-boys/richmond-music-hall/richmond-virginia/",
+   "url": "https://thebroadberry.com/event/gage-saylor-the-creekside-boys-w-jacob-paul-allen/richmond-music-hall/richmond-virginia/",
    "kind": "m",
    "age": "",
    "address": "",
@@ -3629,7 +3553,7 @@
    "free": false,
    "table_price": null,
    "tiers": [],
-   "ticket_url": "https://thebroadberry.com/event/gage-saylor-the-creekside-boys/richmond-music-hall/richmond-virginia/"
+   "ticket_url": "https://thebroadberry.com/event/gage-saylor-the-creekside-boys-w-jacob-paul-allen/richmond-music-hall/richmond-virginia/"
   },
   {
    "id": "bb-2027-02-05-silverada-abe-partridge",
@@ -3913,15 +3837,7 @@
    "price_display": "Free · $15 tables",
    "free": true,
    "table_price": 15.0,
-   "tiers": [
-    {
-     "name": "Seats up to 4",
-     "base": 18.54,
-     "fee": 0.0,
-     "total": 18.54,
-     "status": ""
-    }
-   ],
+   "tiers": [],
    "ticket_url": "https://app.opendate.io/confirms/750098/web_orders/new"
   },
   {
@@ -4356,6 +4272,23 @@
    "table_price": null,
    "tiers": [],
    "ticket_url": "https://www.tixr.com/groups/thecanalclub/events/rev3rent-216632"
+  },
+  {
+   "id": "cobra-2006519392517",
+   "title": "3/9/27 BULLDOZER, Demiser, Bastard Cross, Earthling",
+   "date": "2027-03-09",
+   "doors": "",
+   "show_time": "6:00 PM",
+   "venue": "Cobra Cabana",
+   "url": "https://www.eventbrite.com/e/3927-bulldozer-w-demiser-bastard-cross-earthling-cobra-cabana-tickets-2006519392517",
+   "kind": "m",
+   "age": "",
+   "address": "901 W Marshall St, Richmond, VA",
+   "price_display": "$23.18",
+   "free": false,
+   "table_price": null,
+   "tiers": [],
+   "ticket_url": "https://www.eventbrite.com/e/3927-bulldozer-w-demiser-bastard-cross-earthling-cobra-cabana-tickets-2006519392517"
   },
   {
    "id": "bb-2027-03-10-asiris-the-summerside-final-lap-tour",
@@ -4853,7 +4786,15 @@
    "price_display": "Free · $15 tables",
    "free": true,
    "table_price": 15.0,
-   "tiers": [],
+   "tiers": [
+    {
+     "name": "Seats up to 4",
+     "base": 25.25,
+     "fee": 0.0,
+     "total": 25.25,
+     "status": ""
+    }
+   ],
    "ticket_url": "https://app.opendate.io/confirms/750117/web_orders/new"
   },
   {
@@ -4891,6 +4832,31 @@
    "ticket_url": "https://thebroadberry.com/event/marc-scibilia-buffalo-summer-world-tour-2027/the-broadberry-2/richmond-virginia/"
   },
   {
+   "id": "humbird-19-apr",
+   "title": "Humbird",
+   "date": "2027-04-19",
+   "doors": "7:00 PM",
+   "show_time": "8:00 PM",
+   "venue": "The Camel",
+   "url": "https://www.thecamel.org/shows/humbird-19-apr",
+   "kind": "m",
+   "age": "All Ages",
+   "address": "1621 West Broad Street, Richmond, VA, 23220, US",
+   "price_display": "$23.19",
+   "free": false,
+   "table_price": null,
+   "tiers": [
+    {
+     "name": "Advance",
+     "base": 18.0,
+     "fee": 5.19,
+     "total": 23.19,
+     "status": ""
+    }
+   ],
+   "ticket_url": "https://app.opendate.io/confirms/788187/web_orders/new"
+  },
+  {
    "id": "bandito-2027-04-20-dummy-touch-girl-apple-blossom-canaries",
    "title": "Dummy, Touch Girl Apple Blossom, Canaries",
    "date": "2027-04-20",
@@ -4923,18 +4889,11 @@
    "table_price": null,
    "tiers": [
     {
-     "name": "Membership Presale",
-     "base": 18.54,
-     "fee": 0.0,
-     "total": 18.54,
-     "status": ""
-    },
-    {
      "name": "Advance (1)",
      "base": 15.0,
      "fee": 3.54,
      "total": 18.54,
-     "status": "Sales start December 11, 2026"
+     "status": ""
     }
    ],
    "ticket_url": "https://app.opendate.io/confirms/801511/web_orders/new"
@@ -4967,18 +4926,10 @@
    "kind": "m",
    "age": "All Ages",
    "address": "1621 West Broad Street, Richmond, VA, 23220, US",
-   "price_display": "$25.25",
+   "price_display": "",
    "free": false,
    "table_price": null,
-   "tiers": [
-    {
-     "name": "Advance",
-     "base": 20.0,
-     "fee": 5.25,
-     "total": 25.25,
-     "status": ""
-    }
-   ],
+   "tiers": [],
    "ticket_url": "https://app.opendate.io/confirms/795527/web_orders/new"
   },
   {
@@ -4990,9 +4941,9 @@
    "venue": "The Camel",
    "url": "https://www.thecamel.org/shows/beers-banjos-slack-family-band-07-may",
    "kind": "m",
-   "age": "",
+   "age": "All Ages",
    "address": "1621 West Broad Street, Richmond, VA, 23220, US",
-   "price_display": "Free · $15 tables",
+   "price_display": "Free · tables sold out",
    "free": true,
    "table_price": 15.0,
    "tiers": [],
@@ -5143,9 +5094,9 @@
    "venue": "The Camel",
    "url": "https://www.thecamel.org/shows/beers-banjos-slack-family-band-02-jul",
    "kind": "m",
-   "age": "",
+   "age": "All Ages",
    "address": "1621 West Broad Street, Richmond, VA, 23220, US",
-   "price_display": "Free · $15 tables",
+   "price_display": "Free · tables sold out",
    "free": true,
    "table_price": 15.0,
    "tiers": [],

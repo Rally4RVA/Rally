@@ -1,26 +1,9 @@
 {
- "updated": "2026-12-10T22:17:20-05:00",
+ "updated": "2026-12-11T22:15:35-05:00",
  "venues": [
   "Northside Grille"
  ],
  "events": [
-  {
-   "id": "northside-2026-12-10-dash-rip-rock",
-   "title": "Dash Rip Rock",
-   "date": "2026-12-10",
-   "doors": "",
-   "show_time": "",
-   "venue": "Northside Grille",
-   "url": "https://www.thenorthsidegrille.com/band-calendar",
-   "kind": "m",
-   "age": "",
-   "address": "1217 Bellevue Ave, Richmond, VA",
-   "price_display": "Free",
-   "free": true,
-   "table_price": null,
-   "tiers": [],
-   "ticket_url": "https://www.thenorthsidegrille.com/band-calendar"
-  },
   {
    "id": "northside-2026-12-11-the-bookkeepers",
    "title": "The Bookkeepers",
@@ -124,8 +107,8 @@
    "ticket_url": "https://www.thenorthsidegrille.com/band-calendar"
   },
   {
-   "id": "northside-2026-12-19-ant-the-symbol-record-release",
-   "title": "Ant the Symbol Record Release",
+   "id": "northside-2026-12-19-ant-the-symbol",
+   "title": "Ant the Symbol",
    "date": "2026-12-19",
    "doors": "",
    "show_time": "",
@@ -141,8 +124,8 @@
    "ticket_url": "https://www.thenorthsidegrille.com/band-calendar"
   },
   {
-   "id": "northside-2026-12-20-janet-martin",
-   "title": "Janet Martin",
+   "id": "northside-2026-12-20-caroline-bowling",
+   "title": "Caroline Bowling",
    "date": "2026-12-20",
    "doors": "",
    "show_time": "",
@@ -158,8 +141,8 @@
    "ticket_url": "https://www.thenorthsidegrille.com/band-calendar"
   },
   {
-   "id": "northside-2026-12-23-armisteads-armi",
-   "title": "Armisteads Armi",
+   "id": "northside-2026-12-23-flash-the-band",
+   "title": "Flash the Band",
    "date": "2026-12-23",
    "doors": "",
    "show_time": "",
@@ -175,8 +158,8 @@
    "ticket_url": "https://www.thenorthsidegrille.com/band-calendar"
   },
   {
-   "id": "northside-2026-12-26-brandon-wayne-his-lonesome-drifters",
-   "title": "Brandon Wayne & His Lonesome Drifters",
+   "id": "northside-2026-12-26-scott-morese-the-live-wire-blues-review",
+   "title": "Scott Morese & The Live Wire Blues Review",
    "date": "2026-12-26",
    "doors": "",
    "show_time": "",

@@ -1,26 +1,9 @@
 {
- "updated": "2026-12-10T22:15:58-05:00",
+ "updated": "2026-12-11T22:14:19-05:00",
  "venues": [
   "Révéler"
  ],
  "events": [
-  {
-   "id": "reveler-2026-12-10-therochelle-sign-o-the-times-8-00-pm",
-   "title": "Therochelle + Sign 'O' The Times",
-   "date": "2026-12-10",
-   "doors": "",
-   "show_time": "8:00 PM",
-   "venue": "Révéler",
-   "url": "https://www.revelerexperiences.com/event/therochelle-sign-o-the-times",
-   "kind": "m",
-   "age": "20+",
-   "address": "3108 W Cary St, Richmond, VA",
-   "price_display": "$12.50",
-   "free": false,
-   "table_price": null,
-   "tiers": [],
-   "ticket_url": "https://buytickets.at/reveler/2574412"
-  },
   {
    "id": "reveler-2026-12-11-blue-orpheus-orchestra-7-30-pm",
    "title": "Blue Orpheus Orchestra",
@@ -479,6 +462,40 @@
    "table_price": null,
    "tiers": [],
    "ticket_url": "https://buytickets.at/reveler/2568755"
+  },
+  {
+   "id": "reveler-2027-01-08-mekong-xpress-the-get-fresh-horns-8-00-pm",
+   "title": "Mekong Xpress + The Get Fresh Horns",
+   "date": "2027-01-08",
+   "doors": "",
+   "show_time": "8:00 PM",
+   "venue": "Révéler",
+   "url": "https://www.revelerexperiences.com/event/mekong-xpress-the-get-fresh-horns-2027",
+   "kind": "m",
+   "age": "",
+   "address": "3108 W Cary St, Richmond, VA",
+   "price_display": "$20",
+   "free": false,
+   "table_price": null,
+   "tiers": [],
+   "ticket_url": "https://buytickets.at/reveler/2582317"
+  },
+  {
+   "id": "reveler-2027-01-09-zarove-8-00-pm",
+   "title": "Zarove",
+   "date": "2027-01-09",
+   "doors": "",
+   "show_time": "8:00 PM",
+   "venue": "Révéler",
+   "url": "https://www.revelerexperiences.com/event/zarove-012027",
+   "kind": "m",
+   "age": "",
+   "address": "3108 W Cary St, Richmond, VA",
+   "price_display": "$17.50",
+   "free": false,
+   "table_price": null,
+   "tiers": [],
+   "ticket_url": "https://buytickets.at/reveler/2582324"
   },
   {
    "id": "reveler-2027-01-16-horsehead-transcendental-hesitation-album-release-8-00-pm",

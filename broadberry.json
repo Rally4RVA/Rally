@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T22:12:54-05:00",
+ "updated": "2026-12-11T22:11:18-05:00",
  "venues": [
   "Richmond Music Hall",
   "The Broadberry",
@@ -415,8 +415,8 @@
    "ticket_url": "https://thebroadberry.com/event/better-off-dead/the-broadberry-2/richmond-virginia/"
   },
   {
-   "id": "bb-2027-01-16-limited-early-bird-tickets-available-folk-night-out-the-indi",
-   "title": "LIMITED EARLY BIRD TICKETS AVAILABLE FOLK NIGHT OUT: THE INDIE FOLK DJ NIGHT (18+)",
+   "id": "bb-2027-01-16-folk-night-out-the-indie-folk-dj-night-18",
+   "title": "FOLK NIGHT OUT: THE INDIE FOLK DJ NIGHT (18+)",
    "date": "2027-01-16",
    "doors": "8:00 PM",
    "show_time": "",
@@ -619,13 +619,13 @@
    "ticket_url": "https://thebroadberry.com/event/crooked-fingers-swet-deth-dignity-and-shame-tour-w-julia-barfield/richmond-music-hall/richmond-virginia/"
   },
   {
-   "id": "bb-2027-02-05-gage-saylor-the-creekside-boys",
-   "title": "GAGE SAYLOR & THE CREEKSIDE BOYS",
+   "id": "bb-2027-02-05-gage-saylor-the-creekside-boys-jacob-paul-allen",
+   "title": "GAGE SAYLOR & THE CREEKSIDE BOYS, JACOB PAUL ALLEN",
    "date": "2027-02-05",
    "doors": "7:00 PM",
    "show_time": "",
    "venue": "Richmond Music Hall",
-   "url": "https://thebroadberry.com/event/gage-saylor-the-creekside-boys/richmond-music-hall/richmond-virginia/",
+   "url": "https://thebroadberry.com/event/gage-saylor-the-creekside-boys-w-jacob-paul-allen/richmond-music-hall/richmond-virginia/",
    "kind": "m",
    "age": "",
    "address": "",
@@ -633,7 +633,7 @@
    "free": false,
    "table_price": null,
    "tiers": [],
-   "ticket_url": "https://thebroadberry.com/event/gage-saylor-the-creekside-boys/richmond-music-hall/richmond-virginia/"
+   "ticket_url": "https://thebroadberry.com/event/gage-saylor-the-creekside-boys-w-jacob-paul-allen/richmond-music-hall/richmond-virginia/"
   },
   {
    "id": "bb-2027-02-05-silverada-abe-partridge",

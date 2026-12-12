@@ -1,26 +1,9 @@
 {
- "updated": "2026-12-10T22:14:24-05:00",
+ "updated": "2026-12-11T22:12:31-05:00",
  "venues": [
   "Main Line Brewery"
  ],
  "events": [
-  {
-   "id": "mainline-2026-12-10-christopher-guthrie-solo",
-   "title": "Christopher Guthrie Solo",
-   "date": "2026-12-10",
-   "doors": "",
-   "show_time": "6:30 PM",
-   "venue": "Main Line Brewery",
-   "url": "https://www.mainlinerva.com/eventsatmainline/christopher-guthrie-solo",
-   "kind": "m",
-   "age": "",
-   "address": "1603 Ownby Ln, Richmond, VA",
-   "price_display": "Free",
-   "free": true,
-   "table_price": null,
-   "tiers": [],
-   "ticket_url": "https://www.mainlinerva.com/eventsatmainline/christopher-guthrie-solo"
-  },
   {
    "id": "mainline-2026-12-11-jingle-jangle-jamboree",
    "title": "Jingle Jangle Jamboree",
