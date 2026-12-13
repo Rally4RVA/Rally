@@ -1,26 +1,9 @@
 {
- "updated": "2026-12-11T22:14:19-05:00",
+ "updated": "2026-12-12T21:01:22-05:00",
  "venues": [
   "Révéler"
  ],
  "events": [
-  {
-   "id": "reveler-2026-12-11-blue-orpheus-orchestra-7-30-pm",
-   "title": "Blue Orpheus Orchestra",
-   "date": "2026-12-11",
-   "doors": "",
-   "show_time": "7:30 PM",
-   "venue": "Révéler",
-   "url": "https://www.revelerexperiences.com/event/blue-orpheus-orchestra-12112026",
-   "kind": "m",
-   "age": "",
-   "address": "3108 W Cary St, Richmond, VA",
-   "price_display": "$20",
-   "free": false,
-   "table_price": null,
-   "tiers": [],
-   "ticket_url": "https://buytickets.at/reveler/2532989"
-  },
   {
    "id": "reveler-2026-12-12-nate-smith-featuring-kiefer-and-carrtoons-9-30-pm",
    "title": "Nate Smith Featuring Kiefer And Carrtoons",
@@ -32,7 +15,7 @@
    "kind": "m",
    "age": "",
    "address": "3108 W Cary St, Richmond, VA",
-   "price_display": "$50",
+   "price_display": "Sold out",
    "free": false,
    "table_price": null,
    "tiers": [],

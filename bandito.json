@@ -1,34 +1,9 @@
 {
- "updated": "2026-12-11T22:13:06-05:00",
+ "updated": "2026-12-12T21:00:18-05:00",
  "venues": [
   "Bandito's Burrito Lounge"
  ],
  "events": [
-  {
-   "id": "bandito-2026-12-11-dead-billionaires-the-wayward-leaves-danger-birds",
-   "title": "Dead Billionaires, The Wayward Leaves, Danger Birds",
-   "date": "2026-12-11",
-   "doors": "7:00 PM",
-   "show_time": "8:00 PM",
-   "venue": "Bandito's Burrito Lounge",
-   "url": "https://app.opendate.io/e/dead-billionaires-the-wayward-leaves-danger-birds-december-11-2026-801621",
-   "kind": "m",
-   "age": "18+",
-   "address": "2905 Patterson Ave, Richmond, VA",
-   "price_display": "$15 door",
-   "free": false,
-   "table_price": null,
-   "tiers": [
-    {
-     "name": "Doors 7pm // Show 8pm",
-     "base": 15.0,
-     "fee": 0.0,
-     "total": 15.0,
-     "status": ""
-    }
-   ],
-   "ticket_url": "https://app.opendate.io/e/dead-billionaires-the-wayward-leaves-danger-birds-december-11-2026-801621"
-  },
   {
    "id": "bandito-2026-12-12-molt-album-release-show-w-ducttape-jesus-the-smirks-rat-figh",
    "title": "Molt Album Release Show, DuctTape Jesus, The Smirks, Rat Fight",
@@ -195,6 +170,31 @@
    "table_price": null,
    "tiers": [],
    "ticket_url": "https://app.opendate.io/e/benefit-for-community-fridges-bloxectomy-private-hell-contact-false-sense-lay-waste-coded-january-23-2027-817475"
+  },
+  {
+   "id": "bandito-2027-01-27-sensory-overload-amser-segur-glaive-wielder",
+   "title": "Sensory Overload, Amser Segur, Glaive Wielder",
+   "date": "2027-01-27",
+   "doors": "7:00 PM",
+   "show_time": "8:00 PM",
+   "venue": "Bandito's Burrito Lounge",
+   "url": "https://app.opendate.io/e/sensory-overload-amser-segur-glaive-wielder-january-27-2027-817484",
+   "kind": "m",
+   "age": "18+",
+   "address": "2905 Patterson Ave, Richmond, VA",
+   "price_display": "$10 door",
+   "free": false,
+   "table_price": null,
+   "tiers": [
+    {
+     "name": "Doors 7pm // Show 8pm",
+     "base": 10.0,
+     "fee": 0.0,
+     "total": 10.0,
+     "status": ""
+    }
+   ],
+   "ticket_url": "https://app.opendate.io/e/sensory-overload-amser-segur-glaive-wielder-january-27-2027-817484"
   },
   {
    "id": "bandito-2027-01-28-n-man-commitment-private-hell-terror-cell",

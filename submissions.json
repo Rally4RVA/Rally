@@ -1,25 +1,5 @@
 {
- "updated": "2026-12-11T22:17:02-05:00",
- "venues": [
-  "Odin's Underground"
- ],
- "events": [
-  {
-   "id": "manual-sub-3245a987",
-   "title": "Freakquency (it’s a DJ show + my band is quasarcore)",
-   "date": "2026-12-11",
-   "doors": "",
-   "show_time": "8:00 PM",
-   "venue": "Odin's Underground",
-   "url": "https://www.eventbrite.com/e/cyberjazz-tickets-2004979246900?aff=oddtdtcreator&fbclid=PAVERFWAV6fgBleHRuA2FlbQIxMABwZG9mAmZkaWQWUTOQ6ATC5J8ylK2ZBsIeA1w8WBnoenNydGMGYXBwX2lkDzEyNDAyNDU3NDI4NzQxNAABpy2fmEmhj70d7wiqsM6gP8ggOeCcA2wck53VhY7NKWeBHr8R9LAXthuZNn-I_aem_g6MgEfpv62LKVKD3iQTOSw",
-   "kind": "m",
-   "age": "21+",
-   "address": "",
-   "price_display": "$12 early bird/$15 at the door",
-   "free": false,
-   "table_price": null,
-   "tiers": [],
-   "ticket_url": "https://www.eventbrite.com/e/cyberjazz-tickets-2004979246900?aff=oddtdtcreator&fbclid=PAVERFWAV6fgBleHRuA2FlbQIxMABwZG9mAmZkaWQWUTOQ6ATC5J8ylK2ZBsIeA1w8WBnoenNydGMGYXBwX2lkDzEyNDAyNDU3NDI4NzQxNAABpy2fmEmhj70d7wiqsM6gP8ggOeCcA2wck53VhY7NKWeBHr8R9LAXthuZNn-I_aem_g6MgEfpv62LKVKD3iQTOSw"
-  }
- ]
+ "updated": "2026-12-12T21:04:03-05:00",
+ "venues": [],
+ "events": []
 }

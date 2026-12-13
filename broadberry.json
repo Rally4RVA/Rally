@@ -1,45 +1,11 @@
 {
- "updated": "2026-12-11T22:11:18-05:00",
+ "updated": "2026-12-12T20:58:26-05:00",
  "venues": [
   "Richmond Music Hall",
   "The Broadberry",
   "Virginia Credit Union Live"
  ],
  "events": [
-  {
-   "id": "bb-2026-12-11-los-hermanos-alacranes-the-sky-chiefs-duo",
-   "title": "LOS HERMANOS ALACRANES, THE SKY CHIEFS DUO",
-   "date": "2026-12-11",
-   "doors": "7:00 PM",
-   "show_time": "",
-   "venue": "Richmond Music Hall",
-   "url": "https://thebroadberry.com/event/los-hermanos-alacranes-w-the-sky-chiefs-duo/richmond-music-hall/richmond-virginia/",
-   "kind": "m",
-   "age": "",
-   "address": "",
-   "price_display": "Pricier tickets",
-   "free": false,
-   "table_price": null,
-   "tiers": [],
-   "ticket_url": "https://thebroadberry.com/event/los-hermanos-alacranes-w-the-sky-chiefs-duo/richmond-music-hall/richmond-virginia/"
-  },
-  {
-   "id": "bb-2026-12-11-no-bs-brass-canned-food-drive-twin-films",
-   "title": "NO BS! BRASS – CANNED FOOD DRIVE, TWIN FILMS",
-   "date": "2026-12-11",
-   "doors": "7:00 PM",
-   "show_time": "",
-   "venue": "The Broadberry",
-   "url": "https://thebroadberry.com/event/no-bs-brass-canned-food-drive-w-twin-films/the-broadberry-2/richmond-virginia/",
-   "kind": "m",
-   "age": "",
-   "address": "",
-   "price_display": "Pricier tickets",
-   "free": false,
-   "table_price": null,
-   "tiers": [],
-   "ticket_url": "https://thebroadberry.com/event/no-bs-brass-canned-food-drive-w-twin-films/the-broadberry-2/richmond-virginia/"
-  },
   {
    "id": "bb-2026-12-12-rva-winter-jam-feat-willie-williams-band-slingshot-on-mars-a",
    "title": "RVA WINTER JAM FEAT. WILLIE WILLIAMS BAND, SLINGSHOT ON MARS, AND WHISKEY BANJO FOXTROT",
