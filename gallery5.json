@@ -1,26 +1,9 @@
 {
- "updated": "2026-12-12T20:59:08-05:00",
+ "updated": "2026-12-13T20:44:55-05:00",
  "venues": [
   "Gallery5"
  ],
  "events": [
-  {
-   "id": "gallery5-2026-12-12-mercury-lamp-a-city-pop-holiday-special",
-   "title": "Mercury Lamp: a city pop holiday special!",
-   "date": "2026-12-12",
-   "doors": "",
-   "show_time": "7:15 PM",
-   "venue": "Gallery5",
-   "url": "https://gallery5arts.org/calendar/mercury-lamp-a-city-pop-holiday-special",
-   "kind": "m",
-   "age": "",
-   "address": "200 W Marshall St, Richmond, VA",
-   "price_display": "$8 adv · $12 door",
-   "free": false,
-   "table_price": null,
-   "tiers": [],
-   "ticket_url": "https://gallery5arts.org/calendar/mercury-lamp-a-city-pop-holiday-special"
-  },
   {
    "id": "gallery5-2026-12-13-radqueer-productions-presents-sadqueer-18",
    "title": "RadQueer Productions presents SADQUEER | 18+",

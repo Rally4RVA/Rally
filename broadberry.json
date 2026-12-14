@@ -1,45 +1,11 @@
 {
- "updated": "2026-12-12T20:58:26-05:00",
+ "updated": "2026-12-13T20:44:11-05:00",
  "venues": [
   "Richmond Music Hall",
   "The Broadberry",
   "Virginia Credit Union Live"
  ],
  "events": [
-  {
-   "id": "bb-2026-12-12-rva-winter-jam-feat-willie-williams-band-slingshot-on-mars-a",
-   "title": "RVA WINTER JAM FEAT. WILLIE WILLIAMS BAND, SLINGSHOT ON MARS, AND WHISKEY BANJO FOXTROT",
-   "date": "2026-12-12",
-   "doors": "6:30 PM",
-   "show_time": "",
-   "venue": "Richmond Music Hall",
-   "url": "https://thebroadberry.com/event/rva-winter-jam-feat-willie-williams-band-slingshot-on-mars-and-whiskey-banjo-foxtrot/richmond-music-hall/richmond-virginia/",
-   "kind": "m",
-   "age": "",
-   "address": "",
-   "price_display": "Pricier tickets",
-   "free": false,
-   "table_price": null,
-   "tiers": [],
-   "ticket_url": "https://thebroadberry.com/event/rva-winter-jam-feat-willie-williams-band-slingshot-on-mars-and-whiskey-banjo-foxtrot/richmond-music-hall/richmond-virginia/"
-  },
-  {
-   "id": "bb-2026-12-12-good-guys-clampdown",
-   "title": "GOOD GUYS, CLAMPDOWN",
-   "date": "2026-12-12",
-   "doors": "7:00 PM",
-   "show_time": "",
-   "venue": "The Broadberry",
-   "url": "https://thebroadberry.com/event/good-guys-w-clampdown/the-broadberry-2/richmond-virginia/",
-   "kind": "m",
-   "age": "",
-   "address": "",
-   "price_display": "Pricier tickets",
-   "free": false,
-   "table_price": null,
-   "tiers": [],
-   "ticket_url": "https://thebroadberry.com/event/good-guys-w-clampdown/the-broadberry-2/richmond-virginia/"
-  },
   {
    "id": "bb-2026-12-13-flag-on-the-moon-10-feat-nickelus-f-radio-b-michael-millions",
    "title": "FLAG ON THE MOON 10 FEAT. NICKELUS F, RADIO B, MICHAEL MILLIONS, AND MORE!",

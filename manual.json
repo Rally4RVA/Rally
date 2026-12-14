@@ -1,26 +1,9 @@
 {
- "updated": "2026-12-12T21:04:02-05:00",
+ "updated": "2026-12-13T20:49:40-05:00",
  "venues": [
   "LOSO"
  ],
  "events": [
-  {
-   "id": "manual-loso-2026-12-12-bridge",
-   "title": "Bridge",
-   "date": "2026-12-12",
-   "doors": "",
-   "show_time": "9:00 PM",
-   "venue": "LOSO",
-   "url": "https://shotgun.live/en/events/bridge",
-   "kind": "m",
-   "age": "",
-   "address": "2727 W Broad St, Richmond, VA",
-   "price_display": "$12-$25",
-   "free": false,
-   "table_price": null,
-   "tiers": [],
-   "ticket_url": "https://shotgun.live/en/events/bridge"
-  },
   {
    "id": "manual-loso-2026-12-18-love-club",
    "title": "Love Club",

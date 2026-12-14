@@ -1,26 +1,9 @@
 {
- "updated": "2026-12-12T21:01:22-05:00",
+ "updated": "2026-12-13T20:47:00-05:00",
  "venues": [
   "Révéler"
  ],
  "events": [
-  {
-   "id": "reveler-2026-12-12-nate-smith-featuring-kiefer-and-carrtoons-9-30-pm",
-   "title": "Nate Smith Featuring Kiefer And Carrtoons",
-   "date": "2026-12-12",
-   "doors": "",
-   "show_time": "9:30 PM",
-   "venue": "Révéler",
-   "url": "https://www.revelerexperiences.com/event/nate-smith-12122026",
-   "kind": "m",
-   "age": "",
-   "address": "3108 W Cary St, Richmond, VA",
-   "price_display": "Sold out",
-   "free": false,
-   "table_price": null,
-   "tiers": [],
-   "ticket_url": "https://buytickets.at/reveler/2313245"
-  },
   {
    "id": "reveler-2026-12-13-nate-smith-featuring-kiefer-and-carrtoons-8-30-pm",
    "title": "Nate Smith Featuring Kiefer And Carrtoons",

@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-12T20:58:13-05:00",
+ "updated": "2026-12-13T20:43:59-05:00",
  "venues": [
   "Cobra Cabana"
  ],
  "events": [
   {
    "id": "cobra-2005215779375",
-   "title": "12/19 Deceased, Vigil, Amputee at Cobra Cabana",
-   "date": "2026-12-19",
+   "title": "2/14/27 KNOLL at Cobra Cabana",
+   "date": "2027-02-14",
    "doors": "",
    "show_time": "6:00 PM",
    "venue": "Cobra Cabana",
@@ -15,7 +15,7 @@
    "kind": "m",
    "age": "",
    "address": "901 W Marshall St, Richmond, VA",
-   "price_display": "$23.18",
+   "price_display": "$21.05",
    "free": false,
    "table_price": null,
    "tiers": [],
@@ -23,8 +23,8 @@
   },
   {
    "id": "cobra-2005970383416",
-   "title": "2/14/27 KNOLL at Cobra Cabana",
-   "date": "2027-02-14",
+   "title": "2/19/27 ONSLAUGHT!!, Profanatica & Void at Cobra Cabana",
+   "date": "2027-02-19",
    "doors": "",
    "show_time": "6:00 PM",
    "venue": "Cobra Cabana",
@@ -32,7 +32,7 @@
    "kind": "m",
    "age": "",
    "address": "901 W Marshall St, Richmond, VA",
-   "price_display": "$21.05",
+   "price_display": "$33.85",
    "free": false,
    "table_price": null,
    "tiers": [],
@@ -40,8 +40,8 @@
   },
   {
    "id": "cobra-2005602876192",
-   "title": "2/19/27 ONSLAUGHT!!, Profanatica & Void at Cobra Cabana",
-   "date": "2027-02-19",
+   "title": "3/9/27 BULLDOZER, Demiser, Bastard Cross, Earthling",
+   "date": "2027-03-09",
    "doors": "",
    "show_time": "6:00 PM",
    "venue": "Cobra Cabana",
@@ -49,28 +49,11 @@
    "kind": "m",
    "age": "",
    "address": "901 W Marshall St, Richmond, VA",
-   "price_display": "$33.85",
-   "free": false,
-   "table_price": null,
-   "tiers": [],
-   "ticket_url": "https://www.eventbrite.com/e/21927-onslaught-w-profanatica-void-at-cobra-cabana-tickets-2005602876192"
-  },
-  {
-   "id": "cobra-2006519392517",
-   "title": "3/9/27 BULLDOZER, Demiser, Bastard Cross, Earthling",
-   "date": "2027-03-09",
-   "doors": "",
-   "show_time": "6:00 PM",
-   "venue": "Cobra Cabana",
-   "url": "https://www.eventbrite.com/e/3927-bulldozer-w-demiser-bastard-cross-earthling-cobra-cabana-tickets-2006519392517",
-   "kind": "m",
-   "age": "",
-   "address": "901 W Marshall St, Richmond, VA",
    "price_display": "$23.18",
    "free": false,
    "table_price": null,
    "tiers": [],
-   "ticket_url": "https://www.eventbrite.com/e/3927-bulldozer-w-demiser-bastard-cross-earthling-cobra-cabana-tickets-2006519392517"
+   "ticket_url": "https://www.eventbrite.com/e/21927-onslaught-w-profanatica-void-at-cobra-cabana-tickets-2005602876192"
   }
  ]
 }

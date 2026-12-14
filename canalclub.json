@@ -1,26 +1,9 @@
 {
- "updated": "2026-12-12T21:02:27-05:00",
+ "updated": "2026-12-13T20:48:07-05:00",
  "venues": [
   "The Canal Club"
  ],
  "events": [
-  {
-   "id": "canalclub-2026-12-12-telltale-in-her-own-words-glimmers-roderik-emerald-beach",
-   "title": "TELLTALE, In Her Own Words, glimmers, RODERIK, Emerald Beach",
-   "date": "2026-12-12",
-   "doors": "5:30 PM",
-   "show_time": "6:30 PM",
-   "venue": "The Canal Club",
-   "url": "https://www.tixr.com/groups/thecanalclub/events/telltale-198360",
-   "kind": "m",
-   "age": "",
-   "address": "Richmond, VA",
-   "price_display": "",
-   "free": false,
-   "table_price": null,
-   "tiers": [],
-   "ticket_url": "https://www.tixr.com/groups/thecanalclub/events/telltale-198360"
-  },
   {
    "id": "canalclub-2026-12-15-amorphis-insomnium-hinayana",
    "title": "AMORPHIS, INSOMNIUM, Hinayana",

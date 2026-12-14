@@ -1,60 +1,9 @@
 {
- "updated": "2026-12-12T20:59:41-05:00",
+ "updated": "2026-12-13T20:45:27-05:00",
  "venues": [
   "Main Line Brewery"
  ],
  "events": [
-  {
-   "id": "mainline-2026-12-12-far-removed",
-   "title": "Far Removed",
-   "date": "2026-12-12",
-   "doors": "",
-   "show_time": "7:00 PM",
-   "venue": "Main Line Brewery",
-   "url": "https://www.mainlinerva.com/eventsatmainline/76h3x26bbkjlhzdsxjzlzs2m3gwha6",
-   "kind": "m",
-   "age": "",
-   "address": "1603 Ownby Ln, Richmond, VA",
-   "price_display": "Free",
-   "free": true,
-   "table_price": null,
-   "tiers": [],
-   "ticket_url": "https://www.mainlinerva.com/eventsatmainline/76h3x26bbkjlhzdsxjzlzs2m3gwha6"
-  },
-  {
-   "id": "mainline-2026-12-13-river-city-wranglerz-holiday-party-toys-for-tots-collection-",
-   "title": "River City Wranglerz, Holiday Party, Toys for Tots Collection, Lighted Jeep Show",
-   "date": "2026-12-13",
-   "doors": "",
-   "show_time": "1:00 PM",
-   "venue": "Main Line Brewery",
-   "url": "https://www.mainlinerva.com/eventsatmainline/river-city-wranglerz-holiday-party-toys-for-tots-collection-lighted-jeep-show",
-   "kind": "m",
-   "age": "",
-   "address": "1603 Ownby Ln, Richmond, VA",
-   "price_display": "Free",
-   "free": true,
-   "table_price": null,
-   "tiers": [],
-   "ticket_url": "https://www.mainlinerva.com/eventsatmainline/river-city-wranglerz-holiday-party-toys-for-tots-collection-lighted-jeep-show"
-  },
-  {
-   "id": "mainline-2026-12-13-dj-andy-love",
-   "title": "dj andy love",
-   "date": "2026-12-13",
-   "doors": "",
-   "show_time": "3:00 PM",
-   "venue": "Main Line Brewery",
-   "url": "https://www.mainlinerva.com/eventsatmainline/hazeltone-3",
-   "kind": "m",
-   "age": "",
-   "address": "1603 Ownby Ln, Richmond, VA",
-   "price_display": "Free",
-   "free": true,
-   "table_price": null,
-   "tiers": [],
-   "ticket_url": "https://www.mainlinerva.com/eventsatmainline/hazeltone-3"
-  },
   {
    "id": "mainline-2026-12-17-804-band",
    "title": "804 Band",
