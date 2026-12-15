@@ -1,43 +1,9 @@
 {
- "updated": "2026-12-13T20:47:00-05:00",
+ "updated": "2026-12-15T02:34:17-05:00",
  "venues": [
   "Révéler"
  ],
  "events": [
-  {
-   "id": "reveler-2026-12-13-nate-smith-featuring-kiefer-and-carrtoons-8-30-pm",
-   "title": "Nate Smith Featuring Kiefer And Carrtoons",
-   "date": "2026-12-13",
-   "doors": "",
-   "show_time": "8:30 PM",
-   "venue": "Révéler",
-   "url": "https://www.revelerexperiences.com/event/nate-smith-12132026",
-   "kind": "m",
-   "age": "",
-   "address": "3108 W Cary St, Richmond, VA",
-   "price_display": "$50",
-   "free": false,
-   "table_price": null,
-   "tiers": [],
-   "ticket_url": "https://buytickets.at/reveler/2313262"
-  },
-  {
-   "id": "reveler-2026-12-14-the-mighty-pen-sponsored-by-the-virginia-war-memorial-founda-7-00-pm",
-   "title": "The Mighty Pen Sponsored By The Virginia War Memorial Foundation Writing A Living Documentary Of American Military Service",
-   "date": "2026-12-14",
-   "doors": "",
-   "show_time": "7:00 PM",
-   "venue": "Révéler",
-   "url": "https://www.revelerexperiences.com/event/the-mighty-pen-122026",
-   "kind": "m",
-   "age": "",
-   "address": "3108 W Cary St, Richmond, VA",
-   "price_display": "$15",
-   "free": false,
-   "table_price": null,
-   "tiers": [],
-   "ticket_url": "https://buytickets.at/reveler/2546490"
-  },
   {
    "id": "reveler-2026-12-15-mingus-awareness-project-cameron-ralston-quartet-brian-jones-7-00-pm",
    "title": "Mingus Awareness Project Cameron Ralston Quartet + Brian Jones Sextet",

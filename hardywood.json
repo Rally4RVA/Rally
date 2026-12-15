@@ -1,26 +1,9 @@
 {
- "updated": "2026-12-13T20:45:05-05:00",
+ "updated": "2026-12-15T02:32:25-05:00",
  "venues": [
   "Hardywood"
  ],
  "events": [
-  {
-   "id": "hardywood-2026-12-13-smiles-with-santa-12-13",
-   "title": "Smiles With Santa 12/13",
-   "date": "2026-12-13",
-   "doors": "",
-   "show_time": "12:00 PM",
-   "venue": "Hardywood",
-   "url": "https://www.hardywood.com/richmond-events/smiles-with-santa-1212-bwrdc-narjt",
-   "kind": "o",
-   "age": "",
-   "address": "2410 Ownby Ln, Richmond, VA",
-   "price_display": "Free",
-   "free": true,
-   "table_price": null,
-   "tiers": [],
-   "ticket_url": "https://www.hardywood.com/richmond-events/smiles-with-santa-1212-bwrdc-narjt"
-  },
   {
    "id": "hardywood-2026-12-15-high-five-trivia-every-tuesday",
    "title": "High Five Trivia - Every Tuesday!",

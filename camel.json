@@ -1,51 +1,9 @@
 {
- "updated": "2026-12-13T20:43:46-05:00",
+ "updated": "2026-12-15T02:31:13-05:00",
  "venues": [
   "The Camel"
  ],
  "events": [
-  {
-   "id": "public-acid-ulcer-no-fucker-destruct-massacre-system-13-dec",
-   "title": "Public Acid, Ulcer, No Fucker, Destruct, Massacre System",
-   "date": "2026-12-13",
-   "doors": "6:00 PM",
-   "show_time": "7:00 PM",
-   "venue": "The Camel",
-   "url": "https://www.thecamel.org/shows/public-acid-ulcer-no-fucker-destruct-massacre-system-13-dec",
-   "kind": "m",
-   "age": "",
-   "address": "",
-   "price_display": "",
-   "free": false,
-   "table_price": null,
-   "tiers": [],
-   "ticket_url": "https://app.opendate.io/forms/c0596fb2-9f37-4685-bb53-4e6481ec6bed"
-  },
-  {
-   "id": "morpha-too-dilemmas-sheetrock-another-focus-14-dec",
-   "title": "Morpha Too, Dilemmas, Sheetrock, Another Focus",
-   "date": "2026-12-14",
-   "doors": "7:00 PM",
-   "show_time": "8:00 PM",
-   "venue": "The Camel",
-   "url": "https://www.thecamel.org/shows/morpha-too-dilemmas-sheetrock-another-focus-14-dec",
-   "kind": "m",
-   "age": "All Ages",
-   "address": "1621 West Broad Street, Richmond, VA, 23220, US",
-   "price_display": "$13.22",
-   "free": false,
-   "table_price": null,
-   "tiers": [
-    {
-     "name": "Advance (1)",
-     "base": 10.0,
-     "fee": 3.22,
-     "total": 13.22,
-     "status": ""
-    }
-   ],
-   "ticket_url": "https://app.opendate.io/confirms/798083/web_orders/new"
-  },
   {
    "id": "matt-lisk-ep-release-w-cassidy-snider-the-wranglers-ceili-galante-15-dec",
    "title": "Matt Lisk EP Release w/ Cassidy Snider & The Wranglers, Ceili Galante",
@@ -57,16 +15,23 @@
    "kind": "m",
    "age": "All Ages",
    "address": "1621 West Broad Street, Richmond, VA, 23220, US",
-   "price_display": "$15.44",
+   "price_display": "$18.54 door",
    "free": false,
    "table_price": null,
    "tiers": [
+    {
+     "name": "Day Of Show",
+     "base": 15.0,
+     "fee": 3.54,
+     "total": 18.54,
+     "status": ""
+    },
     {
      "name": "Advance (1)",
      "base": 12.0,
      "fee": 3.44,
      "total": 15.44,
-     "status": ""
+     "status": "Sale ended"
     }
    ],
    "ticket_url": "https://app.opendate.io/confirms/750387/web_orders/new"
@@ -152,7 +117,15 @@
    "price_display": "Free · $15 tables",
    "free": true,
    "table_price": 15.0,
-   "tiers": [],
+   "tiers": [
+    {
+     "name": "Seats up to 4",
+     "base": 18.54,
+     "fee": 0.0,
+     "total": 18.54,
+     "status": ""
+    }
+   ],
    "ticket_url": "https://app.opendate.io/confirms/806095/web_orders/new"
   },
   {
@@ -522,6 +495,31 @@
    "ticket_url": "https://app.opendate.io/confirms/801920/web_orders/new"
   },
   {
+   "id": "jo-malicotte-ebony-nicole-c-burrows-sami-gardner-11-jan",
+   "title": "Jo Malicotte, Ebony Nicole, C. Burrows, Sami Gardner",
+   "date": "2027-01-11",
+   "doors": "7:00 PM",
+   "show_time": "8:00 PM",
+   "venue": "The Camel",
+   "url": "https://www.thecamel.org/shows/jo-malicotte-ebony-nicole-c-burrows-sami-gardner-11-jan",
+   "kind": "m",
+   "age": "All Ages",
+   "address": "1621 West Broad Street, Richmond, VA, 23220, US",
+   "price_display": "$13.22",
+   "free": false,
+   "table_price": null,
+   "tiers": [
+    {
+     "name": "Advance (1)",
+     "base": 10.0,
+     "fee": 3.22,
+     "total": 13.22,
+     "status": ""
+    }
+   ],
+   "ticket_url": "https://app.opendate.io/confirms/802910/web_orders/new"
+  },
+  {
    "id": "kazha-13-jan",
    "title": "Kazha w/ Merciful Zero, Her Majesty",
    "date": "2027-01-13",
@@ -567,8 +565,66 @@
    "price_display": "Free · $15 tables",
    "free": true,
    "table_price": 15.0,
-   "tiers": [],
+   "tiers": [
+    {
+     "name": "Seats up to 4",
+     "base": 18.54,
+     "fee": 0.0,
+     "total": 18.54,
+     "status": ""
+    }
+   ],
    "ticket_url": "https://app.opendate.io/confirms/759208/web_orders/new"
+  },
+  {
+   "id": "poison-run-rigourous-institution-destruct-gnostics-housie-17-jan",
+   "title": "Poison Run, Rigourous Institution, Destruct, Gnostics, Housie",
+   "date": "2027-01-17",
+   "doors": "6:00 PM",
+   "show_time": "7:00 PM",
+   "venue": "The Camel",
+   "url": "https://www.thecamel.org/shows/poison-run-rigourous-institution-destruct-gnostics-housie-17-jan",
+   "kind": "m",
+   "age": "All Ages",
+   "address": "1621 West Broad Street, Richmond, VA, 23220, US",
+   "price_display": "$25.25",
+   "free": false,
+   "table_price": null,
+   "tiers": [
+    {
+     "name": "General Admissions",
+     "base": 20.0,
+     "fee": 5.25,
+     "total": 25.25,
+     "status": ""
+    }
+   ],
+   "ticket_url": "https://app.opendate.io/confirms/778354/web_orders/new"
+  },
+  {
+   "id": "christian-nomillionaires-hazel-grove-bijoux-nouveau-18-jan",
+   "title": "Christian, Nomillionaires, Hazel Grove, Bijoux Nouveau",
+   "date": "2027-01-18",
+   "doors": "7:00 PM",
+   "show_time": "8:00 PM",
+   "venue": "The Camel",
+   "url": "https://www.thecamel.org/shows/christian-nomillionaires-hazel-grove-bijoux-nouveau-18-jan",
+   "kind": "m",
+   "age": "All Ages",
+   "address": "1621 West Broad Street, Richmond, VA, 23220, US",
+   "price_display": "$15.44",
+   "free": false,
+   "table_price": null,
+   "tiers": [
+    {
+     "name": "Advance (1)",
+     "base": 12.0,
+     "fee": 3.44,
+     "total": 15.44,
+     "status": ""
+    }
+   ],
+   "ticket_url": "https://app.opendate.io/confirms/807387/web_orders/new"
   },
   {
    "id": "sicard-hollow-21-jan",
@@ -676,7 +732,15 @@
    "price_display": "Free · $15 tables",
    "free": true,
    "table_price": 15.0,
-   "tiers": [],
+   "tiers": [
+    {
+     "name": "Seats up to 4",
+     "base": 18.54,
+     "fee": 0.0,
+     "total": 18.54,
+     "status": ""
+    }
+   ],
    "ticket_url": "https://app.opendate.io/confirms/816201/web_orders/new"
   },
   {
@@ -757,7 +821,15 @@
    "price_display": "Free · $15 tables",
    "free": true,
    "table_price": 15.0,
-   "tiers": [],
+   "tiers": [
+    {
+     "name": "Seats up to 4",
+     "base": 18.54,
+     "fee": 0.0,
+     "total": 18.54,
+     "status": ""
+    }
+   ],
    "ticket_url": "https://app.opendate.io/confirms/750098/web_orders/new"
   },
   {
@@ -997,11 +1069,26 @@
    "url": "https://www.thecamel.org/shows/beers-banjos-slack-family-band-02-apr",
    "kind": "m",
    "age": "",
-   "address": "",
+   "address": "1621 West Broad Street, Richmond, VA, 23220, US",
    "price_display": "Free · $15 tables",
    "free": true,
    "table_price": 15.0,
-   "tiers": [],
+   "tiers": [
+    {
+     "name": "Seats up to 4",
+     "base": 18.54,
+     "fee": 0.0,
+     "total": 18.54,
+     "status": ""
+    },
+    {
+     "name": "Seats up to 5",
+     "base": 18.54,
+     "fee": 0.0,
+     "total": 18.54,
+     "status": ""
+    }
+   ],
    "ticket_url": "https://app.opendate.io/confirms/816208/web_orders/new"
   },
   {
@@ -1043,7 +1130,15 @@
    "price_display": "Free · $15 tables",
    "free": true,
    "table_price": 15.0,
-   "tiers": [],
+   "tiers": [
+    {
+     "name": "Seats up to 4",
+     "base": 25.25,
+     "fee": 0.0,
+     "total": 25.25,
+     "status": ""
+    }
+   ],
    "ticket_url": "https://app.opendate.io/confirms/750117/web_orders/new"
   },
   {
@@ -1152,7 +1247,15 @@
    "price_display": "Free · $15 tables",
    "free": true,
    "table_price": 15.0,
-   "tiers": [],
+   "tiers": [
+    {
+     "name": "Seats up to 4",
+     "base": 18.54,
+     "fee": 0.0,
+     "total": 18.54,
+     "status": ""
+    }
+   ],
    "ticket_url": "https://app.opendate.io/confirms/816209/web_orders/new"
   },
   {

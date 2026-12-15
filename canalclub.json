@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T20:48:07-05:00",
+ "updated": "2026-12-15T02:35:26-05:00",
  "venues": [
   "The Canal Club"
  ],
@@ -107,8 +107,8 @@
    "ticket_url": "https://www.tixr.com/groups/thecanalclub/events/here-comes-your-band-pixies-tribute-216232"
   },
   {
-   "id": "canalclub-2027-01-28-madball-the-s-e-t-cold-hard-steel-negative-force",
-   "title": "MADBALL, The S.E.T., Cold Hard Steel, Negative Force",
+   "id": "canalclub-2027-01-28-madball-the-s-e-t-cold-hard-steel-negative-force-brash",
+   "title": "MADBALL, The S.E.T., Cold Hard Steel, Negative Force, Brash",
    "date": "2027-01-28",
    "doors": "6:00 PM",
    "show_time": "7:00 PM",
@@ -343,6 +343,23 @@
    "table_price": null,
    "tiers": [],
    "ticket_url": "https://www.tixr.com/groups/thecanalclub/events/slow-crush-214452"
+  },
+  {
+   "id": "canalclub-2027-03-27-combat",
+   "title": "COMBAT",
+   "date": "2027-03-27",
+   "doors": "6:00 PM",
+   "show_time": "7:00 PM",
+   "venue": "The Canal Club",
+   "url": "https://www.tixr.com/groups/thecanalclub/events/combat-218760",
+   "kind": "m",
+   "age": "",
+   "address": "Richmond, VA",
+   "price_display": "",
+   "free": false,
+   "table_price": null,
+   "tiers": [],
+   "ticket_url": "https://www.tixr.com/groups/thecanalclub/events/combat-218760"
   },
   {
    "id": "canalclub-2027-04-02-millington-summer-wars-235-ways",

@@ -1,28 +1,11 @@
 {
- "updated": "2026-12-13T20:44:11-05:00",
+ "updated": "2026-12-15T02:31:34-05:00",
  "venues": [
   "Richmond Music Hall",
   "The Broadberry",
   "Virginia Credit Union Live"
  ],
  "events": [
-  {
-   "id": "bb-2026-12-13-flag-on-the-moon-10-feat-nickelus-f-radio-b-michael-millions",
-   "title": "FLAG ON THE MOON 10 FEAT. NICKELUS F, RADIO B, MICHAEL MILLIONS, AND MORE!",
-   "date": "2026-12-13",
-   "doors": "6:00 PM",
-   "show_time": "",
-   "venue": "The Broadberry",
-   "url": "https://thebroadberry.com/event/flag-on-the-moon-10-feat-nickelus-f-radio-b-michael-millions-and-more/the-broadberry-2/richmond-virginia/",
-   "kind": "m",
-   "age": "",
-   "address": "",
-   "price_display": "Pricier tickets",
-   "free": false,
-   "table_price": null,
-   "tiers": [],
-   "ticket_url": "https://thebroadberry.com/event/flag-on-the-moon-10-feat-nickelus-f-radio-b-michael-millions-and-more/the-broadberry-2/richmond-virginia/"
-  },
   {
    "id": "bb-2026-12-15-king-buffalo-babe-lewis",
    "title": "KING BUFFALO, BABE LEWIS",
@@ -58,8 +41,8 @@
    "ticket_url": "https://thebroadberry.com/event/away-with-words-x-my-precious-solitude-w-harsh-intention/richmond-music-hall/richmond-virginia/"
   },
   {
-   "id": "bb-2026-12-17-limited-early-bird-tickets-available-santa-rave-18",
-   "title": "LIMITED EARLY BIRD TICKETS AVAILABLE SANTA RAVE 🎅 (18+)",
+   "id": "bb-2026-12-17-santa-rave-18",
+   "title": "SANTA RAVE 🎅 (18+)",
    "date": "2026-12-17",
    "doors": "8:00 PM",
    "show_time": "",
@@ -381,8 +364,8 @@
    "ticket_url": "https://thebroadberry.com/event/my-friend-phish-tribute/richmond-music-hall/richmond-virginia/"
   },
   {
-   "id": "bb-2027-01-22-limited-early-bird-tickets-available-shrek-rave-18",
-   "title": "LIMITED EARLY BIRD TICKETS AVAILABLE SHREK RAVE (18+)",
+   "id": "bb-2027-01-22-shrek-rave-18",
+   "title": "SHREK RAVE (18+)",
    "date": "2027-01-22",
    "doors": "9:00 PM",
    "show_time": "",
@@ -806,13 +789,13 @@
    "ticket_url": "https://thebroadberry.com/event/asiris-the-summerside-final-lap-tour/richmond-music-hall/richmond-virginia/"
   },
   {
-   "id": "bb-2027-03-13-gus-dapperton-4-dear-life-tour",
-   "title": "GUS DAPPERTON: 4 DEAR LIFE TOUR",
+   "id": "bb-2027-03-13-gus-dapperton-4-dear-life-tour-the-booyah-kids",
+   "title": "GUS DAPPERTON: 4 DEAR LIFE TOUR, THE BOOYAH! KIDS",
    "date": "2027-03-13",
    "doors": "7:00 PM",
    "show_time": "",
    "venue": "The Broadberry",
-   "url": "https://thebroadberry.com/event/gus-dapperton-4-dear-life-tour/the-broadberry-2/richmond-virginia/",
+   "url": "https://thebroadberry.com/event/gus-dapperton-4-dear-life-tour-w-the-booyah-kids/the-broadberry-2/richmond-virginia/",
    "kind": "m",
    "age": "",
    "address": "",
@@ -820,7 +803,7 @@
    "free": false,
    "table_price": null,
    "tiers": [],
-   "ticket_url": "https://thebroadberry.com/event/gus-dapperton-4-dear-life-tour/the-broadberry-2/richmond-virginia/"
+   "ticket_url": "https://thebroadberry.com/event/gus-dapperton-4-dear-life-tour-w-the-booyah-kids/the-broadberry-2/richmond-virginia/"
   },
   {
    "id": "bb-2027-03-14-dizgo",
@@ -884,7 +867,7 @@
    "kind": "m",
    "age": "",
    "address": "",
-   "price_display": "Pricier tickets",
+   "price_display": "Sold out",
    "free": false,
    "table_price": null,
    "tiers": [],

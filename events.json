@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T20:49:41-05:00",
+ "updated": "2026-12-15T02:37:00-05:00",
  "venues": [
   "The Camel",
   "Cobra Cabana",
@@ -19,158 +19,6 @@
   "Bottoms Up Pizza"
  ],
  "events": [
-  {
-   "id": "hardywood-2026-12-13-smiles-with-santa-12-13",
-   "title": "Smiles With Santa 12/13",
-   "date": "2026-12-13",
-   "doors": "",
-   "show_time": "12:00 PM",
-   "venue": "Hardywood",
-   "url": "https://www.hardywood.com/richmond-events/smiles-with-santa-1212-bwrdc-narjt",
-   "kind": "o",
-   "age": "",
-   "address": "2410 Ownby Ln, Richmond, VA",
-   "price_display": "Free",
-   "free": true,
-   "table_price": null,
-   "tiers": [],
-   "ticket_url": "https://www.hardywood.com/richmond-events/smiles-with-santa-1212-bwrdc-narjt"
-  },
-  {
-   "id": "bb-2026-12-13-flag-on-the-moon-10-feat-nickelus-f-radio-b-michael-millions",
-   "title": "FLAG ON THE MOON 10 FEAT. NICKELUS F, RADIO B, MICHAEL MILLIONS, AND MORE!",
-   "date": "2026-12-13",
-   "doors": "6:00 PM",
-   "show_time": "",
-   "venue": "The Broadberry",
-   "url": "https://thebroadberry.com/event/flag-on-the-moon-10-feat-nickelus-f-radio-b-michael-millions-and-more/the-broadberry-2/richmond-virginia/",
-   "kind": "m",
-   "age": "",
-   "address": "",
-   "price_display": "Pricier tickets",
-   "free": false,
-   "table_price": null,
-   "tiers": [],
-   "ticket_url": "https://thebroadberry.com/event/flag-on-the-moon-10-feat-nickelus-f-radio-b-michael-millions-and-more/the-broadberry-2/richmond-virginia/"
-  },
-  {
-   "id": "gallery5-2026-12-13-radqueer-productions-presents-sadqueer-18",
-   "title": "RadQueer Productions presents SADQUEER | 18+",
-   "date": "2026-12-13",
-   "doors": "",
-   "show_time": "6:00 PM",
-   "venue": "Gallery5",
-   "url": "https://gallery5arts.org/calendar/2026/12/13/radqueer-productions-presents-sadqueer",
-   "kind": "m",
-   "age": "18+",
-   "address": "200 W Marshall St, Richmond, VA",
-   "price_display": "$12.51–$28.52",
-   "free": false,
-   "table_price": null,
-   "tiers": [],
-   "ticket_url": "https://www.eventbrite.com/e/radqueer-productions-present-sadqueer-tickets-2004800709891"
-  },
-  {
-   "id": "public-acid-ulcer-no-fucker-destruct-massacre-system-13-dec",
-   "title": "Public Acid, Ulcer, No Fucker, Destruct, Massacre System",
-   "date": "2026-12-13",
-   "doors": "6:00 PM",
-   "show_time": "7:00 PM",
-   "venue": "The Camel",
-   "url": "https://www.thecamel.org/shows/public-acid-ulcer-no-fucker-destruct-massacre-system-13-dec",
-   "kind": "m",
-   "age": "",
-   "address": "",
-   "price_display": "",
-   "free": false,
-   "table_price": null,
-   "tiers": [],
-   "ticket_url": "https://app.opendate.io/forms/c0596fb2-9f37-4685-bb53-4e6481ec6bed"
-  },
-  {
-   "id": "reveler-2026-12-13-nate-smith-featuring-kiefer-and-carrtoons-8-30-pm",
-   "title": "Nate Smith Featuring Kiefer And Carrtoons",
-   "date": "2026-12-13",
-   "doors": "",
-   "show_time": "8:30 PM",
-   "venue": "Révéler",
-   "url": "https://www.revelerexperiences.com/event/nate-smith-12132026",
-   "kind": "m",
-   "age": "",
-   "address": "3108 W Cary St, Richmond, VA",
-   "price_display": "$50",
-   "free": false,
-   "table_price": null,
-   "tiers": [],
-   "ticket_url": "https://buytickets.at/reveler/2313262"
-  },
-  {
-   "id": "reveler-2026-12-14-the-mighty-pen-sponsored-by-the-virginia-war-memorial-founda-7-00-pm",
-   "title": "The Mighty Pen Sponsored By The Virginia War Memorial Foundation Writing A Living Documentary Of American Military Service",
-   "date": "2026-12-14",
-   "doors": "",
-   "show_time": "7:00 PM",
-   "venue": "Révéler",
-   "url": "https://www.revelerexperiences.com/event/the-mighty-pen-122026",
-   "kind": "m",
-   "age": "",
-   "address": "3108 W Cary St, Richmond, VA",
-   "price_display": "$15",
-   "free": false,
-   "table_price": null,
-   "tiers": [],
-   "ticket_url": "https://buytickets.at/reveler/2546490"
-  },
-  {
-   "id": "morpha-too-dilemmas-sheetrock-another-focus-14-dec",
-   "title": "Morpha Too, Dilemmas, Sheetrock, Another Focus",
-   "date": "2026-12-14",
-   "doors": "7:00 PM",
-   "show_time": "8:00 PM",
-   "venue": "The Camel",
-   "url": "https://www.thecamel.org/shows/morpha-too-dilemmas-sheetrock-another-focus-14-dec",
-   "kind": "m",
-   "age": "All Ages",
-   "address": "1621 West Broad Street, Richmond, VA, 23220, US",
-   "price_display": "$13.22",
-   "free": false,
-   "table_price": null,
-   "tiers": [
-    {
-     "name": "Advance (1)",
-     "base": 10.0,
-     "fee": 3.22,
-     "total": 13.22,
-     "status": ""
-    }
-   ],
-   "ticket_url": "https://app.opendate.io/confirms/798083/web_orders/new"
-  },
-  {
-   "id": "bandito-2026-12-14-magic-tuber-stringband-crazy-doberman-molasses-industries",
-   "title": "Magic Tuber Stringband, Crazy Doberman, Molasses Industries",
-   "date": "2026-12-14",
-   "doors": "7:00 PM",
-   "show_time": "8:00 PM",
-   "venue": "Bandito's Burrito Lounge",
-   "url": "https://app.opendate.io/e/magic-tuber-stringband-crazy-doberman-molasses-industries-december-14-2026-746745",
-   "kind": "m",
-   "age": "18+",
-   "address": "2905 Patterson Ave, Richmond, VA",
-   "price_display": "$18.35",
-   "free": false,
-   "table_price": null,
-   "tiers": [
-    {
-     "name": "General Admission",
-     "base": 15.0,
-     "fee": 3.35,
-     "total": 18.35,
-     "status": ""
-    }
-   ],
-   "ticket_url": "https://app.opendate.io/e/magic-tuber-stringband-crazy-doberman-molasses-industries-december-14-2026-746745"
-  },
   {
    "id": "northside-2026-12-15-ross-wright-s-piano-bar-holiday-style",
    "title": "Ross Wright's Piano Bar Holiday Style",
@@ -284,16 +132,23 @@
    "kind": "m",
    "age": "All Ages",
    "address": "1621 West Broad Street, Richmond, VA, 23220, US",
-   "price_display": "$15.44",
+   "price_display": "$18.54 door",
    "free": false,
    "table_price": null,
    "tiers": [
+    {
+     "name": "Day Of Show",
+     "base": 15.0,
+     "fee": 3.54,
+     "total": 18.54,
+     "status": ""
+    },
     {
      "name": "Advance (1)",
      "base": 12.0,
      "fee": 3.44,
      "total": 15.44,
-     "status": ""
+     "status": "Sale ended"
     }
    ],
    "ticket_url": "https://app.opendate.io/confirms/750387/web_orders/new"
@@ -561,8 +416,8 @@
    "ticket_url": "https://app.opendate.io/confirms/754499/web_orders/new"
   },
   {
-   "id": "bb-2026-12-17-limited-early-bird-tickets-available-santa-rave-18",
-   "title": "LIMITED EARLY BIRD TICKETS AVAILABLE SANTA RAVE 🎅 (18+)",
+   "id": "bb-2026-12-17-santa-rave-18",
+   "title": "SANTA RAVE 🎅 (18+)",
    "date": "2026-12-17",
    "doors": "8:00 PM",
    "show_time": "",
@@ -701,7 +556,15 @@
    "price_display": "Free · $15 tables",
    "free": true,
    "table_price": 15.0,
-   "tiers": [],
+   "tiers": [
+    {
+     "name": "Seats up to 4",
+     "base": 18.54,
+     "fee": 0.0,
+     "total": 18.54,
+     "status": ""
+    }
+   ],
    "ticket_url": "https://app.opendate.io/confirms/806095/web_orders/new"
   },
   {
@@ -1195,6 +1058,31 @@
    "table_price": null,
    "tiers": [],
    "ticket_url": "https://www.eventbrite.com/e/hailey-reese-sami-gardner-acelia-beya-tickets-2006096649080"
+  },
+  {
+   "id": "bandito-2026-12-20-i-regret-nothing-strip-mall-cop-cigarette-wizards-text-me-by",
+   "title": "I Regret Nothing, Strip Mall Cop, Cigarette Wizards, Text Me By 12",
+   "date": "2026-12-20",
+   "doors": "6:00 PM",
+   "show_time": "7:00 PM",
+   "venue": "Bandito's Burrito Lounge",
+   "url": "https://app.opendate.io/e/i-regret-nothing-strip-mall-cop-cigarette-wizards-text-me-by-12-december-20-2026-819197",
+   "kind": "m",
+   "age": "18+",
+   "address": "2905 Patterson Ave, Richmond, VA",
+   "price_display": "$10 door",
+   "free": false,
+   "table_price": null,
+   "tiers": [
+    {
+     "name": "Doors 7pm // Show 8pm",
+     "base": 10.0,
+     "fee": 0.0,
+     "total": 10.0,
+     "status": ""
+    }
+   ],
+   "ticket_url": "https://app.opendate.io/e/i-regret-nothing-strip-mall-cop-cigarette-wizards-text-me-by-12-december-20-2026-819197"
   },
   {
    "id": "reveler-2026-12-20-jazz-workshop-a-jam-session-with-mike-hawkins-dr-weldon-hill-7-00-pm",
@@ -2405,6 +2293,31 @@
    "ticket_url": "https://thebroadberry.com/event/dot-dot-curve-it-was-never-a-phase-tour-w-lil-reigndrop-and-samii-sykes-b2b-xdwild/richmond-music-hall/richmond-virginia/"
   },
   {
+   "id": "jo-malicotte-ebony-nicole-c-burrows-sami-gardner-11-jan",
+   "title": "Jo Malicotte, Ebony Nicole, C. Burrows, Sami Gardner",
+   "date": "2027-01-11",
+   "doors": "7:00 PM",
+   "show_time": "8:00 PM",
+   "venue": "The Camel",
+   "url": "https://www.thecamel.org/shows/jo-malicotte-ebony-nicole-c-burrows-sami-gardner-11-jan",
+   "kind": "m",
+   "age": "All Ages",
+   "address": "1621 West Broad Street, Richmond, VA, 23220, US",
+   "price_display": "$13.22",
+   "free": false,
+   "table_price": null,
+   "tiers": [
+    {
+     "name": "Advance (1)",
+     "base": 10.0,
+     "fee": 3.22,
+     "total": 13.22,
+     "status": ""
+    }
+   ],
+   "ticket_url": "https://app.opendate.io/confirms/802910/web_orders/new"
+  },
+  {
    "id": "bb-2027-01-13-eddie-9v-rescheduled-date",
    "title": "EDDIE 9V ***RESCHEDULED DATE***",
    "date": "2027-01-13",
@@ -2492,7 +2405,15 @@
    "price_display": "Free · $15 tables",
    "free": true,
    "table_price": 15.0,
-   "tiers": [],
+   "tiers": [
+    {
+     "name": "Seats up to 4",
+     "base": 18.54,
+     "fee": 0.0,
+     "total": 18.54,
+     "status": ""
+    }
+   ],
    "ticket_url": "https://app.opendate.io/confirms/759208/web_orders/new"
   },
   {
@@ -2581,6 +2502,31 @@
    "ticket_url": "https://buytickets.at/reveler/2554297"
   },
   {
+   "id": "poison-run-rigourous-institution-destruct-gnostics-housie-17-jan",
+   "title": "Poison Run, Rigourous Institution, Destruct, Gnostics, Housie",
+   "date": "2027-01-17",
+   "doors": "6:00 PM",
+   "show_time": "7:00 PM",
+   "venue": "The Camel",
+   "url": "https://www.thecamel.org/shows/poison-run-rigourous-institution-destruct-gnostics-housie-17-jan",
+   "kind": "m",
+   "age": "All Ages",
+   "address": "1621 West Broad Street, Richmond, VA, 23220, US",
+   "price_display": "$25.25",
+   "free": false,
+   "table_price": null,
+   "tiers": [
+    {
+     "name": "General Admissions",
+     "base": 20.0,
+     "fee": 5.25,
+     "total": 25.25,
+     "status": ""
+    }
+   ],
+   "ticket_url": "https://app.opendate.io/confirms/778354/web_orders/new"
+  },
+  {
    "id": "bb-2027-01-17-my-friend-phish-tribute",
    "title": "MY FRIEND: PHISH TRIBUTE!",
    "date": "2027-01-17",
@@ -2596,6 +2542,31 @@
    "table_price": null,
    "tiers": [],
    "ticket_url": "https://thebroadberry.com/event/my-friend-phish-tribute/richmond-music-hall/richmond-virginia/"
+  },
+  {
+   "id": "christian-nomillionaires-hazel-grove-bijoux-nouveau-18-jan",
+   "title": "Christian, Nomillionaires, Hazel Grove, Bijoux Nouveau",
+   "date": "2027-01-18",
+   "doors": "7:00 PM",
+   "show_time": "8:00 PM",
+   "venue": "The Camel",
+   "url": "https://www.thecamel.org/shows/christian-nomillionaires-hazel-grove-bijoux-nouveau-18-jan",
+   "kind": "m",
+   "age": "All Ages",
+   "address": "1621 West Broad Street, Richmond, VA, 23220, US",
+   "price_display": "$15.44",
+   "free": false,
+   "table_price": null,
+   "tiers": [
+    {
+     "name": "Advance (1)",
+     "base": 12.0,
+     "fee": 3.44,
+     "total": 15.44,
+     "status": ""
+    }
+   ],
+   "ticket_url": "https://app.opendate.io/confirms/807387/web_orders/new"
   },
   {
    "id": "gallery5-2027-01-19-morgan-garrett-with-navi-and-white-beast",
@@ -2657,8 +2628,8 @@
    "ticket_url": "https://www.tixr.com/groups/thecanalclub/events/shovelhead-a-d--214980"
   },
   {
-   "id": "bb-2027-01-22-limited-early-bird-tickets-available-shrek-rave-18",
-   "title": "LIMITED EARLY BIRD TICKETS AVAILABLE SHREK RAVE (18+)",
+   "id": "bb-2027-01-22-shrek-rave-18",
+   "title": "SHREK RAVE (18+)",
    "date": "2027-01-22",
    "doors": "9:00 PM",
    "show_time": "",
@@ -2843,8 +2814,8 @@
    "ticket_url": "https://www.mainlinerva.com/eventsatmainline/shakedown-citi-1"
   },
   {
-   "id": "canalclub-2027-01-28-madball-the-s-e-t-cold-hard-steel-negative-force",
-   "title": "MADBALL, The S.E.T., Cold Hard Steel, Negative Force",
+   "id": "canalclub-2027-01-28-madball-the-s-e-t-cold-hard-steel-negative-force-brash",
+   "title": "MADBALL, The S.E.T., Cold Hard Steel, Negative Force, Brash",
    "date": "2027-01-28",
    "doors": "6:00 PM",
    "show_time": "7:00 PM",
@@ -3076,7 +3047,15 @@
    "price_display": "Free · $15 tables",
    "free": true,
    "table_price": 15.0,
-   "tiers": [],
+   "tiers": [
+    {
+     "name": "Seats up to 4",
+     "base": 18.54,
+     "fee": 0.0,
+     "total": 18.54,
+     "status": ""
+    }
+   ],
    "ticket_url": "https://app.opendate.io/confirms/816201/web_orders/new"
   },
   {
@@ -3309,7 +3288,7 @@
    "kind": "m",
    "age": "18+",
    "address": "200 W Marshall St, Richmond, VA",
-   "price_display": "$33.85–$81.88",
+   "price_display": "",
    "free": false,
    "table_price": null,
    "tiers": [],
@@ -3378,7 +3357,15 @@
    "price_display": "Free · $15 tables",
    "free": true,
    "table_price": 15.0,
-   "tiers": [],
+   "tiers": [
+    {
+     "name": "Seats up to 4",
+     "base": 18.54,
+     "fee": 0.0,
+     "total": 18.54,
+     "status": ""
+    }
+   ],
    "ticket_url": "https://app.opendate.io/confirms/750098/web_orders/new"
   },
   {
@@ -3849,13 +3836,13 @@
    "ticket_url": "https://thebroadberry.com/event/asiris-the-summerside-final-lap-tour/richmond-music-hall/richmond-virginia/"
   },
   {
-   "id": "bb-2027-03-13-gus-dapperton-4-dear-life-tour",
-   "title": "GUS DAPPERTON: 4 DEAR LIFE TOUR",
+   "id": "bb-2027-03-13-gus-dapperton-4-dear-life-tour-the-booyah-kids",
+   "title": "GUS DAPPERTON: 4 DEAR LIFE TOUR, THE BOOYAH! KIDS",
    "date": "2027-03-13",
    "doors": "7:00 PM",
    "show_time": "",
    "venue": "The Broadberry",
-   "url": "https://thebroadberry.com/event/gus-dapperton-4-dear-life-tour/the-broadberry-2/richmond-virginia/",
+   "url": "https://thebroadberry.com/event/gus-dapperton-4-dear-life-tour-w-the-booyah-kids/the-broadberry-2/richmond-virginia/",
    "kind": "m",
    "age": "",
    "address": "",
@@ -3863,7 +3850,7 @@
    "free": false,
    "table_price": null,
    "tiers": [],
-   "ticket_url": "https://thebroadberry.com/event/gus-dapperton-4-dear-life-tour/the-broadberry-2/richmond-virginia/"
+   "ticket_url": "https://thebroadberry.com/event/gus-dapperton-4-dear-life-tour-w-the-booyah-kids/the-broadberry-2/richmond-virginia/"
   },
   {
    "id": "bb-2027-03-14-dizgo",
@@ -3995,7 +3982,7 @@
    "kind": "m",
    "age": "",
    "address": "",
-   "price_display": "Pricier tickets",
+   "price_display": "Sold out",
    "free": false,
    "table_price": null,
    "tiers": [],
@@ -4102,6 +4089,23 @@
    "ticket_url": "https://thebroadberry.com/event/chatham-county-line-3/richmond-music-hall/richmond-virginia/"
   },
   {
+   "id": "canalclub-2027-03-27-combat",
+   "title": "COMBAT",
+   "date": "2027-03-27",
+   "doors": "6:00 PM",
+   "show_time": "7:00 PM",
+   "venue": "The Canal Club",
+   "url": "https://www.tixr.com/groups/thecanalclub/events/combat-218760",
+   "kind": "m",
+   "age": "",
+   "address": "Richmond, VA",
+   "price_display": "",
+   "free": false,
+   "table_price": null,
+   "tiers": [],
+   "ticket_url": "https://www.tixr.com/groups/thecanalclub/events/combat-218760"
+  },
+  {
    "id": "bb-2027-03-31-sqwerv",
    "title": "SQWERV",
    "date": "2027-03-31",
@@ -4128,11 +4132,26 @@
    "url": "https://www.thecamel.org/shows/beers-banjos-slack-family-band-02-apr",
    "kind": "m",
    "age": "",
-   "address": "",
+   "address": "1621 West Broad Street, Richmond, VA, 23220, US",
    "price_display": "Free · $15 tables",
    "free": true,
    "table_price": 15.0,
-   "tiers": [],
+   "tiers": [
+    {
+     "name": "Seats up to 4",
+     "base": 18.54,
+     "fee": 0.0,
+     "total": 18.54,
+     "status": ""
+    },
+    {
+     "name": "Seats up to 5",
+     "base": 18.54,
+     "fee": 0.0,
+     "total": 18.54,
+     "status": ""
+    }
+   ],
    "ticket_url": "https://app.opendate.io/confirms/816208/web_orders/new"
   },
   {
@@ -4327,7 +4346,15 @@
    "price_display": "Free · $15 tables",
    "free": true,
    "table_price": 15.0,
-   "tiers": [],
+   "tiers": [
+    {
+     "name": "Seats up to 4",
+     "base": 25.25,
+     "fee": 0.0,
+     "total": 25.25,
+     "status": ""
+    }
+   ],
    "ticket_url": "https://app.opendate.io/confirms/750117/web_orders/new"
   },
   {
@@ -4572,7 +4599,15 @@
    "price_display": "Free · $15 tables",
    "free": true,
    "table_price": 15.0,
-   "tiers": [],
+   "tiers": [
+    {
+     "name": "Seats up to 4",
+     "base": 18.54,
+     "fee": 0.0,
+     "total": 18.54,
+     "status": ""
+    }
+   ],
    "ticket_url": "https://app.opendate.io/confirms/816209/web_orders/new"
   },
   {

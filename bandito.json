@@ -1,34 +1,9 @@
 {
- "updated": "2026-12-13T20:46:00-05:00",
+ "updated": "2026-12-15T02:33:18-05:00",
  "venues": [
   "Bandito's Burrito Lounge"
  ],
  "events": [
-  {
-   "id": "bandito-2026-12-14-magic-tuber-stringband-crazy-doberman-molasses-industries",
-   "title": "Magic Tuber Stringband, Crazy Doberman, Molasses Industries",
-   "date": "2026-12-14",
-   "doors": "7:00 PM",
-   "show_time": "8:00 PM",
-   "venue": "Bandito's Burrito Lounge",
-   "url": "https://app.opendate.io/e/magic-tuber-stringband-crazy-doberman-molasses-industries-december-14-2026-746745",
-   "kind": "m",
-   "age": "18+",
-   "address": "2905 Patterson Ave, Richmond, VA",
-   "price_display": "$18.35",
-   "free": false,
-   "table_price": null,
-   "tiers": [
-    {
-     "name": "General Admission",
-     "base": 15.0,
-     "fee": 3.35,
-     "total": 18.35,
-     "status": ""
-    }
-   ],
-   "ticket_url": "https://app.opendate.io/e/magic-tuber-stringband-crazy-doberman-molasses-industries-december-14-2026-746745"
-  },
   {
    "id": "bandito-2026-12-16-feller-john-doe-morpha-too-missangelbird",
    "title": "Feller, John Doe, Morpha Too, Missangelbird",
@@ -78,6 +53,31 @@
     }
    ],
    "ticket_url": "https://app.opendate.io/e/blisters-evil-eye-auto-icon-december-17-2026-817006"
+  },
+  {
+   "id": "bandito-2026-12-20-i-regret-nothing-strip-mall-cop-cigarette-wizards-text-me-by",
+   "title": "I Regret Nothing, Strip Mall Cop, Cigarette Wizards, Text Me By 12",
+   "date": "2026-12-20",
+   "doors": "6:00 PM",
+   "show_time": "7:00 PM",
+   "venue": "Bandito's Burrito Lounge",
+   "url": "https://app.opendate.io/e/i-regret-nothing-strip-mall-cop-cigarette-wizards-text-me-by-12-december-20-2026-819197",
+   "kind": "m",
+   "age": "18+",
+   "address": "2905 Patterson Ave, Richmond, VA",
+   "price_display": "$10 door",
+   "free": false,
+   "table_price": null,
+   "tiers": [
+    {
+     "name": "Doors 7pm // Show 8pm",
+     "base": 10.0,
+     "fee": 0.0,
+     "total": 10.0,
+     "status": ""
+    }
+   ],
+   "ticket_url": "https://app.opendate.io/e/i-regret-nothing-strip-mall-cop-cigarette-wizards-text-me-by-12-december-20-2026-819197"
   },
   {
    "id": "bandito-2027-01-02-ffo-chillin-suntitle-sowing-floodwall",
