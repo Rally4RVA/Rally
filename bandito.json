@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T23:48:04-05:00",
+ "updated": "2026-12-16T14:56:02-05:00",
  "venues": [
   "Bandito's Burrito Lounge"
  ],
@@ -195,6 +195,31 @@
     }
    ],
    "ticket_url": "https://app.opendate.io/e/no-man-commitment-private-hell-terror-cell-january-28-2027-817472"
+  },
+  {
+   "id": "bandito-2027-02-13-40-reps-bashful-shehehe-wolvesx4",
+   "title": "40 Reps, Bashful, Shehehe, WolvesX4",
+   "date": "2027-02-13",
+   "doors": "7:00 PM",
+   "show_time": "8:00 PM",
+   "venue": "Bandito's Burrito Lounge",
+   "url": "https://app.opendate.io/e/40-reps-bashful-shehehe-wolvesx4-february-13-2027-817485",
+   "kind": "m",
+   "age": "18+",
+   "address": "2905 Patterson Ave, Richmond, VA",
+   "price_display": "$15 door",
+   "free": false,
+   "table_price": null,
+   "tiers": [
+    {
+     "name": "Doors 7pm // Show 8pm",
+     "base": 15.0,
+     "fee": 0.0,
+     "total": 15.0,
+     "status": ""
+    }
+   ],
+   "ticket_url": "https://app.opendate.io/e/40-reps-bashful-shehehe-wolvesx4-february-13-2027-817485"
   },
   {
    "id": "bandito-2027-04-20-dummy-touch-girl-apple-blossom-canaries",

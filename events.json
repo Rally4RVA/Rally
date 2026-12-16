@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T23:51:51-05:00",
+ "updated": "2026-12-16T14:59:51-05:00",
  "venues": [
   "The Camel",
   "Cobra Cabana",
@@ -19,74 +19,6 @@
   "Bottoms Up Pizza"
  ],
  "events": [
-  {
-   "id": "northside-2026-12-15-ross-wright-s-piano-bar-holiday-style",
-   "title": "Ross Wright's Piano Bar Holiday Style",
-   "date": "2026-12-15",
-   "doors": "",
-   "show_time": "",
-   "venue": "Northside Grille",
-   "url": "https://www.thenorthsidegrille.com/band-calendar",
-   "kind": "m",
-   "age": "",
-   "address": "1217 Bellevue Ave, Richmond, VA",
-   "price_display": "Free",
-   "free": true,
-   "table_price": null,
-   "tiers": [],
-   "ticket_url": "https://www.thenorthsidegrille.com/band-calendar"
-  },
-  {
-   "id": "bb-2026-12-15-king-buffalo-babe-lewis",
-   "title": "KING BUFFALO, BABE LEWIS",
-   "date": "2026-12-15",
-   "doors": "7:00 PM",
-   "show_time": "",
-   "venue": "The Broadberry",
-   "url": "https://thebroadberry.com/event/king-buffalo-w-babe-lewis/the-broadberry-2/richmond-virginia/",
-   "kind": "m",
-   "age": "",
-   "address": "",
-   "price_display": "Pricier tickets",
-   "free": false,
-   "table_price": null,
-   "tiers": [],
-   "ticket_url": "https://thebroadberry.com/event/king-buffalo-w-babe-lewis/the-broadberry-2/richmond-virginia/"
-  },
-  {
-   "id": "hardywood-2026-12-15-high-five-trivia-every-tuesday",
-   "title": "High Five Trivia - Every Tuesday!",
-   "date": "2026-12-15",
-   "doors": "",
-   "show_time": "7:00 PM",
-   "venue": "Hardywood",
-   "url": "https://www.hardywood.com/richmond-events/ap4rdll4634ayfn-36n7g-tmc58-y4t5y-7bn9a-xdw8g-cwb7j-elbwk-mhyr7-3xzwm-5sy7k-bkr3j-gxaez-59mn2-khdap-7mg2w-bl4jj-hdznl-gpt2a-aak9z-7c3y7-pzltz-el58y-gejxg-jl9cw-rcp5a-m5lzf",
-   "kind": "o",
-   "age": "",
-   "address": "2410 Ownby Ln, Richmond, VA",
-   "price_display": "Free",
-   "free": true,
-   "table_price": null,
-   "tiers": [],
-   "ticket_url": "https://www.hardywood.com/richmond-events/ap4rdll4634ayfn-36n7g-tmc58-y4t5y-7bn9a-xdw8g-cwb7j-elbwk-mhyr7-3xzwm-5sy7k-bkr3j-gxaez-59mn2-khdap-7mg2w-bl4jj-hdznl-gpt2a-aak9z-7c3y7-pzltz-el58y-gejxg-jl9cw-rcp5a-m5lzf"
-  },
-  {
-   "id": "gettight-2026-12-15-holiday-honky-tonk-9-00-pm",
-   "title": "HOLIDAY HONKY TONK!",
-   "date": "2026-12-15",
-   "doors": "",
-   "show_time": "9:00 PM",
-   "venue": "The Get Tight Lounge",
-   "url": "https://calendar.gettightrva.com/shows/holiday-honky-tonk-15-dec",
-   "kind": "m",
-   "age": "21+",
-   "address": "Richmond, VA",
-   "price_display": "Free",
-   "free": true,
-   "table_price": null,
-   "tiers": [],
-   "ticket_url": "https://calendar.gettightrva.com/shows/holiday-honky-tonk-15-dec"
-  },
   {
    "id": "northside-2026-12-16-mackenzie-roark",
    "title": "Mackenzie Roark",
@@ -149,16 +81,23 @@
    "kind": "m",
    "age": "All Ages",
    "address": "1621 West Broad Street, Richmond, VA, 23220, US",
-   "price_display": "$13.22",
+   "price_display": "$15.44 door",
    "free": false,
    "table_price": null,
    "tiers": [
+    {
+     "name": "Day Of Show",
+     "base": 12.0,
+     "fee": 3.44,
+     "total": 15.44,
+     "status": ""
+    },
     {
      "name": "Advance (1)",
      "base": 10.0,
      "fee": 3.22,
      "total": 13.22,
-     "status": ""
+     "status": "Sale ended"
     }
    ],
    "ticket_url": "https://app.opendate.io/confirms/795173/web_orders/new"
@@ -2389,16 +2328,25 @@
    "price_display": "Free · $15 tables",
    "free": true,
    "table_price": 15.0,
-   "tiers": [
-    {
-     "name": "Seats up to 4",
-     "base": 18.54,
-     "fee": 0.0,
-     "total": 18.54,
-     "status": ""
-    }
-   ],
+   "tiers": [],
    "ticket_url": "https://app.opendate.io/confirms/759208/web_orders/new"
+  },
+  {
+   "id": "reveler-2027-01-15-eastern-standard-time-presented-by-secret-planet-richmond-8-00-pm",
+   "title": "Eastern Standard Time Presented By Secret Planet Richmond",
+   "date": "2027-01-15",
+   "doors": "",
+   "show_time": "8:00 PM",
+   "venue": "Révéler",
+   "url": "https://www.revelerexperiences.com/event/eastern-standard-time-01152027",
+   "kind": "m",
+   "age": "",
+   "address": "3108 W Cary St, Richmond, VA",
+   "price_display": "$20",
+   "free": false,
+   "table_price": null,
+   "tiers": [],
+   "ticket_url": "https://buytickets.at/reveler/2590869"
   },
   {
    "id": "canalclub-2027-01-15-house-of-heavy",
@@ -3296,6 +3244,31 @@
    "ticket_url": "https://www.eventbrite.com/e/cold-heat-tickets-2006341843463?aff=oddtdtcreator"
   },
   {
+   "id": "bandito-2027-02-13-40-reps-bashful-shehehe-wolvesx4",
+   "title": "40 Reps, Bashful, Shehehe, WolvesX4",
+   "date": "2027-02-13",
+   "doors": "7:00 PM",
+   "show_time": "8:00 PM",
+   "venue": "Bandito's Burrito Lounge",
+   "url": "https://app.opendate.io/e/40-reps-bashful-shehehe-wolvesx4-february-13-2027-817485",
+   "kind": "m",
+   "age": "18+",
+   "address": "2905 Patterson Ave, Richmond, VA",
+   "price_display": "$15 door",
+   "free": false,
+   "table_price": null,
+   "tiers": [
+    {
+     "name": "Doors 7pm // Show 8pm",
+     "base": 15.0,
+     "fee": 0.0,
+     "total": 15.0,
+     "status": ""
+    }
+   ],
+   "ticket_url": "https://app.opendate.io/e/40-reps-bashful-shehehe-wolvesx4-february-13-2027-817485"
+  },
+  {
    "id": "riffing-for-love-richmond-edition-14-feb",
    "title": "Riffing for Love: Richmond Edition",
    "date": "2027-02-14",
@@ -3345,6 +3318,23 @@
    "ticket_url": "https://www.eventbrite.com/e/1219-deceased-vigil-amputee-at-cobra-cabana-tickets-2005215779375"
   },
   {
+   "id": "bb-2027-02-16-concrete-x-selias-winter-of-oppression-tour",
+   "title": "CONCRETE X SELIAS: WINTER OF OPPRESSION TOUR",
+   "date": "2027-02-16",
+   "doors": "7:00 PM",
+   "show_time": "",
+   "venue": "Richmond Music Hall",
+   "url": "https://thebroadberry.com/event/concrete-x-selias-winter-of-oppression-tour/richmond-music-hall/richmond-virginia/",
+   "kind": "m",
+   "age": "",
+   "address": "",
+   "price_display": "Pricier tickets",
+   "free": false,
+   "table_price": null,
+   "tiers": [],
+   "ticket_url": "https://thebroadberry.com/event/concrete-x-selias-winter-of-oppression-tour/richmond-music-hall/richmond-virginia/"
+  },
+  {
    "id": "beers-and-banjos-garden-variety-string-band-19-feb",
    "title": "Beers and Banjos: Garden Variety String Band",
    "date": "2027-02-19",
@@ -3358,7 +3348,15 @@
    "price_display": "Free · $15 tables",
    "free": true,
    "table_price": 15.0,
-   "tiers": [],
+   "tiers": [
+    {
+     "name": "Seats up to 4",
+     "base": 18.54,
+     "fee": 0.0,
+     "total": 18.54,
+     "status": ""
+    }
+   ],
    "ticket_url": "https://app.opendate.io/confirms/750098/web_orders/new"
   },
   {
@@ -3462,6 +3460,23 @@
    "ticket_url": "https://thebroadberry.com/event/dark-fantasy-ball-a-morbid-masquerade-21/the-broadberry-2/richmond-virginia/"
   },
   {
+   "id": "bb-2027-02-21-mako-music-school",
+   "title": "MAKO MUSIC SCHOOL",
+   "date": "2027-02-21",
+   "doors": "3:30 PM",
+   "show_time": "",
+   "venue": "The Broadberry",
+   "url": "https://thebroadberry.com/event/mako-music-school-8/the-broadberry-2/richmond-virginia/",
+   "kind": "m",
+   "age": "",
+   "address": "",
+   "price_display": "Pricier tickets",
+   "free": false,
+   "table_price": null,
+   "tiers": [],
+   "ticket_url": "https://thebroadberry.com/event/mako-music-school-8/the-broadberry-2/richmond-virginia/"
+  },
+  {
    "id": "canalclub-2027-02-22-haywire-dark-thoughts-gvllow",
    "title": "HAYWIRE, Dark Thoughts, Gvllow",
    "date": "2027-02-22",
@@ -3526,6 +3541,23 @@
    "table_price": null,
    "tiers": [],
    "ticket_url": "https://www.tixr.com/groups/thecanalclub/events/boundaries-213713"
+  },
+  {
+   "id": "bb-2027-02-24-comeback-kid-w-big-ass-truck-and-foreign-hands",
+   "title": "COMEBACK KID w/ Big Ass Truck and Foreign Hands",
+   "date": "2027-02-24",
+   "doors": "7:00 PM",
+   "show_time": "",
+   "venue": "The Broadberry",
+   "url": "https://thebroadberry.com/event/comeback-kid/the-broadberry-2/richmond-virginia/",
+   "kind": "m",
+   "age": "",
+   "address": "",
+   "price_display": "Pricier tickets",
+   "free": false,
+   "table_price": null,
+   "tiers": [],
+   "ticket_url": "https://thebroadberry.com/event/comeback-kid/the-broadberry-2/richmond-virginia/"
   },
   {
    "id": "reveler-2027-02-26-sam-fribush-organ-trio-",
@@ -3846,13 +3878,13 @@
    "ticket_url": "https://thebroadberry.com/event/gus-dapperton-4-dear-life-tour-w-the-booyah-kids/the-broadberry-2/richmond-virginia/"
   },
   {
-   "id": "bb-2027-03-14-dizgo",
-   "title": "DIZGO",
+   "id": "bb-2027-03-14-dizgo-seven-teller",
+   "title": "DIZGO, SEVEN TELLER",
    "date": "2027-03-14",
    "doors": "7:00 PM",
    "show_time": "",
    "venue": "The Broadberry",
-   "url": "https://thebroadberry.com/event/dizgo/the-broadberry-2/richmond-virginia/",
+   "url": "https://thebroadberry.com/event/dizgo-w-seven-teller/the-broadberry-2/richmond-virginia/",
    "kind": "m",
    "age": "",
    "address": "",
@@ -3860,7 +3892,7 @@
    "free": false,
    "table_price": null,
    "tiers": [],
-   "ticket_url": "https://thebroadberry.com/event/dizgo/the-broadberry-2/richmond-virginia/"
+   "ticket_url": "https://thebroadberry.com/event/dizgo-w-seven-teller/the-broadberry-2/richmond-virginia/"
   },
   {
    "id": "canalclub-2027-03-14-narrow-head-soul-blind-knumears-seko",
@@ -4129,7 +4161,15 @@
    "price_display": "Free · $15 tables",
    "free": true,
    "table_price": 15.0,
-   "tiers": [],
+   "tiers": [
+    {
+     "name": "Seats up to 4",
+     "base": 18.54,
+     "fee": 0.0,
+     "total": 18.54,
+     "status": ""
+    }
+   ],
    "ticket_url": "https://app.opendate.io/confirms/816208/web_orders/new"
   },
   {
@@ -4404,6 +4444,31 @@
    "ticket_url": "https://app.opendate.io/confirms/788187/web_orders/new"
   },
   {
+   "id": "billy-marchiafava-20-apr",
+   "title": "Billy Marchiafava",
+   "date": "2027-04-20",
+   "doors": "7:00 PM",
+   "show_time": "8:00 PM",
+   "venue": "The Camel",
+   "url": "https://www.thecamel.org/shows/billy-marchiafava-20-apr",
+   "kind": "m",
+   "age": "All Ages",
+   "address": "1621 West Broad Street, Richmond, VA, 23220, US",
+   "price_display": "$25.25",
+   "free": false,
+   "table_price": null,
+   "tiers": [
+    {
+     "name": "Advance",
+     "base": 20.0,
+     "fee": 5.25,
+     "total": 25.25,
+     "status": ""
+    }
+   ],
+   "ticket_url": "https://app.opendate.io/confirms/779409/web_orders/new"
+  },
+  {
    "id": "bandito-2027-04-20-dummy-touch-girl-apple-blossom-canaries",
    "title": "Dummy, Touch Girl Apple Blossom, Canaries",
    "date": "2027-04-20",
@@ -4419,6 +4484,23 @@
    "table_price": null,
    "tiers": [],
    "ticket_url": "https://app.opendate.io/e/dummy-touch-girl-apple-blossom-canaries-april-20-2027-803152"
+  },
+  {
+   "id": "bb-2027-04-23-squeaky-feet",
+   "title": "SQUEAKY FEET",
+   "date": "2027-04-23",
+   "doors": "7:00 PM",
+   "show_time": "",
+   "venue": "Richmond Music Hall",
+   "url": "https://thebroadberry.com/event/squeaky-feet/richmond-music-hall/richmond-virginia/",
+   "kind": "m",
+   "age": "",
+   "address": "",
+   "price_display": "Pricier tickets",
+   "free": false,
+   "table_price": null,
+   "tiers": [],
+   "ticket_url": "https://thebroadberry.com/event/squeaky-feet/richmond-music-hall/richmond-virginia/"
   },
   {
    "id": "knifeplay-w-dogwood-tales-28-apr",
@@ -4501,7 +4583,15 @@
    "price_display": "Free · $15 tables",
    "free": true,
    "table_price": 15.0,
-   "tiers": [],
+   "tiers": [
+    {
+     "name": "Seats up to 4",
+     "base": 18.54,
+     "fee": 0.0,
+     "total": 18.54,
+     "status": ""
+    }
+   ],
    "ticket_url": "https://app.opendate.io/confirms/816207/web_orders/new"
   },
   {
@@ -4603,7 +4693,15 @@
    "price_display": "Free · $15 tables",
    "free": true,
    "table_price": 15.0,
-   "tiers": [],
+   "tiers": [
+    {
+     "name": "Seats up to 4",
+     "base": 18.54,
+     "fee": 0.0,
+     "total": 18.54,
+     "status": ""
+    }
+   ],
    "ticket_url": "https://app.opendate.io/confirms/816209/web_orders/new"
   },
   {
@@ -4671,7 +4769,15 @@
    "price_display": "Free · $15 tables",
    "free": true,
    "table_price": 15.0,
-   "tiers": [],
+   "tiers": [
+    {
+     "name": "Seats up to 4",
+     "base": 18.54,
+     "fee": 0.0,
+     "total": 18.54,
+     "status": ""
+    }
+   ],
    "ticket_url": "https://app.opendate.io/confirms/816205/web_orders/new"
   },
   {

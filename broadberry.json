@@ -1,28 +1,11 @@
 {
- "updated": "2026-12-15T23:46:20-05:00",
+ "updated": "2026-12-16T14:54:20-05:00",
  "venues": [
   "Richmond Music Hall",
   "The Broadberry",
   "Virginia Credit Union Live"
  ],
  "events": [
-  {
-   "id": "bb-2026-12-15-king-buffalo-babe-lewis",
-   "title": "KING BUFFALO, BABE LEWIS",
-   "date": "2026-12-15",
-   "doors": "7:00 PM",
-   "show_time": "",
-   "venue": "The Broadberry",
-   "url": "https://thebroadberry.com/event/king-buffalo-w-babe-lewis/the-broadberry-2/richmond-virginia/",
-   "kind": "m",
-   "age": "",
-   "address": "",
-   "price_display": "Pricier tickets",
-   "free": false,
-   "table_price": null,
-   "tiers": [],
-   "ticket_url": "https://thebroadberry.com/event/king-buffalo-w-babe-lewis/the-broadberry-2/richmond-virginia/"
-  },
   {
    "id": "bb-2026-12-17-away-with-words-x-my-precious-solitude-harsh-intention",
    "title": "AWAY WITH WORDS X MY PRECIOUS SOLITUDE, HARSH INTENTION",
@@ -636,6 +619,23 @@
    "ticket_url": "https://thebroadberry.com/event/dogpark-w-never-ending-fall/the-broadberry-2/richmond-virginia/"
   },
   {
+   "id": "bb-2027-02-16-concrete-x-selias-winter-of-oppression-tour",
+   "title": "CONCRETE X SELIAS: WINTER OF OPPRESSION TOUR",
+   "date": "2027-02-16",
+   "doors": "7:00 PM",
+   "show_time": "",
+   "venue": "Richmond Music Hall",
+   "url": "https://thebroadberry.com/event/concrete-x-selias-winter-of-oppression-tour/richmond-music-hall/richmond-virginia/",
+   "kind": "m",
+   "age": "",
+   "address": "",
+   "price_display": "Pricier tickets",
+   "free": false,
+   "table_price": null,
+   "tiers": [],
+   "ticket_url": "https://thebroadberry.com/event/concrete-x-selias-winter-of-oppression-tour/richmond-music-hall/richmond-virginia/"
+  },
+  {
    "id": "bb-2027-02-19-raynes-kohanna",
    "title": "RAYNES, KOHANNA",
    "date": "2027-02-19",
@@ -685,6 +685,40 @@
    "table_price": null,
    "tiers": [],
    "ticket_url": "https://thebroadberry.com/event/dark-fantasy-ball-a-morbid-masquerade-21/the-broadberry-2/richmond-virginia/"
+  },
+  {
+   "id": "bb-2027-02-21-mako-music-school",
+   "title": "MAKO MUSIC SCHOOL",
+   "date": "2027-02-21",
+   "doors": "3:30 PM",
+   "show_time": "",
+   "venue": "The Broadberry",
+   "url": "https://thebroadberry.com/event/mako-music-school-8/the-broadberry-2/richmond-virginia/",
+   "kind": "m",
+   "age": "",
+   "address": "",
+   "price_display": "Pricier tickets",
+   "free": false,
+   "table_price": null,
+   "tiers": [],
+   "ticket_url": "https://thebroadberry.com/event/mako-music-school-8/the-broadberry-2/richmond-virginia/"
+  },
+  {
+   "id": "bb-2027-02-24-comeback-kid-w-big-ass-truck-and-foreign-hands",
+   "title": "COMEBACK KID w/ Big Ass Truck and Foreign Hands",
+   "date": "2027-02-24",
+   "doors": "7:00 PM",
+   "show_time": "",
+   "venue": "The Broadberry",
+   "url": "https://thebroadberry.com/event/comeback-kid/the-broadberry-2/richmond-virginia/",
+   "kind": "m",
+   "age": "",
+   "address": "",
+   "price_display": "Pricier tickets",
+   "free": false,
+   "table_price": null,
+   "tiers": [],
+   "ticket_url": "https://thebroadberry.com/event/comeback-kid/the-broadberry-2/richmond-virginia/"
   },
   {
    "id": "bb-2027-02-26-kendall-street-company-night-1",
@@ -806,13 +840,13 @@
    "ticket_url": "https://thebroadberry.com/event/gus-dapperton-4-dear-life-tour-w-the-booyah-kids/the-broadberry-2/richmond-virginia/"
   },
   {
-   "id": "bb-2027-03-14-dizgo",
-   "title": "DIZGO",
+   "id": "bb-2027-03-14-dizgo-seven-teller",
+   "title": "DIZGO, SEVEN TELLER",
    "date": "2027-03-14",
    "doors": "7:00 PM",
    "show_time": "",
    "venue": "The Broadberry",
-   "url": "https://thebroadberry.com/event/dizgo/the-broadberry-2/richmond-virginia/",
+   "url": "https://thebroadberry.com/event/dizgo-w-seven-teller/the-broadberry-2/richmond-virginia/",
    "kind": "m",
    "age": "",
    "address": "",
@@ -820,7 +854,7 @@
    "free": false,
    "table_price": null,
    "tiers": [],
-   "ticket_url": "https://thebroadberry.com/event/dizgo/the-broadberry-2/richmond-virginia/"
+   "ticket_url": "https://thebroadberry.com/event/dizgo-w-seven-teller/the-broadberry-2/richmond-virginia/"
   },
   {
    "id": "bb-2027-03-17-robyn-hitchcock-live-electric-full-band-show",
@@ -1059,6 +1093,23 @@
    "table_price": null,
    "tiers": [],
    "ticket_url": "https://thebroadberry.com/event/marc-scibilia-buffalo-summer-world-tour-2027/the-broadberry-2/richmond-virginia/"
+  },
+  {
+   "id": "bb-2027-04-23-squeaky-feet",
+   "title": "SQUEAKY FEET",
+   "date": "2027-04-23",
+   "doors": "7:00 PM",
+   "show_time": "",
+   "venue": "Richmond Music Hall",
+   "url": "https://thebroadberry.com/event/squeaky-feet/richmond-music-hall/richmond-virginia/",
+   "kind": "m",
+   "age": "",
+   "address": "",
+   "price_display": "Pricier tickets",
+   "free": false,
+   "table_price": null,
+   "tiers": [],
+   "ticket_url": "https://thebroadberry.com/event/squeaky-feet/richmond-music-hall/richmond-virginia/"
   },
   {
    "id": "bb-2027-04-30-cursive-happy-hollow-20th-anniversary-small-brown-bike",
