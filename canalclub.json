@@ -1,26 +1,9 @@
 {
- "updated": "2026-12-15T02:35:26-05:00",
+ "updated": "2026-12-15T23:50:16-05:00",
  "venues": [
   "The Canal Club"
  ],
  "events": [
-  {
-   "id": "canalclub-2026-12-15-amorphis-insomnium-hinayana",
-   "title": "AMORPHIS, INSOMNIUM, Hinayana",
-   "date": "2026-12-15",
-   "doors": "6:30 PM",
-   "show_time": "7:30 PM",
-   "venue": "The Canal Club",
-   "url": "https://www.tixr.com/groups/thecanalclub/events/amorphis-insomnium-204383",
-   "kind": "m",
-   "age": "",
-   "address": "Richmond, VA",
-   "price_display": "",
-   "free": false,
-   "table_price": null,
-   "tiers": [],
-   "ticket_url": "https://www.tixr.com/groups/thecanalclub/events/amorphis-insomnium-204383"
-  },
   {
    "id": "canalclub-2026-12-18-gimme-gimme-disco",
    "title": "GIMME GIMME DISCO",
@@ -111,7 +94,7 @@
    "title": "MADBALL, The S.E.T., Cold Hard Steel, Negative Force, Brash",
    "date": "2027-01-28",
    "doors": "6:00 PM",
-   "show_time": "7:00 PM",
+   "show_time": "6:30 PM",
    "venue": "The Canal Club",
    "url": "https://www.tixr.com/groups/thecanalclub/events/madball-216186",
    "kind": "m",
@@ -345,8 +328,8 @@
    "ticket_url": "https://www.tixr.com/groups/thecanalclub/events/slow-crush-214452"
   },
   {
-   "id": "canalclub-2027-03-27-combat",
-   "title": "COMBAT",
+   "id": "canalclub-2027-03-27-combat-chris-farren-hey-ily",
+   "title": "COMBAT, Chris Farren, Hey Ily",
    "date": "2027-03-27",
    "doors": "6:00 PM",
    "show_time": "7:00 PM",
@@ -377,6 +360,40 @@
    "table_price": null,
    "tiers": [],
    "ticket_url": "https://www.tixr.com/groups/thecanalclub/events/millington-213901"
+  },
+  {
+   "id": "canalclub-2027-04-08-carnifex-left-to-suffer-crown-magnetar-pathology-the-crimson",
+   "title": "CARNIFEX, Left To Suffer, Crown Magnetar, Pathology, The Crimson Armada",
+   "date": "2027-04-08",
+   "doors": "6:00 PM",
+   "show_time": "6:30 PM",
+   "venue": "The Canal Club",
+   "url": "https://www.tixr.com/groups/thecanalclub/events/carnifex-217979",
+   "kind": "m",
+   "age": "",
+   "address": "Richmond, VA",
+   "price_display": "",
+   "free": false,
+   "table_price": null,
+   "tiers": [],
+   "ticket_url": "https://www.tixr.com/groups/thecanalclub/events/carnifex-217979"
+  },
+  {
+   "id": "canalclub-2027-05-19-tx2-chri-tian-gate-pinknoise",
+   "title": "TX2, Chri$tian Gate$, Pinknoise",
+   "date": "2027-05-19",
+   "doors": "6:30 PM",
+   "show_time": "7:30 PM",
+   "venue": "The Canal Club",
+   "url": "https://www.tixr.com/groups/thecanalclub/events/tx2-218759",
+   "kind": "m",
+   "age": "",
+   "address": "Richmond, VA",
+   "price_display": "",
+   "free": false,
+   "table_price": null,
+   "tiers": [],
+   "ticket_url": "https://www.tixr.com/groups/thecanalclub/events/tx2-218759"
   }
  ]
 }

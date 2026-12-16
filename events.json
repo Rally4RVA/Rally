@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T02:37:00-05:00",
+ "updated": "2026-12-15T23:51:51-05:00",
  "venues": [
   "The Camel",
   "Cobra Cabana",
@@ -37,23 +37,6 @@
    "ticket_url": "https://www.thenorthsidegrille.com/band-calendar"
   },
   {
-   "id": "brambly-2026-12-15-trivia-in-the-restaurant",
-   "title": "Trivia in the Restaurant",
-   "date": "2026-12-15",
-   "doors": "",
-   "show_time": "",
-   "venue": "Brambly Park",
-   "url": "https://www.bramblypark.com/eventscalendar",
-   "kind": "o",
-   "age": "",
-   "address": "1708 Belleville St, Richmond, VA",
-   "price_display": "",
-   "free": false,
-   "table_price": null,
-   "tiers": [],
-   "ticket_url": "https://www.bramblypark.com/eventscalendar"
-  },
-  {
    "id": "bb-2026-12-15-king-buffalo-babe-lewis",
    "title": "KING BUFFALO, BABE LEWIS",
    "date": "2026-12-15",
@@ -86,72 +69,6 @@
    "table_price": null,
    "tiers": [],
    "ticket_url": "https://www.hardywood.com/richmond-events/ap4rdll4634ayfn-36n7g-tmc58-y4t5y-7bn9a-xdw8g-cwb7j-elbwk-mhyr7-3xzwm-5sy7k-bkr3j-gxaez-59mn2-khdap-7mg2w-bl4jj-hdznl-gpt2a-aak9z-7c3y7-pzltz-el58y-gejxg-jl9cw-rcp5a-m5lzf"
-  },
-  {
-   "id": "reveler-2026-12-15-mingus-awareness-project-cameron-ralston-quartet-brian-jones-7-00-pm",
-   "title": "Mingus Awareness Project Cameron Ralston Quartet + Brian Jones Sextet",
-   "date": "2026-12-15",
-   "doors": "",
-   "show_time": "7:00 PM",
-   "venue": "Révéler",
-   "url": "https://www.revelerexperiences.com/event/mingus-awareness-project-122026",
-   "kind": "m",
-   "age": "",
-   "address": "3108 W Cary St, Richmond, VA",
-   "price_display": "$20",
-   "free": false,
-   "table_price": null,
-   "tiers": [],
-   "ticket_url": "https://buytickets.at/reveler/2546451"
-  },
-  {
-   "id": "canalclub-2026-12-15-amorphis-insomnium-hinayana",
-   "title": "AMORPHIS, INSOMNIUM, Hinayana",
-   "date": "2026-12-15",
-   "doors": "6:30 PM",
-   "show_time": "7:30 PM",
-   "venue": "The Canal Club",
-   "url": "https://www.tixr.com/groups/thecanalclub/events/amorphis-insomnium-204383",
-   "kind": "m",
-   "age": "",
-   "address": "Richmond, VA",
-   "price_display": "",
-   "free": false,
-   "table_price": null,
-   "tiers": [],
-   "ticket_url": "https://www.tixr.com/groups/thecanalclub/events/amorphis-insomnium-204383"
-  },
-  {
-   "id": "matt-lisk-ep-release-w-cassidy-snider-the-wranglers-ceili-galante-15-dec",
-   "title": "Matt Lisk EP Release w/ Cassidy Snider & The Wranglers, Ceili Galante",
-   "date": "2026-12-15",
-   "doors": "7:00 PM",
-   "show_time": "8:00 PM",
-   "venue": "The Camel",
-   "url": "https://www.thecamel.org/shows/matt-lisk-ep-release-w-cassidy-snider-the-wranglers-ceili-galante-15-dec",
-   "kind": "m",
-   "age": "All Ages",
-   "address": "1621 West Broad Street, Richmond, VA, 23220, US",
-   "price_display": "$18.54 door",
-   "free": false,
-   "table_price": null,
-   "tiers": [
-    {
-     "name": "Day Of Show",
-     "base": 15.0,
-     "fee": 3.54,
-     "total": 18.54,
-     "status": ""
-    },
-    {
-     "name": "Advance (1)",
-     "base": 12.0,
-     "fee": 3.44,
-     "total": 15.44,
-     "status": "Sale ended"
-    }
-   ],
-   "ticket_url": "https://app.opendate.io/confirms/750387/web_orders/new"
   },
   {
    "id": "gettight-2026-12-15-holiday-honky-tonk-9-00-pm",
@@ -646,7 +563,7 @@
    "kind": "m",
    "age": "",
    "address": "3108 W Cary St, Richmond, VA",
-   "price_display": "$25",
+   "price_display": "Sold out",
    "free": false,
    "table_price": null,
    "tiers": [],
@@ -1312,6 +1229,31 @@
    "ticket_url": "https://www.bramblypark.com/eventscalendar"
   },
   {
+   "id": "fundraiser-and-holiday-concert-for-mako-music-school-23-dec",
+   "title": "Fundraiser and Holiday Concert for Mako Music School",
+   "date": "2026-12-23",
+   "doors": "5:00 PM",
+   "show_time": "6:00 PM",
+   "venue": "The Camel",
+   "url": "https://www.thecamel.org/shows/fundraiser-and-holiday-concert-for-mako-music-school-23-dec",
+   "kind": "m",
+   "age": "All Ages",
+   "address": "1621 West Broad Street, Richmond, VA, 23220, US",
+   "price_display": "$13.22",
+   "free": false,
+   "table_price": null,
+   "tiers": [
+    {
+     "name": "General Admissions",
+     "base": 10.0,
+     "fee": 3.22,
+     "total": 13.22,
+     "status": ""
+    }
+   ],
+   "ticket_url": "https://app.opendate.io/confirms/819226/web_orders/new"
+  },
+  {
    "id": "bb-2026-12-23-fear-of-music-a-talking-heads-tribute-night-idea",
    "title": "FEAR OF MUSIC: A TALKING HEADS TRIBUTE, NIGHT IDEA",
    "date": "2026-12-23",
@@ -1344,6 +1286,23 @@
    "table_price": null,
    "tiers": [],
    "ticket_url": "https://www.mainlinerva.com/eventsatmainline/new-event-jammin-on-the-tracks-hcdd8-tkkyt-8acsf-pamh3-y5rd7"
+  },
+  {
+   "id": "holiday-karaoke-party-23-dec",
+   "title": "Holiday Karaoke Party",
+   "date": "2026-12-23",
+   "doors": "7:30 PM",
+   "show_time": "8:00 PM",
+   "venue": "The Camel",
+   "url": "https://www.thecamel.org/shows/holiday-karaoke-party-23-dec",
+   "kind": "m",
+   "age": "All Ages",
+   "address": "1621 West Broad Street, Richmond, VA, 23220, US",
+   "price_display": "",
+   "free": false,
+   "table_price": null,
+   "tiers": [],
+   "ticket_url": "https://app.opendate.io/confirms/817350/web_orders/new"
   },
   {
    "id": "gettight-2026-12-23-acid-s-groove-presented-by-hip-hop-henry-billy-crystal-finge-9-00-pm",
@@ -1693,6 +1652,31 @@
    "ticket_url": "https://www.bramblypark.com/eventscalendar"
   },
   {
+   "id": "80404-club-friends-clwdwlkr-trapcry-30-dec",
+   "title": "80404 club+friends, CLWDWLKR, Trapcry",
+   "date": "2026-12-30",
+   "doors": "7:00 PM",
+   "show_time": "8:00 PM",
+   "venue": "The Camel",
+   "url": "https://www.thecamel.org/shows/80404-club-friends-clwdwlkr-trapcry-30-dec",
+   "kind": "m",
+   "age": "All Ages",
+   "address": "1621 West Broad Street, Richmond, VA, 23220, US",
+   "price_display": "$13.22",
+   "free": false,
+   "table_price": null,
+   "tiers": [
+    {
+     "name": "Advance (1)",
+     "base": 10.0,
+     "fee": 3.22,
+     "total": 13.22,
+     "status": ""
+    }
+   ],
+   "ticket_url": "https://app.opendate.io/confirms/799095/web_orders/new"
+  },
+  {
    "id": "reveler-2026-12-30-funk-soul-party-a-jam-session-featuring-therochelle-sign-o-t-8-00-pm",
    "title": "Funk + Soul Party! A Jam Session Featuring Therochelle & Sign 'O' The Times",
    "date": "2026-12-30",
@@ -1788,7 +1772,7 @@
    "kind": "m",
    "age": "",
    "address": "3108 W Cary St, Richmond, VA",
-   "price_display": "$60",
+   "price_display": "Sold out",
    "free": false,
    "table_price": null,
    "tiers": [],
@@ -2318,13 +2302,13 @@
    "ticket_url": "https://app.opendate.io/confirms/802910/web_orders/new"
   },
   {
-   "id": "bb-2027-01-13-eddie-9v-rescheduled-date",
-   "title": "EDDIE 9V ***RESCHEDULED DATE***",
+   "id": "bb-2027-01-13-eddie-9v-jordan-rein-rescheduled-date",
+   "title": "EDDIE 9V, JORDAN REIN ***RESCHEDULED DATE***",
    "date": "2027-01-13",
    "doors": "7:00 PM",
    "show_time": "",
    "venue": "The Broadberry",
-   "url": "https://thebroadberry.com/event/eddie-9v-rescheduled-date/the-broadberry-2/richmond-virginia/",
+   "url": "https://thebroadberry.com/event/eddie-9v-w-jordan-rein-rescheduled-date/the-broadberry-2/richmond-virginia/",
    "kind": "m",
    "age": "",
    "address": "",
@@ -2332,7 +2316,7 @@
    "free": false,
    "table_price": null,
    "tiers": [],
-   "ticket_url": "https://thebroadberry.com/event/eddie-9v-rescheduled-date/the-broadberry-2/richmond-virginia/"
+   "ticket_url": "https://thebroadberry.com/event/eddie-9v-w-jordan-rein-rescheduled-date/the-broadberry-2/richmond-virginia/"
   },
   {
    "id": "kazha-13-jan",
@@ -2449,6 +2433,31 @@
    "table_price": null,
    "tiers": [],
    "ticket_url": "https://thebroadberry.com/event/house-party-18/the-broadberry-2/richmond-virginia/"
+  },
+  {
+   "id": "jaywhit-themusemo-b-musiq-15-jan",
+   "title": "JayWhit, TheMuseMo, B. Musiq",
+   "date": "2027-01-15",
+   "doors": "9:00 PM",
+   "show_time": "9:30 PM",
+   "venue": "The Camel",
+   "url": "https://www.thecamel.org/shows/jaywhit-themusemo-b-musiq-15-jan",
+   "kind": "m",
+   "age": "All Ages",
+   "address": "1621 West Broad Street, Richmond, VA, 23220, US",
+   "price_display": "$18.54",
+   "free": false,
+   "table_price": null,
+   "tiers": [
+    {
+     "name": "Advance",
+     "base": 15.0,
+     "fee": 3.54,
+     "total": 18.54,
+     "status": ""
+    }
+   ],
+   "ticket_url": "https://app.opendate.io/confirms/803484/web_orders/new"
   },
   {
    "id": "bb-2027-01-16-better-off-dead",
@@ -2780,6 +2789,23 @@
    "ticket_url": "https://app.opendate.io/e/sensory-overload-amser-segur-glaive-wielder-january-27-2027-817484"
   },
   {
+   "id": "canalclub-2027-01-28-madball-the-s-e-t-cold-hard-steel-negative-force-brash",
+   "title": "MADBALL, The S.E.T., Cold Hard Steel, Negative Force, Brash",
+   "date": "2027-01-28",
+   "doors": "6:00 PM",
+   "show_time": "6:30 PM",
+   "venue": "The Canal Club",
+   "url": "https://www.tixr.com/groups/thecanalclub/events/madball-216186",
+   "kind": "m",
+   "age": "",
+   "address": "Richmond, VA",
+   "price_display": "",
+   "free": false,
+   "table_price": null,
+   "tiers": [],
+   "ticket_url": "https://www.tixr.com/groups/thecanalclub/events/madball-216186"
+  },
+  {
    "id": "bb-2027-01-28-first-day-back-w-holidays-in-united-states",
    "title": "FIRST DAY BACK w/ Holidays in United States",
    "date": "2027-01-28",
@@ -2812,23 +2838,6 @@
    "table_price": null,
    "tiers": [],
    "ticket_url": "https://www.mainlinerva.com/eventsatmainline/shakedown-citi-1"
-  },
-  {
-   "id": "canalclub-2027-01-28-madball-the-s-e-t-cold-hard-steel-negative-force-brash",
-   "title": "MADBALL, The S.E.T., Cold Hard Steel, Negative Force, Brash",
-   "date": "2027-01-28",
-   "doors": "6:00 PM",
-   "show_time": "7:00 PM",
-   "venue": "The Canal Club",
-   "url": "https://www.tixr.com/groups/thecanalclub/events/madball-216186",
-   "kind": "m",
-   "age": "",
-   "address": "Richmond, VA",
-   "price_display": "",
-   "free": false,
-   "table_price": null,
-   "tiers": [],
-   "ticket_url": "https://www.tixr.com/groups/thecanalclub/events/madball-216186"
   },
   {
    "id": "bandito-2027-01-28-n-man-commitment-private-hell-terror-cell",
@@ -2941,13 +2950,13 @@
    "ticket_url": "https://buytickets.at/reveler/2557417"
   },
   {
-   "id": "bb-2027-01-30-corduroy-cadets-live-in-concert",
-   "title": "CORDUROY CADETS – LIVE IN CONCERT",
+   "id": "bb-2027-01-30-corduroy-cadets-live-in-concert-wyatt-pike",
+   "title": "CORDUROY CADETS – LIVE IN CONCERT, WYATT PIKE",
    "date": "2027-01-30",
    "doors": "7:00 PM",
    "show_time": "",
    "venue": "Richmond Music Hall",
-   "url": "https://thebroadberry.com/event/corduroy-cadets-live-in-concert/richmond-music-hall/richmond-virginia/",
+   "url": "https://thebroadberry.com/event/corduroy-cadets-live-in-concert-w-wyatt-pike/richmond-music-hall/richmond-virginia/",
    "kind": "m",
    "age": "",
    "address": "",
@@ -2955,7 +2964,7 @@
    "free": false,
    "table_price": null,
    "tiers": [],
-   "ticket_url": "https://thebroadberry.com/event/corduroy-cadets-live-in-concert/richmond-music-hall/richmond-virginia/"
+   "ticket_url": "https://thebroadberry.com/event/corduroy-cadets-live-in-concert-w-wyatt-pike/richmond-music-hall/richmond-virginia/"
   },
   {
    "id": "bb-2027-01-30-limited-early-bird-tickets-available-blisspop-presents-hot-i",
@@ -2976,7 +2985,7 @@
   },
   {
    "id": "spiral-drifters-rival-martyr-driftw00d-ataraxia-31-jan",
-   "title": "Spiral Drifters, Rival Martyr, Driftw00d, Ataraxia",
+   "title": "Spiral Drifters, Rival Martyr, DriftWØØD, Ataraxia",
    "date": "2027-01-31",
    "doors": "6:00 PM",
    "show_time": "7:00 PM",
@@ -3047,15 +3056,7 @@
    "price_display": "Free · $15 tables",
    "free": true,
    "table_price": 15.0,
-   "tiers": [
-    {
-     "name": "Seats up to 4",
-     "base": 18.54,
-     "fee": 0.0,
-     "total": 18.54,
-     "status": ""
-    }
-   ],
+   "tiers": [],
    "ticket_url": "https://app.opendate.io/confirms/816201/web_orders/new"
   },
   {
@@ -3357,15 +3358,7 @@
    "price_display": "Free · $15 tables",
    "free": true,
    "table_price": 15.0,
-   "tiers": [
-    {
-     "name": "Seats up to 4",
-     "base": 18.54,
-     "fee": 0.0,
-     "total": 18.54,
-     "status": ""
-    }
-   ],
+   "tiers": [],
    "ticket_url": "https://app.opendate.io/confirms/750098/web_orders/new"
   },
   {
@@ -4089,8 +4082,8 @@
    "ticket_url": "https://thebroadberry.com/event/chatham-county-line-3/richmond-music-hall/richmond-virginia/"
   },
   {
-   "id": "canalclub-2027-03-27-combat",
-   "title": "COMBAT",
+   "id": "canalclub-2027-03-27-combat-chris-farren-hey-ily",
+   "title": "COMBAT, Chris Farren, Hey Ily",
    "date": "2027-03-27",
    "doors": "6:00 PM",
    "show_time": "7:00 PM",
@@ -4136,22 +4129,7 @@
    "price_display": "Free · $15 tables",
    "free": true,
    "table_price": 15.0,
-   "tiers": [
-    {
-     "name": "Seats up to 4",
-     "base": 18.54,
-     "fee": 0.0,
-     "total": 18.54,
-     "status": ""
-    },
-    {
-     "name": "Seats up to 5",
-     "base": 18.54,
-     "fee": 0.0,
-     "total": 18.54,
-     "status": ""
-    }
-   ],
+   "tiers": [],
    "ticket_url": "https://app.opendate.io/confirms/816208/web_orders/new"
   },
   {
@@ -4257,6 +4235,23 @@
    "ticket_url": "https://thebroadberry.com/event/neros-day-at-disneyland-w-switch-angel/richmond-music-hall/richmond-virginia/"
   },
   {
+   "id": "canalclub-2027-04-08-carnifex-left-to-suffer-crown-magnetar-pathology-the-crimson",
+   "title": "CARNIFEX, Left To Suffer, Crown Magnetar, Pathology, The Crimson Armada",
+   "date": "2027-04-08",
+   "doors": "6:00 PM",
+   "show_time": "6:30 PM",
+   "venue": "The Canal Club",
+   "url": "https://www.tixr.com/groups/thecanalclub/events/carnifex-217979",
+   "kind": "m",
+   "age": "",
+   "address": "Richmond, VA",
+   "price_display": "",
+   "free": false,
+   "table_price": null,
+   "tiers": [],
+   "ticket_url": "https://www.tixr.com/groups/thecanalclub/events/carnifex-217979"
+  },
+  {
    "id": "bb-2027-04-11-james-mcmurtry-the-martial-law-review-bettysoo",
    "title": "JAMES MCMURTRY & THE MARTIAL LAW REVIEW, BETTYSOO",
    "date": "2027-04-11",
@@ -4346,15 +4341,7 @@
    "price_display": "Free · $15 tables",
    "free": true,
    "table_price": 15.0,
-   "tiers": [
-    {
-     "name": "Seats up to 4",
-     "base": 25.25,
-     "fee": 0.0,
-     "total": 25.25,
-     "status": ""
-    }
-   ],
+   "tiers": [],
    "ticket_url": "https://app.opendate.io/confirms/750117/web_orders/new"
   },
   {
@@ -4393,7 +4380,7 @@
   },
   {
    "id": "humbird-19-apr",
-   "title": "Humbird",
+   "title": "Humbird, A WNRN Show",
    "date": "2027-04-19",
    "doors": "7:00 PM",
    "show_time": "8:00 PM",
@@ -4586,6 +4573,23 @@
    "ticket_url": "https://app.opendate.io/e/almost-a-m-may-15-2027-799392"
   },
   {
+   "id": "canalclub-2027-05-19-tx2-chri-tian-gate-pinknoise",
+   "title": "TX2, Chri$tian Gate$, Pinknoise",
+   "date": "2027-05-19",
+   "doors": "6:30 PM",
+   "show_time": "7:30 PM",
+   "venue": "The Canal Club",
+   "url": "https://www.tixr.com/groups/thecanalclub/events/tx2-218759",
+   "kind": "m",
+   "age": "",
+   "address": "Richmond, VA",
+   "price_display": "",
+   "free": false,
+   "table_price": null,
+   "tiers": [],
+   "ticket_url": "https://www.tixr.com/groups/thecanalclub/events/tx2-218759"
+  },
+  {
    "id": "beers-banjos-slack-family-band-04-jun",
    "title": "Beers & Banjos: Slack Family Band",
    "date": "2027-06-04",
@@ -4599,15 +4603,7 @@
    "price_display": "Free · $15 tables",
    "free": true,
    "table_price": 15.0,
-   "tiers": [
-    {
-     "name": "Seats up to 4",
-     "base": 18.54,
-     "fee": 0.0,
-     "total": 18.54,
-     "status": ""
-    }
-   ],
+   "tiers": [],
    "ticket_url": "https://app.opendate.io/confirms/816209/web_orders/new"
   },
   {

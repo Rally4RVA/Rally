@@ -1,41 +1,9 @@
 {
- "updated": "2026-12-15T02:31:13-05:00",
+ "updated": "2026-12-15T23:45:58-05:00",
  "venues": [
   "The Camel"
  ],
  "events": [
-  {
-   "id": "matt-lisk-ep-release-w-cassidy-snider-the-wranglers-ceili-galante-15-dec",
-   "title": "Matt Lisk EP Release w/ Cassidy Snider & The Wranglers, Ceili Galante",
-   "date": "2026-12-15",
-   "doors": "7:00 PM",
-   "show_time": "8:00 PM",
-   "venue": "The Camel",
-   "url": "https://www.thecamel.org/shows/matt-lisk-ep-release-w-cassidy-snider-the-wranglers-ceili-galante-15-dec",
-   "kind": "m",
-   "age": "All Ages",
-   "address": "1621 West Broad Street, Richmond, VA, 23220, US",
-   "price_display": "$18.54 door",
-   "free": false,
-   "table_price": null,
-   "tiers": [
-    {
-     "name": "Day Of Show",
-     "base": 15.0,
-     "fee": 3.54,
-     "total": 18.54,
-     "status": ""
-    },
-    {
-     "name": "Advance (1)",
-     "base": 12.0,
-     "fee": 3.44,
-     "total": 15.44,
-     "status": "Sale ended"
-    }
-   ],
-   "ticket_url": "https://app.opendate.io/confirms/750387/web_orders/new"
-  },
   {
    "id": "kyrie-luna-light-wiskeygogo-16-dec",
    "title": "Kyrie, Luna Light, Wiskeygogo",
@@ -253,6 +221,48 @@
    "ticket_url": "https://app.opendate.io/confirms/751664/web_orders/new"
   },
   {
+   "id": "fundraiser-and-holiday-concert-for-mako-music-school-23-dec",
+   "title": "Fundraiser and Holiday Concert for Mako Music School",
+   "date": "2026-12-23",
+   "doors": "5:00 PM",
+   "show_time": "6:00 PM",
+   "venue": "The Camel",
+   "url": "https://www.thecamel.org/shows/fundraiser-and-holiday-concert-for-mako-music-school-23-dec",
+   "kind": "m",
+   "age": "All Ages",
+   "address": "1621 West Broad Street, Richmond, VA, 23220, US",
+   "price_display": "$13.22",
+   "free": false,
+   "table_price": null,
+   "tiers": [
+    {
+     "name": "General Admissions",
+     "base": 10.0,
+     "fee": 3.22,
+     "total": 13.22,
+     "status": ""
+    }
+   ],
+   "ticket_url": "https://app.opendate.io/confirms/819226/web_orders/new"
+  },
+  {
+   "id": "holiday-karaoke-party-23-dec",
+   "title": "Holiday Karaoke Party",
+   "date": "2026-12-23",
+   "doors": "7:30 PM",
+   "show_time": "8:00 PM",
+   "venue": "The Camel",
+   "url": "https://www.thecamel.org/shows/holiday-karaoke-party-23-dec",
+   "kind": "m",
+   "age": "All Ages",
+   "address": "1621 West Broad Street, Richmond, VA, 23220, US",
+   "price_display": "",
+   "free": false,
+   "table_price": null,
+   "tiers": [],
+   "ticket_url": "https://app.opendate.io/confirms/817350/web_orders/new"
+  },
+  {
    "id": "drag-brunch-sleigh-what-27-dec",
    "title": "Drag Brunch: Sleigh What?",
    "date": "2026-12-27",
@@ -326,6 +336,31 @@
     }
    ],
    "ticket_url": "https://app.opendate.io/confirms/802939/web_orders/new"
+  },
+  {
+   "id": "80404-club-friends-clwdwlkr-trapcry-30-dec",
+   "title": "80404 club+friends, CLWDWLKR, Trapcry",
+   "date": "2026-12-30",
+   "doors": "7:00 PM",
+   "show_time": "8:00 PM",
+   "venue": "The Camel",
+   "url": "https://www.thecamel.org/shows/80404-club-friends-clwdwlkr-trapcry-30-dec",
+   "kind": "m",
+   "age": "All Ages",
+   "address": "1621 West Broad Street, Richmond, VA, 23220, US",
+   "price_display": "$13.22",
+   "free": false,
+   "table_price": null,
+   "tiers": [
+    {
+     "name": "Advance (1)",
+     "base": 10.0,
+     "fee": 3.22,
+     "total": 13.22,
+     "status": ""
+    }
+   ],
+   "ticket_url": "https://app.opendate.io/confirms/799095/web_orders/new"
   },
   {
    "id": "new-year-s-eve-w-ma-am-buffie-31-dec",
@@ -577,6 +612,31 @@
    "ticket_url": "https://app.opendate.io/confirms/759208/web_orders/new"
   },
   {
+   "id": "jaywhit-themusemo-b-musiq-15-jan",
+   "title": "JayWhit, TheMuseMo, B. Musiq",
+   "date": "2027-01-15",
+   "doors": "9:00 PM",
+   "show_time": "9:30 PM",
+   "venue": "The Camel",
+   "url": "https://www.thecamel.org/shows/jaywhit-themusemo-b-musiq-15-jan",
+   "kind": "m",
+   "age": "All Ages",
+   "address": "1621 West Broad Street, Richmond, VA, 23220, US",
+   "price_display": "$18.54",
+   "free": false,
+   "table_price": null,
+   "tiers": [
+    {
+     "name": "Advance",
+     "base": 15.0,
+     "fee": 3.54,
+     "total": 18.54,
+     "status": ""
+    }
+   ],
+   "ticket_url": "https://app.opendate.io/confirms/803484/web_orders/new"
+  },
+  {
    "id": "poison-run-rigourous-institution-destruct-gnostics-housie-17-jan",
    "title": "Poison Run, Rigourous Institution, Destruct, Gnostics, Housie",
    "date": "2027-01-17",
@@ -678,7 +738,7 @@
   },
   {
    "id": "spiral-drifters-rival-martyr-driftw00d-ataraxia-31-jan",
-   "title": "Spiral Drifters, Rival Martyr, Driftw00d, Ataraxia",
+   "title": "Spiral Drifters, Rival Martyr, DriftWØØD, Ataraxia",
    "date": "2027-01-31",
    "doors": "6:00 PM",
    "show_time": "7:00 PM",
@@ -732,15 +792,7 @@
    "price_display": "Free · $15 tables",
    "free": true,
    "table_price": 15.0,
-   "tiers": [
-    {
-     "name": "Seats up to 4",
-     "base": 18.54,
-     "fee": 0.0,
-     "total": 18.54,
-     "status": ""
-    }
-   ],
+   "tiers": [],
    "ticket_url": "https://app.opendate.io/confirms/816201/web_orders/new"
   },
   {
@@ -821,15 +873,7 @@
    "price_display": "Free · $15 tables",
    "free": true,
    "table_price": 15.0,
-   "tiers": [
-    {
-     "name": "Seats up to 4",
-     "base": 18.54,
-     "fee": 0.0,
-     "total": 18.54,
-     "status": ""
-    }
-   ],
+   "tiers": [],
    "ticket_url": "https://app.opendate.io/confirms/750098/web_orders/new"
   },
   {
@@ -1073,22 +1117,7 @@
    "price_display": "Free · $15 tables",
    "free": true,
    "table_price": 15.0,
-   "tiers": [
-    {
-     "name": "Seats up to 4",
-     "base": 18.54,
-     "fee": 0.0,
-     "total": 18.54,
-     "status": ""
-    },
-    {
-     "name": "Seats up to 5",
-     "base": 18.54,
-     "fee": 0.0,
-     "total": 18.54,
-     "status": ""
-    }
-   ],
+   "tiers": [],
    "ticket_url": "https://app.opendate.io/confirms/816208/web_orders/new"
   },
   {
@@ -1130,20 +1159,12 @@
    "price_display": "Free · $15 tables",
    "free": true,
    "table_price": 15.0,
-   "tiers": [
-    {
-     "name": "Seats up to 4",
-     "base": 25.25,
-     "fee": 0.0,
-     "total": 25.25,
-     "status": ""
-    }
-   ],
+   "tiers": [],
    "ticket_url": "https://app.opendate.io/confirms/750117/web_orders/new"
   },
   {
    "id": "humbird-19-apr",
-   "title": "Humbird",
+   "title": "Humbird, A WNRN Show",
    "date": "2027-04-19",
    "doors": "7:00 PM",
    "show_time": "8:00 PM",
@@ -1247,15 +1268,7 @@
    "price_display": "Free · $15 tables",
    "free": true,
    "table_price": 15.0,
-   "tiers": [
-    {
-     "name": "Seats up to 4",
-     "base": 18.54,
-     "fee": 0.0,
-     "total": 18.54,
-     "status": ""
-    }
-   ],
+   "tiers": [],
    "ticket_url": "https://app.opendate.io/confirms/816209/web_orders/new"
   },
   {

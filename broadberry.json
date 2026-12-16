@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T02:31:34-05:00",
+ "updated": "2026-12-15T23:46:20-05:00",
  "venues": [
   "Richmond Music Hall",
   "The Broadberry",
@@ -279,13 +279,13 @@
    "ticket_url": "https://thebroadberry.com/event/dot-dot-curve-it-was-never-a-phase-tour-w-lil-reigndrop-and-samii-sykes-b2b-xdwild/richmond-music-hall/richmond-virginia/"
   },
   {
-   "id": "bb-2027-01-13-eddie-9v-rescheduled-date",
-   "title": "EDDIE 9V ***RESCHEDULED DATE***",
+   "id": "bb-2027-01-13-eddie-9v-jordan-rein-rescheduled-date",
+   "title": "EDDIE 9V, JORDAN REIN ***RESCHEDULED DATE***",
    "date": "2027-01-13",
    "doors": "7:00 PM",
    "show_time": "",
    "venue": "The Broadberry",
-   "url": "https://thebroadberry.com/event/eddie-9v-rescheduled-date/the-broadberry-2/richmond-virginia/",
+   "url": "https://thebroadberry.com/event/eddie-9v-w-jordan-rein-rescheduled-date/the-broadberry-2/richmond-virginia/",
    "kind": "m",
    "age": "",
    "address": "",
@@ -293,7 +293,7 @@
    "free": false,
    "table_price": null,
    "tiers": [],
-   "ticket_url": "https://thebroadberry.com/event/eddie-9v-rescheduled-date/the-broadberry-2/richmond-virginia/"
+   "ticket_url": "https://thebroadberry.com/event/eddie-9v-w-jordan-rein-rescheduled-date/the-broadberry-2/richmond-virginia/"
   },
   {
    "id": "bb-2027-01-15-limited-early-bird-tickets-available-house-party-18",
@@ -483,13 +483,13 @@
    "ticket_url": "https://thebroadberry.com/event/blade-rave-18-2/the-broadberry-2/richmond-virginia/"
   },
   {
-   "id": "bb-2027-01-30-corduroy-cadets-live-in-concert",
-   "title": "CORDUROY CADETS – LIVE IN CONCERT",
+   "id": "bb-2027-01-30-corduroy-cadets-live-in-concert-wyatt-pike",
+   "title": "CORDUROY CADETS – LIVE IN CONCERT, WYATT PIKE",
    "date": "2027-01-30",
    "doors": "7:00 PM",
    "show_time": "",
    "venue": "Richmond Music Hall",
-   "url": "https://thebroadberry.com/event/corduroy-cadets-live-in-concert/richmond-music-hall/richmond-virginia/",
+   "url": "https://thebroadberry.com/event/corduroy-cadets-live-in-concert-w-wyatt-pike/richmond-music-hall/richmond-virginia/",
    "kind": "m",
    "age": "",
    "address": "",
@@ -497,7 +497,7 @@
    "free": false,
    "table_price": null,
    "tiers": [],
-   "ticket_url": "https://thebroadberry.com/event/corduroy-cadets-live-in-concert/richmond-music-hall/richmond-virginia/"
+   "ticket_url": "https://thebroadberry.com/event/corduroy-cadets-live-in-concert-w-wyatt-pike/richmond-music-hall/richmond-virginia/"
   },
   {
    "id": "bb-2027-01-30-limited-early-bird-tickets-available-blisspop-presents-hot-i",
