@@ -1,26 +1,9 @@
 {
- "updated": "2026-12-16T14:57:06-05:00",
+ "updated": "2026-12-17T11:28:13-05:00",
  "venues": [
   "Révéler"
  ],
  "events": [
-  {
-   "id": "reveler-2026-12-16-maddy-curtis-garen-dorsey-holiday-duets-7-00-pm",
-   "title": "Maddy Curtis & Garen Dorsey: Holiday Duets",
-   "date": "2026-12-16",
-   "doors": "",
-   "show_time": "7:00 PM",
-   "venue": "Révéler",
-   "url": "https://www.revelerexperiences.com/event/maddy-curtis-garen-dorsey-holiday-duets-12162026",
-   "kind": "m",
-   "age": "",
-   "address": "3108 W Cary St, Richmond, VA",
-   "price_display": "$15",
-   "free": false,
-   "table_price": null,
-   "tiers": [],
-   "ticket_url": "https://buytickets.at/reveler/2552402"
-  },
   {
    "id": "reveler-2026-12-17-sweet-potatoes-holiday-special-special-tribute-to-whitney-ho-8-00-pm",
    "title": "Sweet Potatoes Holiday Special Special Tribute To Whitney Houston",
@@ -32,7 +15,7 @@
    "kind": "m",
    "age": "",
    "address": "3108 W Cary St, Richmond, VA",
-   "price_display": "$20",
+   "price_display": "Sold out",
    "free": false,
    "table_price": null,
    "tiers": [],

@@ -1,26 +1,9 @@
 {
- "updated": "2026-12-16T14:58:24-05:00",
+ "updated": "2026-12-17T11:29:33-05:00",
  "venues": [
   "Northside Grille"
  ],
  "events": [
-  {
-   "id": "northside-2026-12-16-mackenzie-roark",
-   "title": "Mackenzie Roark",
-   "date": "2026-12-16",
-   "doors": "",
-   "show_time": "",
-   "venue": "Northside Grille",
-   "url": "https://www.thenorthsidegrille.com/band-calendar",
-   "kind": "m",
-   "age": "",
-   "address": "1217 Bellevue Ave, Richmond, VA",
-   "price_display": "Free",
-   "free": true,
-   "table_price": null,
-   "tiers": [],
-   "ticket_url": "https://www.thenorthsidegrille.com/band-calendar"
-  },
   {
    "id": "northside-2026-12-17-the-morning-glorys",
    "title": "The Morning Glorys",
