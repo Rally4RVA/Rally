@@ -1,45 +1,11 @@
 {
- "updated": "2026-12-17T11:25:38-05:00",
+ "updated": "2026-12-18T11:11:22-05:00",
  "venues": [
   "Richmond Music Hall",
   "The Broadberry",
   "Virginia Credit Union Live"
  ],
  "events": [
-  {
-   "id": "bb-2026-12-17-away-with-words-x-my-precious-solitude-harsh-intention",
-   "title": "AWAY WITH WORDS X MY PRECIOUS SOLITUDE, HARSH INTENTION",
-   "date": "2026-12-17",
-   "doors": "7:00 PM",
-   "show_time": "",
-   "venue": "Richmond Music Hall",
-   "url": "https://thebroadberry.com/event/away-with-words-x-my-precious-solitude-w-harsh-intention/richmond-music-hall/richmond-virginia/",
-   "kind": "m",
-   "age": "",
-   "address": "",
-   "price_display": "Pricier tickets",
-   "free": false,
-   "table_price": null,
-   "tiers": [],
-   "ticket_url": "https://thebroadberry.com/event/away-with-words-x-my-precious-solitude-w-harsh-intention/richmond-music-hall/richmond-virginia/"
-  },
-  {
-   "id": "bb-2026-12-17-santa-rave-18",
-   "title": "SANTA RAVE 🎅 (18+)",
-   "date": "2026-12-17",
-   "doors": "8:00 PM",
-   "show_time": "",
-   "venue": "The Broadberry",
-   "url": "https://thebroadberry.com/event/santa-rave-%f0%9f%8e%85-18-3/the-broadberry-2/richmond-virginia/",
-   "kind": "m",
-   "age": "18+",
-   "address": "",
-   "price_display": "Pricier tickets",
-   "free": false,
-   "table_price": null,
-   "tiers": [],
-   "ticket_url": "https://thebroadberry.com/event/santa-rave-%f0%9f%8e%85-18-3/the-broadberry-2/richmond-virginia/"
-  },
   {
    "id": "bb-2026-12-18-angela-autumn-clover-lynn",
    "title": "ANGELA AUTUMN, CLOVER-LYNN",
@@ -1013,7 +979,7 @@
    "id": "bb-2027-04-08-nero-s-day-at-disneyland-switch-angel",
    "title": "NERO’S DAY AT DISNEYLAND, SWITCH ANGEL",
    "date": "2027-04-08",
-   "doors": "1:30 PM",
+   "doors": "7:00 PM",
    "show_time": "",
    "venue": "Richmond Music Hall",
    "url": "https://thebroadberry.com/event/neros-day-at-disneyland-w-switch-angel/richmond-music-hall/richmond-virginia/",
@@ -1127,6 +1093,23 @@
    "table_price": null,
    "tiers": [],
    "ticket_url": "https://thebroadberry.com/event/cursive-happy-hollow-20th-anniversary-w-small-brown-bike/the-broadberry-2/richmond-virginia/"
+  },
+  {
+   "id": "bb-2027-05-05-soulfly-nailbomb-incite",
+   "title": "SOULFLY & NAILBOMB + INCITE",
+   "date": "2027-05-05",
+   "doors": "6:00 PM",
+   "show_time": "",
+   "venue": "The Broadberry",
+   "url": "https://thebroadberry.com/event/soulfly-nailbomb-incite/the-broadberry-2/richmond-virginia/",
+   "kind": "m",
+   "age": "",
+   "address": "",
+   "price_display": "Pricier tickets",
+   "free": false,
+   "table_price": null,
+   "tiers": [],
+   "ticket_url": "https://thebroadberry.com/event/soulfly-nailbomb-incite/the-broadberry-2/richmond-virginia/"
   },
   {
    "id": "bb-2027-05-11-76th-street",

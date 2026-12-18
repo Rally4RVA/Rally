@@ -1,58 +1,9 @@
 {
- "updated": "2026-12-17T11:25:15-05:00",
+ "updated": "2026-12-18T11:11:01-05:00",
  "venues": [
   "The Camel"
  ],
  "events": [
-  {
-   "id": "literary-open-mic-17-dec-815859",
-   "title": "Literary Open Mic",
-   "date": "2026-12-17",
-   "doors": "5:00 PM",
-   "show_time": "5:30 PM",
-   "venue": "The Camel",
-   "url": "https://www.thecamel.org/shows/literary-open-mic-17-dec-815859",
-   "kind": "m",
-   "age": "All Ages",
-   "address": "1621 West Broad Street, Richmond, VA, 23220, US",
-   "price_display": "",
-   "free": false,
-   "table_price": null,
-   "tiers": [],
-   "ticket_url": "https://app.opendate.io/confirms/815859/web_orders/new"
-  },
-  {
-   "id": "rebecca-porter-kai-crowe-getty-pressley-laton-17-dec",
-   "title": "Rebecca Porter, Kai Crowe-Getty, Pressley Laton",
-   "date": "2026-12-17",
-   "doors": "7:00 PM",
-   "show_time": "8:00 PM",
-   "venue": "The Camel",
-   "url": "https://www.thecamel.org/shows/rebecca-porter-kai-crowe-getty-pressley-laton-17-dec",
-   "kind": "m",
-   "age": "All Ages",
-   "address": "1621 West Broad Street, Richmond, VA, 23220, US",
-   "price_display": "$18.54 door",
-   "free": false,
-   "table_price": null,
-   "tiers": [
-    {
-     "name": "Day Of Show",
-     "base": 15.0,
-     "fee": 3.54,
-     "total": 18.54,
-     "status": ""
-    },
-    {
-     "name": "Advance (1)",
-     "base": 12.0,
-     "fee": 3.44,
-     "total": 15.44,
-     "status": "Sale ended"
-    }
-   ],
-   "ticket_url": "https://app.opendate.io/confirms/754499/web_orders/new"
-  },
   {
    "id": "beers-banjos-the-hot-seats-18-dec",
    "title": "Beers & Banjos: The Hot Seats",
@@ -62,20 +13,12 @@
    "venue": "The Camel",
    "url": "https://www.thecamel.org/shows/beers-banjos-the-hot-seats-18-dec",
    "kind": "m",
-   "age": "",
+   "age": "All Ages",
    "address": "1621 West Broad Street, Richmond, VA, 23220, US",
-   "price_display": "Free · $15 tables",
+   "price_display": "Free · tables sold out",
    "free": true,
    "table_price": 15.0,
-   "tiers": [
-    {
-     "name": "Seats up to 4",
-     "base": 18.54,
-     "fee": 0.0,
-     "total": 18.54,
-     "status": ""
-    }
-   ],
+   "tiers": [],
    "ticket_url": "https://app.opendate.io/confirms/806095/web_orders/new"
   },
   {
@@ -458,7 +401,15 @@
    "price_display": "Free · $15 tables",
    "free": true,
    "table_price": 15.0,
-   "tiers": [],
+   "tiers": [
+    {
+     "name": "Seats up to 4",
+     "base": 18.54,
+     "fee": 0.0,
+     "total": 18.54,
+     "status": ""
+    }
+   ],
    "ticket_url": "https://app.opendate.io/confirms/816203/web_orders/new"
   },
   {
@@ -582,7 +533,22 @@
    "price_display": "Free · $15 tables",
    "free": true,
    "table_price": 15.0,
-   "tiers": [],
+   "tiers": [
+    {
+     "name": "Seats up to 4",
+     "base": 18.54,
+     "fee": 0.0,
+     "total": 18.54,
+     "status": ""
+    },
+    {
+     "name": "Seats up to 5",
+     "base": 18.54,
+     "fee": 0.0,
+     "total": 18.54,
+     "status": ""
+    }
+   ],
    "ticket_url": "https://app.opendate.io/confirms/759208/web_orders/new"
   },
   {
@@ -770,6 +736,31 @@
    "ticket_url": "https://app.opendate.io/confirms/816201/web_orders/new"
   },
   {
+   "id": "benefit-show-for-safe-harbor-rva-w-lair-pesterer-cunt-punch-satanic-war-machine-07-feb",
+   "title": "Benefit show for Safe Harbor RVA w/ Lair, Pesterer, Cunt Punch, Satanic War Machine",
+   "date": "2027-02-07",
+   "doors": "6:00 PM",
+   "show_time": "7:00 PM",
+   "venue": "The Camel",
+   "url": "https://www.thecamel.org/shows/benefit-show-for-safe-harbor-rva-w-lair-pesterer-cunt-punch-satanic-war-machine-07-feb",
+   "kind": "m",
+   "age": "All Ages",
+   "address": "1621 West Broad Street, Richmond, VA, 23220, US",
+   "price_display": "$15.44",
+   "free": false,
+   "table_price": null,
+   "tiers": [
+    {
+     "name": "Advance",
+     "base": 12.0,
+     "fee": 3.44,
+     "total": 15.44,
+     "status": ""
+    }
+   ],
+   "ticket_url": "https://app.opendate.io/confirms/806393/web_orders/new"
+  },
+  {
    "id": "the-steppers-creek-mill-grass-co-coastal-plain-10-feb",
    "title": "The Steppers, Creek Mill Grass Co, Coastal Plain",
    "date": "2027-02-10",
@@ -832,6 +823,31 @@
     }
    ],
    "ticket_url": "https://app.opendate.io/confirms/814505/web_orders/new"
+  },
+  {
+   "id": "naysayer-animal-instinct-eliminators-spikepit-first-to-fight-18-feb",
+   "title": "Naysayer, No Idols, Animal Instinct, Eliminators, Spike Pit, First To Fight",
+   "date": "2027-02-18",
+   "doors": "7:00 PM",
+   "show_time": "7:30 PM",
+   "venue": "The Camel",
+   "url": "https://www.thecamel.org/shows/naysayer-animal-instinct-eliminators-spikepit-first-to-fight-18-feb",
+   "kind": "m",
+   "age": "All Ages",
+   "address": "1621 West Broad Street, Richmond, VA, 23220, US",
+   "price_display": "$18.54",
+   "free": false,
+   "table_price": null,
+   "tiers": [
+    {
+     "name": "Advance (1)",
+     "base": 15.0,
+     "fee": 3.54,
+     "total": 18.54,
+     "status": ""
+    }
+   ],
+   "ticket_url": "https://app.opendate.io/confirms/751669/web_orders/new"
   },
   {
    "id": "beers-and-banjos-garden-variety-string-band-19-feb",
@@ -1025,7 +1041,15 @@
    "price_display": "Free · $15 tables",
    "free": true,
    "table_price": 15.0,
-   "tiers": [],
+   "tiers": [
+    {
+     "name": "Seats up to 4",
+     "base": 18.54,
+     "fee": 0.0,
+     "total": 18.54,
+     "status": ""
+    }
+   ],
    "ticket_url": "https://app.opendate.io/confirms/816206/web_orders/new"
   },
   {
@@ -1141,7 +1165,15 @@
    "price_display": "Free · $15 tables",
    "free": true,
    "table_price": 15.0,
-   "tiers": [],
+   "tiers": [
+    {
+     "name": "Seats up to 4",
+     "base": 25.25,
+     "fee": 0.0,
+     "total": 25.25,
+     "status": ""
+    }
+   ],
    "ticket_url": "https://app.opendate.io/confirms/750117/web_orders/new"
   },
   {
@@ -1309,7 +1341,15 @@
    "price_display": "Free · $15 tables",
    "free": true,
    "table_price": 15.0,
-   "tiers": [],
+   "tiers": [
+    {
+     "name": "Seats up to 4",
+     "base": 18.54,
+     "fee": 0.0,
+     "total": 18.54,
+     "status": ""
+    }
+   ],
    "ticket_url": "https://app.opendate.io/confirms/816211/web_orders/new"
   },
   {
@@ -1322,7 +1362,7 @@
    "url": "https://www.thecamel.org/shows/beers-banjos-slack-family-band-03-sep",
    "kind": "m",
    "age": "",
-   "address": "",
+   "address": "1621 West Broad Street, Richmond, VA, 23220, US",
    "price_display": "Free · $15 tables",
    "free": true,
    "table_price": 15.0,
@@ -1377,7 +1417,15 @@
    "price_display": "Free · $15 tables",
    "free": true,
    "table_price": 15.0,
-   "tiers": [],
+   "tiers": [
+    {
+     "name": "Seats up to 4",
+     "base": 18.54,
+     "fee": 0.0,
+     "total": 18.54,
+     "status": ""
+    }
+   ],
    "ticket_url": "https://app.opendate.io/confirms/816212/web_orders/new"
   }
  ]

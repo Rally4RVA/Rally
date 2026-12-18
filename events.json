@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T11:31:00-05:00",
+ "updated": "2026-12-18T11:16:31-05:00",
  "venues": [
   "The Camel",
   "Cobra Cabana",
@@ -19,216 +19,6 @@
   "Bottoms Up Pizza"
  ],
  "events": [
-  {
-   "id": "northside-2026-12-17-the-morning-glorys",
-   "title": "The Morning Glorys",
-   "date": "2026-12-17",
-   "doors": "",
-   "show_time": "",
-   "venue": "Northside Grille",
-   "url": "https://www.thenorthsidegrille.com/band-calendar",
-   "kind": "m",
-   "age": "",
-   "address": "1217 Bellevue Ave, Richmond, VA",
-   "price_display": "Free",
-   "free": true,
-   "table_price": null,
-   "tiers": [],
-   "ticket_url": "https://www.thenorthsidegrille.com/band-calendar"
-  },
-  {
-   "id": "literary-open-mic-17-dec-815859",
-   "title": "Literary Open Mic",
-   "date": "2026-12-17",
-   "doors": "5:00 PM",
-   "show_time": "5:30 PM",
-   "venue": "The Camel",
-   "url": "https://www.thecamel.org/shows/literary-open-mic-17-dec-815859",
-   "kind": "m",
-   "age": "All Ages",
-   "address": "1621 West Broad Street, Richmond, VA, 23220, US",
-   "price_display": "",
-   "free": false,
-   "table_price": null,
-   "tiers": [],
-   "ticket_url": "https://app.opendate.io/confirms/815859/web_orders/new"
-  },
-  {
-   "id": "hardywood-2026-12-17-hardywood-presents-6-decades-of-the-dead-w-suggesting-rhythm",
-   "title": "Hardywood Presents -- 6 Decades Of The Dead, Suggesting Rhythm",
-   "date": "2026-12-17",
-   "doors": "",
-   "show_time": "6:00 PM",
-   "venue": "Hardywood",
-   "url": "https://www.hardywood.com/richmond-events/hardywood-presents-6-decades-of-the-dead-w-suggesting-rhythm-xcz9w-bydxc-9knfc-ga69d-27d73",
-   "kind": "o",
-   "age": "",
-   "address": "2410 Ownby Ln, Richmond, VA",
-   "price_display": "Free",
-   "free": true,
-   "table_price": null,
-   "tiers": [],
-   "ticket_url": "https://www.hardywood.com/richmond-events/hardywood-presents-6-decades-of-the-dead-w-suggesting-rhythm-xcz9w-bydxc-9knfc-ga69d-27d73"
-  },
-  {
-   "id": "mainline-2026-12-17-804-band",
-   "title": "804 Band",
-   "date": "2026-12-17",
-   "doors": "",
-   "show_time": "6:30 PM",
-   "venue": "Main Line Brewery",
-   "url": "https://www.mainlinerva.com/eventsatmainline/804-band-1",
-   "kind": "m",
-   "age": "",
-   "address": "1603 Ownby Ln, Richmond, VA",
-   "price_display": "Free",
-   "free": true,
-   "table_price": null,
-   "tiers": [],
-   "ticket_url": "https://www.mainlinerva.com/eventsatmainline/804-band-1"
-  },
-  {
-   "id": "bb-2026-12-17-away-with-words-x-my-precious-solitude-harsh-intention",
-   "title": "AWAY WITH WORDS X MY PRECIOUS SOLITUDE, HARSH INTENTION",
-   "date": "2026-12-17",
-   "doors": "7:00 PM",
-   "show_time": "",
-   "venue": "Richmond Music Hall",
-   "url": "https://thebroadberry.com/event/away-with-words-x-my-precious-solitude-w-harsh-intention/richmond-music-hall/richmond-virginia/",
-   "kind": "m",
-   "age": "",
-   "address": "",
-   "price_display": "Pricier tickets",
-   "free": false,
-   "table_price": null,
-   "tiers": [],
-   "ticket_url": "https://thebroadberry.com/event/away-with-words-x-my-precious-solitude-w-harsh-intention/richmond-music-hall/richmond-virginia/"
-  },
-  {
-   "id": "gallery5-2026-12-17-dumb-waiter-snack-truck-known-bloom",
-   "title": "Dumb Waiter, Snack Truck, Known Bloom",
-   "date": "2026-12-17",
-   "doors": "",
-   "show_time": "7:00 PM",
-   "venue": "Gallery5",
-   "url": "https://gallery5arts.org/calendar/dumb-waiter-snack-truck-known-bloom",
-   "kind": "m",
-   "age": "",
-   "address": "200 W Marshall St, Richmond, VA",
-   "price_display": "$12.51",
-   "free": false,
-   "table_price": null,
-   "tiers": [],
-   "ticket_url": "https://www.eventbrite.com/e/dumb-waiter-snack-truck-known-bloom-tickets-2006095770452"
-  },
-  {
-   "id": "rebecca-porter-kai-crowe-getty-pressley-laton-17-dec",
-   "title": "Rebecca Porter, Kai Crowe-Getty, Pressley Laton",
-   "date": "2026-12-17",
-   "doors": "7:00 PM",
-   "show_time": "8:00 PM",
-   "venue": "The Camel",
-   "url": "https://www.thecamel.org/shows/rebecca-porter-kai-crowe-getty-pressley-laton-17-dec",
-   "kind": "m",
-   "age": "All Ages",
-   "address": "1621 West Broad Street, Richmond, VA, 23220, US",
-   "price_display": "$18.54 door",
-   "free": false,
-   "table_price": null,
-   "tiers": [
-    {
-     "name": "Day Of Show",
-     "base": 15.0,
-     "fee": 3.54,
-     "total": 18.54,
-     "status": ""
-    },
-    {
-     "name": "Advance (1)",
-     "base": 12.0,
-     "fee": 3.44,
-     "total": 15.44,
-     "status": "Sale ended"
-    }
-   ],
-   "ticket_url": "https://app.opendate.io/confirms/754499/web_orders/new"
-  },
-  {
-   "id": "bb-2026-12-17-santa-rave-18",
-   "title": "SANTA RAVE 🎅 (18+)",
-   "date": "2026-12-17",
-   "doors": "8:00 PM",
-   "show_time": "",
-   "venue": "The Broadberry",
-   "url": "https://thebroadberry.com/event/santa-rave-%f0%9f%8e%85-18-3/the-broadberry-2/richmond-virginia/",
-   "kind": "m",
-   "age": "18+",
-   "address": "",
-   "price_display": "Pricier tickets",
-   "free": false,
-   "table_price": null,
-   "tiers": [],
-   "ticket_url": "https://thebroadberry.com/event/santa-rave-%f0%9f%8e%85-18-3/the-broadberry-2/richmond-virginia/"
-  },
-  {
-   "id": "bandito-2026-12-17-blisters-evil-eye-auto-icon",
-   "title": "Blisters, Evil Eye, Auto-Icon",
-   "date": "2026-12-17",
-   "doors": "7:00 PM",
-   "show_time": "8:00 PM",
-   "venue": "Bandito's Burrito Lounge",
-   "url": "https://app.opendate.io/e/blisters-evil-eye-auto-icon-december-17-2026-817006",
-   "kind": "m",
-   "age": "18+",
-   "address": "2905 Patterson Ave, Richmond, VA",
-   "price_display": "$12 door",
-   "free": false,
-   "table_price": null,
-   "tiers": [
-    {
-     "name": "Doors 7pm // Show 8pm",
-     "base": 12.0,
-     "fee": 0.0,
-     "total": 12.0,
-     "status": ""
-    }
-   ],
-   "ticket_url": "https://app.opendate.io/e/blisters-evil-eye-auto-icon-december-17-2026-817006"
-  },
-  {
-   "id": "reveler-2026-12-17-sweet-potatoes-holiday-special-special-tribute-to-whitney-ho-8-00-pm",
-   "title": "Sweet Potatoes Holiday Special Special Tribute To Whitney Houston",
-   "date": "2026-12-17",
-   "doors": "",
-   "show_time": "8:00 PM",
-   "venue": "Révéler",
-   "url": "https://www.revelerexperiences.com/event/sweet-potatoes-holiday-special-2026",
-   "kind": "m",
-   "age": "",
-   "address": "3108 W Cary St, Richmond, VA",
-   "price_display": "Sold out",
-   "free": false,
-   "table_price": null,
-   "tiers": [],
-   "ticket_url": "https://buytickets.at/reveler/2544036"
-  },
-  {
-   "id": "gettight-2026-12-17-house-night-elliott-10-00-pm",
-   "title": "HOUSE NIGHT: ELLIOTT",
-   "date": "2026-12-17",
-   "doors": "",
-   "show_time": "10:00 PM",
-   "venue": "The Get Tight Lounge",
-   "url": "https://calendar.gettightrva.com/shows/house-night-elliott-17-dec",
-   "kind": "m",
-   "age": "21+",
-   "address": "Richmond, VA",
-   "price_display": "Free",
-   "free": true,
-   "table_price": null,
-   "tiers": [],
-   "ticket_url": "https://calendar.gettightrva.com/shows/house-night-elliott-17-dec"
-  },
   {
    "id": "northside-2026-12-18-melrose-eve-mike-gales-the-warriorz",
    "title": "Melrose Eve, Mike Gales & the Warriorz",
@@ -289,20 +79,12 @@
    "venue": "The Camel",
    "url": "https://www.thecamel.org/shows/beers-banjos-the-hot-seats-18-dec",
    "kind": "m",
-   "age": "",
+   "age": "All Ages",
    "address": "1621 West Broad Street, Richmond, VA, 23220, US",
-   "price_display": "Free · $15 tables",
+   "price_display": "Free · tables sold out",
    "free": true,
    "table_price": 15.0,
-   "tiers": [
-    {
-     "name": "Seats up to 4",
-     "base": 18.54,
-     "fee": 0.0,
-     "total": 18.54,
-     "status": ""
-    }
-   ],
+   "tiers": [],
    "ticket_url": "https://app.opendate.io/confirms/806095/web_orders/new"
   },
   {
@@ -1659,6 +1441,23 @@
    "ticket_url": "https://shotgun.live/en/events/colored-craig-nye"
   },
   {
+   "id": "recurring-bottomsuppizza-2027-01-01",
+   "title": "Live music (see Instagram for the band)",
+   "date": "2027-01-01",
+   "doors": "",
+   "show_time": "",
+   "venue": "Bottoms Up Pizza",
+   "url": "https://www.instagram.com/bottomsuppizza/",
+   "kind": "m",
+   "age": "",
+   "address": "1700 Dock St, Richmond, VA",
+   "price_display": "Free",
+   "free": true,
+   "table_price": null,
+   "tiers": [],
+   "ticket_url": "https://www.instagram.com/bottomsuppizza/"
+  },
+  {
    "id": "mainline-2027-01-01-blue-years-day",
    "title": "Blue Years Day",
    "date": "2027-01-01",
@@ -1959,7 +1758,15 @@
    "price_display": "Free · $15 tables",
    "free": true,
    "table_price": 15.0,
-   "tiers": [],
+   "tiers": [
+    {
+     "name": "Seats up to 4",
+     "base": 18.54,
+     "fee": 0.0,
+     "total": 18.54,
+     "status": ""
+    }
+   ],
    "ticket_url": "https://app.opendate.io/confirms/816203/web_orders/new"
   },
   {
@@ -2227,7 +2034,22 @@
    "price_display": "Free · $15 tables",
    "free": true,
    "table_price": 15.0,
-   "tiers": [],
+   "tiers": [
+    {
+     "name": "Seats up to 4",
+     "base": 18.54,
+     "fee": 0.0,
+     "total": 18.54,
+     "status": ""
+    },
+    {
+     "name": "Seats up to 5",
+     "base": 18.54,
+     "fee": 0.0,
+     "total": 18.54,
+     "status": ""
+    }
+   ],
    "ticket_url": "https://app.opendate.io/confirms/759208/web_orders/new"
   },
   {
@@ -2499,6 +2321,23 @@
    "table_price": null,
    "tiers": [],
    "ticket_url": "https://thebroadberry.com/event/shrek-rave-18-5/the-broadberry-2/richmond-virginia/"
+  },
+  {
+   "id": "reveler-2027-01-23-miramar-",
+   "title": "Miramar",
+   "date": "2027-01-23",
+   "doors": "",
+   "show_time": "",
+   "venue": "Révéler",
+   "url": "https://www.revelerexperiences.com/event/miramar-01232027",
+   "kind": "m",
+   "age": "",
+   "address": "3108 W Cary St, Richmond, VA",
+   "price_display": "$20",
+   "free": false,
+   "table_price": null,
+   "tiers": [],
+   "ticket_url": "https://buytickets.at/reveler/2592622"
   },
   {
    "id": "bb-2027-01-23-gaffer",
@@ -3026,6 +2865,31 @@
    "ticket_url": "https://thebroadberry.com/event/heated-dance-party-the-ultimate-rivalry-night-18/richmond-music-hall/richmond-virginia/"
   },
   {
+   "id": "benefit-show-for-safe-harbor-rva-w-lair-pesterer-cunt-punch-satanic-war-machine-07-feb",
+   "title": "Benefit show for Safe Harbor RVA w/ Lair, Pesterer, Cunt Punch, Satanic War Machine",
+   "date": "2027-02-07",
+   "doors": "6:00 PM",
+   "show_time": "7:00 PM",
+   "venue": "The Camel",
+   "url": "https://www.thecamel.org/shows/benefit-show-for-safe-harbor-rva-w-lair-pesterer-cunt-punch-satanic-war-machine-07-feb",
+   "kind": "m",
+   "age": "All Ages",
+   "address": "1621 West Broad Street, Richmond, VA, 23220, US",
+   "price_display": "$15.44",
+   "free": false,
+   "table_price": null,
+   "tiers": [
+    {
+     "name": "Advance",
+     "base": 12.0,
+     "fee": 3.44,
+     "total": 15.44,
+     "status": ""
+    }
+   ],
+   "ticket_url": "https://app.opendate.io/confirms/806393/web_orders/new"
+  },
+  {
    "id": "bb-2027-02-07-penelope-road-arts-fishing-club",
    "title": "PENELOPE ROAD, ARTS FISHING CLUB",
    "date": "2027-02-07",
@@ -3232,6 +3096,31 @@
    "table_price": null,
    "tiers": [],
    "ticket_url": "https://thebroadberry.com/event/concrete-x-selias-winter-of-oppression-tour/richmond-music-hall/richmond-virginia/"
+  },
+  {
+   "id": "naysayer-animal-instinct-eliminators-spikepit-first-to-fight-18-feb",
+   "title": "Naysayer, No Idols, Animal Instinct, Eliminators, Spike Pit, First To Fight",
+   "date": "2027-02-18",
+   "doors": "7:00 PM",
+   "show_time": "7:30 PM",
+   "venue": "The Camel",
+   "url": "https://www.thecamel.org/shows/naysayer-animal-instinct-eliminators-spikepit-first-to-fight-18-feb",
+   "kind": "m",
+   "age": "All Ages",
+   "address": "1621 West Broad Street, Richmond, VA, 23220, US",
+   "price_display": "$18.54",
+   "free": false,
+   "table_price": null,
+   "tiers": [
+    {
+     "name": "Advance (1)",
+     "base": 15.0,
+     "fee": 3.54,
+     "total": 18.54,
+     "status": ""
+    }
+   ],
+   "ticket_url": "https://app.opendate.io/confirms/751669/web_orders/new"
   },
   {
    "id": "beers-and-banjos-garden-variety-string-band-19-feb",
@@ -3646,7 +3535,15 @@
    "price_display": "Free · $15 tables",
    "free": true,
    "table_price": 15.0,
-   "tiers": [],
+   "tiers": [
+    {
+     "name": "Seats up to 4",
+     "base": 18.54,
+     "fee": 0.0,
+     "total": 18.54,
+     "status": ""
+    }
+   ],
    "ticket_url": "https://app.opendate.io/confirms/816206/web_orders/new"
   },
   {
@@ -3707,6 +3604,23 @@
     }
    ],
    "ticket_url": "https://app.opendate.io/confirms/746797/web_orders/new"
+  },
+  {
+   "id": "reveler-2027-03-07-charlie-hunter-ella-feingold-featuring-drummer-charles-hayne-",
+   "title": "Charlie Hunter & Ella Feingold Featuring Drummer Charles Haynes",
+   "date": "2027-03-07",
+   "doors": "",
+   "show_time": "",
+   "venue": "Révéler",
+   "url": "https://www.revelerexperiences.com/event/charlie-hunter-ella-feingold-03072027",
+   "kind": "m",
+   "age": "",
+   "address": "3108 W Cary St, Richmond, VA",
+   "price_display": "$30",
+   "free": false,
+   "table_price": null,
+   "tiers": [],
+   "ticket_url": "https://buytickets.at/reveler/2590981"
   },
   {
    "id": "canalclub-2027-03-08-rev3rent-mauled-destroy-all-humans-displaced",
@@ -4149,23 +4063,6 @@
    "ticket_url": "https://thebroadberry.com/event/robbie-fulks/richmond-music-hall/richmond-virginia/"
   },
   {
-   "id": "bb-2027-04-08-nero-s-day-at-disneyland-switch-angel",
-   "title": "NERO’S DAY AT DISNEYLAND, SWITCH ANGEL",
-   "date": "2027-04-08",
-   "doors": "1:30 PM",
-   "show_time": "",
-   "venue": "Richmond Music Hall",
-   "url": "https://thebroadberry.com/event/neros-day-at-disneyland-w-switch-angel/richmond-music-hall/richmond-virginia/",
-   "kind": "m",
-   "age": "",
-   "address": "",
-   "price_display": "Pricier tickets",
-   "free": false,
-   "table_price": null,
-   "tiers": [],
-   "ticket_url": "https://thebroadberry.com/event/neros-day-at-disneyland-w-switch-angel/richmond-music-hall/richmond-virginia/"
-  },
-  {
    "id": "canalclub-2027-04-08-carnifex-left-to-suffer-crown-magnetar-pathology-the-crimson",
    "title": "CARNIFEX, Left To Suffer, Crown Magnetar, Pathology, The Crimson Armada",
    "date": "2027-04-08",
@@ -4181,6 +4078,23 @@
    "table_price": null,
    "tiers": [],
    "ticket_url": "https://www.tixr.com/groups/thecanalclub/events/carnifex-217979"
+  },
+  {
+   "id": "bb-2027-04-08-nero-s-day-at-disneyland-switch-angel",
+   "title": "NERO’S DAY AT DISNEYLAND, SWITCH ANGEL",
+   "date": "2027-04-08",
+   "doors": "7:00 PM",
+   "show_time": "",
+   "venue": "Richmond Music Hall",
+   "url": "https://thebroadberry.com/event/neros-day-at-disneyland-w-switch-angel/richmond-music-hall/richmond-virginia/",
+   "kind": "m",
+   "age": "",
+   "address": "",
+   "price_display": "Pricier tickets",
+   "free": false,
+   "table_price": null,
+   "tiers": [],
+   "ticket_url": "https://thebroadberry.com/event/neros-day-at-disneyland-w-switch-angel/richmond-music-hall/richmond-virginia/"
   },
   {
    "id": "bb-2027-04-11-james-mcmurtry-the-martial-law-review-bettysoo",
@@ -4272,7 +4186,15 @@
    "price_display": "Free · $15 tables",
    "free": true,
    "table_price": 15.0,
-   "tiers": [],
+   "tiers": [
+    {
+     "name": "Seats up to 4",
+     "base": 25.25,
+     "fee": 0.0,
+     "total": 25.25,
+     "status": ""
+    }
+   ],
    "ticket_url": "https://app.opendate.io/confirms/750117/web_orders/new"
   },
   {
@@ -4434,6 +4356,23 @@
    "table_price": null,
    "tiers": [],
    "ticket_url": "https://thebroadberry.com/event/cursive-happy-hollow-20th-anniversary-w-small-brown-bike/the-broadberry-2/richmond-virginia/"
+  },
+  {
+   "id": "bb-2027-05-05-soulfly-nailbomb-incite",
+   "title": "SOULFLY & NAILBOMB + INCITE",
+   "date": "2027-05-05",
+   "doors": "6:00 PM",
+   "show_time": "",
+   "venue": "The Broadberry",
+   "url": "https://thebroadberry.com/event/soulfly-nailbomb-incite/the-broadberry-2/richmond-virginia/",
+   "kind": "m",
+   "age": "",
+   "address": "",
+   "price_display": "Pricier tickets",
+   "free": false,
+   "table_price": null,
+   "tiers": [],
+   "ticket_url": "https://thebroadberry.com/event/soulfly-nailbomb-incite/the-broadberry-2/richmond-virginia/"
   },
   {
    "id": "shayfer-james-w-candi-carpenter-06-may",
@@ -4678,7 +4617,15 @@
    "price_display": "Free · $15 tables",
    "free": true,
    "table_price": 15.0,
-   "tiers": [],
+   "tiers": [
+    {
+     "name": "Seats up to 4",
+     "base": 18.54,
+     "fee": 0.0,
+     "total": 18.54,
+     "status": ""
+    }
+   ],
    "ticket_url": "https://app.opendate.io/confirms/816211/web_orders/new"
   },
   {
@@ -4691,7 +4638,7 @@
    "url": "https://www.thecamel.org/shows/beers-banjos-slack-family-band-03-sep",
    "kind": "m",
    "age": "",
-   "address": "",
+   "address": "1621 West Broad Street, Richmond, VA, 23220, US",
    "price_display": "Free · $15 tables",
    "free": true,
    "table_price": 15.0,
@@ -4763,7 +4710,15 @@
    "price_display": "Free · $15 tables",
    "free": true,
    "table_price": 15.0,
-   "tiers": [],
+   "tiers": [
+    {
+     "name": "Seats up to 4",
+     "base": 18.54,
+     "fee": 0.0,
+     "total": 18.54,
+     "status": ""
+    }
+   ],
    "ticket_url": "https://app.opendate.io/confirms/816212/web_orders/new"
   }
  ]

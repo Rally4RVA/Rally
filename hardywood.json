@@ -1,26 +1,9 @@
 {
- "updated": "2026-12-17T11:26:23-05:00",
+ "updated": "2026-12-18T11:12:02-05:00",
  "venues": [
   "Hardywood"
  ],
  "events": [
-  {
-   "id": "hardywood-2026-12-17-hardywood-presents-6-decades-of-the-dead-w-suggesting-rhythm",
-   "title": "Hardywood Presents -- 6 Decades Of The Dead, Suggesting Rhythm",
-   "date": "2026-12-17",
-   "doors": "",
-   "show_time": "6:00 PM",
-   "venue": "Hardywood",
-   "url": "https://www.hardywood.com/richmond-events/hardywood-presents-6-decades-of-the-dead-w-suggesting-rhythm-xcz9w-bydxc-9knfc-ga69d-27d73",
-   "kind": "o",
-   "age": "",
-   "address": "2410 Ownby Ln, Richmond, VA",
-   "price_display": "Free",
-   "free": true,
-   "table_price": null,
-   "tiers": [],
-   "ticket_url": "https://www.hardywood.com/richmond-events/hardywood-presents-6-decades-of-the-dead-w-suggesting-rhythm-xcz9w-bydxc-9knfc-ga69d-27d73"
-  },
   {
    "id": "hardywood-2026-12-20-artisan-christmas-market",
    "title": "Artisan Christmas Market",

@@ -1,26 +1,9 @@
 {
- "updated": "2026-12-17T11:27:27-05:00",
+ "updated": "2026-12-18T11:13:02-05:00",
  "venues": [
   "The Get Tight Lounge"
  ],
  "events": [
-  {
-   "id": "gettight-2026-12-17-house-night-elliott-10-00-pm",
-   "title": "HOUSE NIGHT: ELLIOTT",
-   "date": "2026-12-17",
-   "doors": "",
-   "show_time": "10:00 PM",
-   "venue": "The Get Tight Lounge",
-   "url": "https://calendar.gettightrva.com/shows/house-night-elliott-17-dec",
-   "kind": "m",
-   "age": "21+",
-   "address": "Richmond, VA",
-   "price_display": "Free",
-   "free": true,
-   "table_price": null,
-   "tiers": [],
-   "ticket_url": "https://calendar.gettightrva.com/shows/house-night-elliott-17-dec"
-  },
   {
    "id": "gettight-2026-12-18-dj-skeme-richards-9-00-pm",
    "title": "DJ SKEME RICHARDS",

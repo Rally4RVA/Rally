@@ -1,34 +1,9 @@
 {
- "updated": "2026-12-17T11:27:16-05:00",
+ "updated": "2026-12-18T11:12:51-05:00",
  "venues": [
   "Bandito's Burrito Lounge"
  ],
  "events": [
-  {
-   "id": "bandito-2026-12-17-blisters-evil-eye-auto-icon",
-   "title": "Blisters, Evil Eye, Auto-Icon",
-   "date": "2026-12-17",
-   "doors": "7:00 PM",
-   "show_time": "8:00 PM",
-   "venue": "Bandito's Burrito Lounge",
-   "url": "https://app.opendate.io/e/blisters-evil-eye-auto-icon-december-17-2026-817006",
-   "kind": "m",
-   "age": "18+",
-   "address": "2905 Patterson Ave, Richmond, VA",
-   "price_display": "$12 door",
-   "free": false,
-   "table_price": null,
-   "tiers": [
-    {
-     "name": "Doors 7pm // Show 8pm",
-     "base": 12.0,
-     "fee": 0.0,
-     "total": 12.0,
-     "status": ""
-    }
-   ],
-   "ticket_url": "https://app.opendate.io/e/blisters-evil-eye-auto-icon-december-17-2026-817006"
-  },
   {
    "id": "bandito-2026-12-20-i-regret-nothing-strip-mall-cop-cigarette-wizards-text-me-by",
    "title": "I Regret Nothing, Strip Mall Cop, Cigarette Wizards, Text Me By 12",

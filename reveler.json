@@ -1,26 +1,9 @@
 {
- "updated": "2026-12-17T11:28:13-05:00",
+ "updated": "2026-12-18T11:13:48-05:00",
  "venues": [
   "Révéler"
  ],
  "events": [
-  {
-   "id": "reveler-2026-12-17-sweet-potatoes-holiday-special-special-tribute-to-whitney-ho-8-00-pm",
-   "title": "Sweet Potatoes Holiday Special Special Tribute To Whitney Houston",
-   "date": "2026-12-17",
-   "doors": "",
-   "show_time": "8:00 PM",
-   "venue": "Révéler",
-   "url": "https://www.revelerexperiences.com/event/sweet-potatoes-holiday-special-2026",
-   "kind": "m",
-   "age": "",
-   "address": "3108 W Cary St, Richmond, VA",
-   "price_display": "Sold out",
-   "free": false,
-   "table_price": null,
-   "tiers": [],
-   "ticket_url": "https://buytickets.at/reveler/2544036"
-  },
   {
    "id": "reveler-2026-12-18-a-soulful-christmas-ronee-martin-taquan-wyatt-8-00-pm",
    "title": "A Soulful Christmas: Ronee Martin + Taquan Wyatt",
@@ -430,6 +413,23 @@
    "ticket_url": "https://buytickets.at/reveler/2554297"
   },
   {
+   "id": "reveler-2027-01-23-miramar-",
+   "title": "Miramar",
+   "date": "2027-01-23",
+   "doors": "",
+   "show_time": "",
+   "venue": "Révéler",
+   "url": "https://www.revelerexperiences.com/event/miramar-01232027",
+   "kind": "m",
+   "age": "",
+   "address": "3108 W Cary St, Richmond, VA",
+   "price_display": "$20",
+   "free": false,
+   "table_price": null,
+   "tiers": [],
+   "ticket_url": "https://buytickets.at/reveler/2592622"
+  },
+  {
    "id": "reveler-2027-01-29-skydog-unplugged-",
    "title": "Skydog Unplugged",
    "date": "2027-01-29",
@@ -479,6 +479,23 @@
    "table_price": null,
    "tiers": [],
    "ticket_url": "https://buytickets.at/reveler/2552460"
+  },
+  {
+   "id": "reveler-2027-03-07-charlie-hunter-ella-feingold-featuring-drummer-charles-hayne-",
+   "title": "Charlie Hunter & Ella Feingold Featuring Drummer Charles Haynes",
+   "date": "2027-03-07",
+   "doors": "",
+   "show_time": "",
+   "venue": "Révéler",
+   "url": "https://www.revelerexperiences.com/event/charlie-hunter-ella-feingold-03072027",
+   "kind": "m",
+   "age": "",
+   "address": "3108 W Cary St, Richmond, VA",
+   "price_display": "$30",
+   "free": false,
+   "table_price": null,
+   "tiers": [],
+   "ticket_url": "https://buytickets.at/reveler/2590981"
   }
  ]
 }

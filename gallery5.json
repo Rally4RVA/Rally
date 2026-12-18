@@ -1,26 +1,9 @@
 {
- "updated": "2026-12-17T11:26:14-05:00",
+ "updated": "2026-12-18T11:11:53-05:00",
  "venues": [
   "Gallery5"
  ],
  "events": [
-  {
-   "id": "gallery5-2026-12-17-dumb-waiter-snack-truck-known-bloom",
-   "title": "Dumb Waiter, Snack Truck, Known Bloom",
-   "date": "2026-12-17",
-   "doors": "",
-   "show_time": "7:00 PM",
-   "venue": "Gallery5",
-   "url": "https://gallery5arts.org/calendar/dumb-waiter-snack-truck-known-bloom",
-   "kind": "m",
-   "age": "",
-   "address": "200 W Marshall St, Richmond, VA",
-   "price_display": "$12.51",
-   "free": false,
-   "table_price": null,
-   "tiers": [],
-   "ticket_url": "https://www.eventbrite.com/e/dumb-waiter-snack-truck-known-bloom-tickets-2006095770452"
-  },
   {
    "id": "gallery5-2026-12-18-creative-community-happy-hour",
    "title": "Creative Community Happy Hour!",
