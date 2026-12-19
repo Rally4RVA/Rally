@@ -1,26 +1,9 @@
 {
- "updated": "2026-12-18T11:14:58-05:00",
+ "updated": "2026-12-19T10:32:53-05:00",
  "venues": [
   "The Canal Club"
  ],
  "events": [
-  {
-   "id": "canalclub-2026-12-18-gimme-gimme-disco",
-   "title": "GIMME GIMME DISCO",
-   "date": "2026-12-18",
-   "doors": "8:00 PM",
-   "show_time": "8:30 PM",
-   "venue": "The Canal Club",
-   "url": "https://www.tixr.com/groups/thecanalclub/events/gimme-gimme-disco-214021",
-   "kind": "m",
-   "age": "",
-   "address": "Richmond, VA",
-   "price_display": "",
-   "free": false,
-   "table_price": null,
-   "tiers": [],
-   "ticket_url": "https://www.tixr.com/groups/thecanalclub/events/gimme-gimme-disco-214021"
-  },
   {
    "id": "canalclub-2027-01-09-depeche-mode-and-cure-tribute-night-burn-the-cure-experience",
    "title": "DEPECHE MODE AND CURE TRIBUTE NIGHT, Burn, the Cure experience",
@@ -292,6 +275,23 @@
    "table_price": null,
    "tiers": [],
    "ticket_url": "https://www.tixr.com/groups/thecanalclub/events/versus-me-217709"
+  },
+  {
+   "id": "canalclub-2027-03-20-the-emo-night-tour",
+   "title": "THE EMO NIGHT TOUR",
+   "date": "2027-03-20",
+   "doors": "8:00 PM",
+   "show_time": "8:00 PM",
+   "venue": "The Canal Club",
+   "url": "https://www.tixr.com/groups/thecanalclub/events/the-emo-night-tour-219438",
+   "kind": "m",
+   "age": "",
+   "address": "Richmond, VA",
+   "price_display": "",
+   "free": false,
+   "table_price": null,
+   "tiers": [],
+   "ticket_url": "https://www.tixr.com/groups/thecanalclub/events/the-emo-night-tour-219438"
   },
   {
    "id": "canalclub-2027-03-21-melrose-avenue-nate-vickers-bailey-spinn-v-mpp",

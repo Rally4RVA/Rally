@@ -1,26 +1,9 @@
 {
- "updated": "2026-12-18T11:13:48-05:00",
+ "updated": "2026-12-19T10:31:42-05:00",
  "venues": [
   "Révéler"
  ],
  "events": [
-  {
-   "id": "reveler-2026-12-18-a-soulful-christmas-ronee-martin-taquan-wyatt-8-00-pm",
-   "title": "A Soulful Christmas: Ronee Martin + Taquan Wyatt",
-   "date": "2026-12-18",
-   "doors": "",
-   "show_time": "8:00 PM",
-   "venue": "Révéler",
-   "url": "https://www.revelerexperiences.com/event/a-soulful-christmas-ronee-martin-taquan-wyatt-122026",
-   "kind": "m",
-   "age": "",
-   "address": "3108 W Cary St, Richmond, VA",
-   "price_display": "Sold out",
-   "free": false,
-   "table_price": null,
-   "tiers": [],
-   "ticket_url": "https://buytickets.at/reveler/2501047"
-  },
   {
    "id": "reveler-2026-12-19-richmond-synth-collective-3-00-pm",
    "title": "Richmond Synth Collective",
@@ -462,6 +445,23 @@
    "table_price": null,
    "tiers": [],
    "ticket_url": "https://buytickets.at/reveler/2557417"
+  },
+  {
+   "id": "reveler-2027-02-21-dan-white-mark-lettieri-",
+   "title": "Dan White + Mark Lettieri",
+   "date": "2027-02-21",
+   "doors": "",
+   "show_time": "",
+   "venue": "Révéler",
+   "url": "https://www.revelerexperiences.com/event/dan-white-mark-lettieri-02212027",
+   "kind": "m",
+   "age": "",
+   "address": "3108 W Cary St, Richmond, VA",
+   "price_display": "$35",
+   "free": false,
+   "table_price": null,
+   "tiers": [],
+   "ticket_url": "https://buytickets.at/reveler/2592727"
   },
   {
    "id": "reveler-2027-02-26-sam-fribush-organ-trio-",

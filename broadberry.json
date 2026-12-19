@@ -1,45 +1,11 @@
 {
- "updated": "2026-12-18T11:11:22-05:00",
+ "updated": "2026-12-19T10:29:13-05:00",
  "venues": [
   "Richmond Music Hall",
   "The Broadberry",
   "Virginia Credit Union Live"
  ],
  "events": [
-  {
-   "id": "bb-2026-12-18-angela-autumn-clover-lynn",
-   "title": "ANGELA AUTUMN, CLOVER-LYNN",
-   "date": "2026-12-18",
-   "doors": "7:00 PM",
-   "show_time": "",
-   "venue": "Richmond Music Hall",
-   "url": "https://thebroadberry.com/event/angela-autumn-w-clover-lynn/richmond-music-hall/richmond-virginia/",
-   "kind": "m",
-   "age": "",
-   "address": "",
-   "price_display": "Pricier tickets",
-   "free": false,
-   "table_price": null,
-   "tiers": [],
-   "ticket_url": "https://thebroadberry.com/event/angela-autumn-w-clover-lynn/richmond-music-hall/richmond-virginia/"
-  },
-  {
-   "id": "bb-2026-12-18-jack-leon-the-sugar-hollows",
-   "title": "JACK LEON, THE SUGAR HOLLOWS",
-   "date": "2026-12-18",
-   "doors": "7:00 PM",
-   "show_time": "",
-   "venue": "The Broadberry",
-   "url": "https://thebroadberry.com/event/jack-leon-w-the-sugar-hollows/the-broadberry-2/richmond-virginia/",
-   "kind": "m",
-   "age": "",
-   "address": "",
-   "price_display": "Pricier tickets",
-   "free": false,
-   "table_price": null,
-   "tiers": [],
-   "ticket_url": "https://thebroadberry.com/event/jack-leon-w-the-sugar-hollows/the-broadberry-2/richmond-virginia/"
-  },
   {
    "id": "bb-2026-12-19-jeddy-knox-the-late-night-jd-morrow",
    "title": "JEDDY KNOX & THE LATE NIGHT, JD MORROW",
