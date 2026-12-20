@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T10:34:27-05:00",
+ "updated": "2026-12-20T10:45:08-05:00",
  "venues": [
   "The Camel",
   "Cobra Cabana",
@@ -19,242 +19,6 @@
   "Bottoms Up Pizza"
  ],
  "events": [
-  {
-   "id": "northside-2026-12-19-ant-the-symbol",
-   "title": "Ant the Symbol",
-   "date": "2026-12-19",
-   "doors": "",
-   "show_time": "",
-   "venue": "Northside Grille",
-   "url": "https://www.thenorthsidegrille.com/band-calendar",
-   "kind": "m",
-   "age": "",
-   "address": "1217 Bellevue Ave, Richmond, VA",
-   "price_display": "Free",
-   "free": true,
-   "table_price": null,
-   "tiers": [],
-   "ticket_url": "https://www.thenorthsidegrille.com/band-calendar"
-  },
-  {
-   "id": "recurring-bottomsuppizza-2026-12-19",
-   "title": "Live music (see Instagram for the band)",
-   "date": "2026-12-19",
-   "doors": "",
-   "show_time": "",
-   "venue": "Bottoms Up Pizza",
-   "url": "https://www.instagram.com/bottomsuppizza/",
-   "kind": "m",
-   "age": "",
-   "address": "1700 Dock St, Richmond, VA",
-   "price_display": "Free",
-   "free": true,
-   "table_price": null,
-   "tiers": [],
-   "ticket_url": "https://www.instagram.com/bottomsuppizza/"
-  },
-  {
-   "id": "mainline-2026-12-19-bill-downing-and-friends",
-   "title": "Bill Downing and Friends",
-   "date": "2026-12-19",
-   "doors": "",
-   "show_time": "2:00 PM",
-   "venue": "Main Line Brewery",
-   "url": "https://www.mainlinerva.com/eventsatmainline/bill-downing-and-friends",
-   "kind": "m",
-   "age": "",
-   "address": "1603 Ownby Ln, Richmond, VA",
-   "price_display": "Free",
-   "free": true,
-   "table_price": null,
-   "tiers": [],
-   "ticket_url": "https://www.mainlinerva.com/eventsatmainline/bill-downing-and-friends"
-  },
-  {
-   "id": "reveler-2026-12-19-richmond-synth-collective-3-00-pm",
-   "title": "Richmond Synth Collective",
-   "date": "2026-12-19",
-   "doors": "",
-   "show_time": "3:00 PM",
-   "venue": "Révéler",
-   "url": "https://www.revelerexperiences.com/event/richmond-synth-collective-12192026",
-   "kind": "m",
-   "age": "",
-   "address": "3108 W Cary St, Richmond, VA",
-   "price_display": "Free",
-   "free": true,
-   "table_price": null,
-   "tiers": [],
-   "ticket_url": "https://buytickets.at/reveler/2492475"
-  },
-  {
-   "id": "bb-2026-12-19-jeddy-knox-the-late-night-jd-morrow",
-   "title": "JEDDY KNOX & THE LATE NIGHT, JD MORROW",
-   "date": "2026-12-19",
-   "doors": "7:00 PM",
-   "show_time": "",
-   "venue": "Richmond Music Hall",
-   "url": "https://thebroadberry.com/event/jeddy-knox-the-late-night-w-jd-morrow/richmond-music-hall/richmond-virginia/",
-   "kind": "m",
-   "age": "",
-   "address": "",
-   "price_display": "Pricier tickets",
-   "free": false,
-   "table_price": null,
-   "tiers": [],
-   "ticket_url": "https://thebroadberry.com/event/jeddy-knox-the-late-night-w-jd-morrow/richmond-music-hall/richmond-virginia/"
-  },
-  {
-   "id": "bb-2026-12-19-benefitting-supernova-alliance-skalidays-2026-feat-murphy-s-",
-   "title": "Benefitting Supernova Alliance SKALIDAYS 2026 FEAT. MURPHY’S KIDS, CHRIS MURRAY, FUN SIZE, STEELBOY, AND DJ DON CHIRASI",
-   "date": "2026-12-19",
-   "doors": "7:00 PM",
-   "show_time": "",
-   "venue": "The Broadberry",
-   "url": "https://thebroadberry.com/event/skalidays-2026-feat-murphys-kids-chris-murray-fun-size-steelboy-and-dj-don-chirasi/the-broadberry-2/richmond-virginia/",
-   "kind": "m",
-   "age": "",
-   "address": "",
-   "price_display": "Pricier tickets",
-   "free": false,
-   "table_price": null,
-   "tiers": [],
-   "ticket_url": "https://thebroadberry.com/event/skalidays-2026-feat-murphys-kids-chris-murray-fun-size-steelboy-and-dj-don-chirasi/the-broadberry-2/richmond-virginia/"
-  },
-  {
-   "id": "mainline-2026-12-19-the-royal-we",
-   "title": "The Royal We",
-   "date": "2026-12-19",
-   "doors": "",
-   "show_time": "7:00 PM",
-   "venue": "Main Line Brewery",
-   "url": "https://www.mainlinerva.com/eventsatmainline/the-royal-we-5",
-   "kind": "m",
-   "age": "",
-   "address": "1603 Ownby Ln, Richmond, VA",
-   "price_display": "Free",
-   "free": true,
-   "table_price": null,
-   "tiers": [],
-   "ticket_url": "https://www.mainlinerva.com/eventsatmainline/the-royal-we-5"
-  },
-  {
-   "id": "rikki-rakki-shagwuf-prabir-19-dec",
-   "title": "Rikki Rakki, Shagwuf, Prabir",
-   "date": "2026-12-19",
-   "doors": "7:00 PM",
-   "show_time": "8:00 PM",
-   "venue": "The Camel",
-   "url": "https://www.thecamel.org/shows/rikki-rakki-shagwuf-prabir-19-dec",
-   "kind": "m",
-   "age": "All Ages",
-   "address": "1621 West Broad Street, Richmond, VA, 23220, US",
-   "price_display": "$15.44 door",
-   "free": false,
-   "table_price": null,
-   "tiers": [
-    {
-     "name": "Day Of Show",
-     "base": 12.0,
-     "fee": 3.44,
-     "total": 15.44,
-     "status": ""
-    },
-    {
-     "name": "Advance (1)",
-     "base": 10.0,
-     "fee": 3.22,
-     "total": 13.22,
-     "status": "Sale ended"
-    }
-   ],
-   "ticket_url": "https://app.opendate.io/confirms/749864/web_orders/new"
-  },
-  {
-   "id": "gallery5-2026-12-19-lovely-holiday-four-18",
-   "title": "Lovely Holiday Four! | 18+",
-   "date": "2026-12-19",
-   "doors": "",
-   "show_time": "8:00 PM",
-   "venue": "Gallery5",
-   "url": "https://gallery5arts.org/calendar/2026/12/19/lovely-holiday-four",
-   "kind": "m",
-   "age": "18+",
-   "address": "200 W Marshall St, Richmond, VA",
-   "price_display": "$23.18–$108.55",
-   "free": false,
-   "table_price": null,
-   "tiers": [],
-   "ticket_url": "https://www.eventbrite.com/e/lovely-holiday-four-tickets-1975036048989?utm_campaign=social&utm_content=attendeeshare&utm_medium=discovery&utm_term=listing&aff=ebdsshcopyurl"
-  },
-  {
-   "id": "bandito-2026-12-19-bsb-toy-drive-with-guhzelli-ty-sorrell-mylo-m-p",
-   "title": "BSB Toy Drive with Guhzelli, Ty Sorrell, Mylo, M.P.",
-   "date": "2026-12-19",
-   "doors": "7:00 PM",
-   "show_time": "8:00 PM",
-   "venue": "Bandito's Burrito Lounge",
-   "url": "https://app.opendate.io/e/bsb-toy-drive-with-guhzelli-ty-sorrell-mylo-m-p-december-19-2026-821648",
-   "kind": "m",
-   "age": "18+",
-   "address": "2905 Patterson Ave, Richmond, VA",
-   "price_display": "",
-   "free": false,
-   "table_price": null,
-   "tiers": [],
-   "ticket_url": "https://app.opendate.io/e/bsb-toy-drive-with-guhzelli-ty-sorrell-mylo-m-p-december-19-2026-821648"
-  },
-  {
-   "id": "reveler-2026-12-19-tennishu-8-00-pm",
-   "title": "Tennishu",
-   "date": "2026-12-19",
-   "doors": "",
-   "show_time": "8:00 PM",
-   "venue": "Révéler",
-   "url": "https://www.revelerexperiences.com/event/tennishu-12192026",
-   "kind": "m",
-   "age": "",
-   "address": "3108 W Cary St, Richmond, VA",
-   "price_display": "$20",
-   "free": false,
-   "table_price": null,
-   "tiers": [],
-   "ticket_url": "https://buytickets.at/reveler/2541818"
-  },
-  {
-   "id": "manual-loso-2026-12-19-bridget",
-   "title": "Bridget",
-   "date": "2026-12-19",
-   "doors": "",
-   "show_time": "9:00 PM",
-   "venue": "LOSO",
-   "url": "https://shotgun.live/en/events/bridget-12-19",
-   "kind": "m",
-   "age": "",
-   "address": "2727 W Broad St, Richmond, VA",
-   "price_display": "$12-$25",
-   "free": false,
-   "table_price": null,
-   "tiers": [],
-   "ticket_url": "https://shotgun.live/en/events/bridget-12-19"
-  },
-  {
-   "id": "gettight-2026-12-19-hip-hop-henry-10-00-pm",
-   "title": "HIP HOP HENRY",
-   "date": "2026-12-19",
-   "doors": "",
-   "show_time": "10:00 PM",
-   "venue": "The Get Tight Lounge",
-   "url": "https://calendar.gettightrva.com/shows/hip-hop-henry-19-dec",
-   "kind": "m",
-   "age": "21+",
-   "address": "Richmond, VA",
-   "price_display": "Free",
-   "free": true,
-   "table_price": null,
-   "tiers": [],
-   "ticket_url": "https://calendar.gettightrva.com/shows/hip-hop-henry-19-dec"
-  },
   {
    "id": "northside-2026-12-20-caroline-bowling",
    "title": "Caroline Bowling",
@@ -334,16 +98,23 @@
    "kind": "m",
    "age": "All Ages",
    "address": "1621 West Broad Street, Richmond, VA, 23220, US",
-   "price_display": "$13.22",
+   "price_display": "$15.44 door",
    "free": false,
    "table_price": null,
    "tiers": [
+    {
+     "name": "Day Of Show",
+     "base": 12.0,
+     "fee": 3.44,
+     "total": 15.44,
+     "status": ""
+    },
     {
      "name": "Advance (1)",
      "base": 10.0,
      "fee": 3.22,
      "total": 13.22,
-     "status": ""
+     "status": "Sale ended"
     }
    ],
    "ticket_url": "https://app.opendate.io/confirms/798097/web_orders/new"
@@ -745,9 +516,26 @@
    "ticket_url": "https://calendar.gettightrva.com/shows/acid-s-groove-presented-by-hip-hop-henry-billy-crystal-fingers-23-dec"
   },
   {
-   "id": "mainline-2026-12-25-closed-christmas-eve-christmas-day",
+   "id": "closed-for-the-holidays-24-dec-be0a3",
+   "title": "CLOSED FOR THE HOLIDAYS",
+   "date": "2026-12-24",
+   "doors": "12:00 AM",
+   "show_time": "12:00 AM",
+   "venue": "The Camel",
+   "url": "https://www.thecamel.org/shows/closed-for-the-holidays-24-dec-be0a3",
+   "kind": "m",
+   "age": "All Ages",
+   "address": "1621 West Broad Street, Richmond, VA, 23220, US",
+   "price_display": "",
+   "free": false,
+   "table_price": null,
+   "tiers": [],
+   "ticket_url": "https://app.opendate.io/confirms/627209/web_orders/new"
+  },
+  {
+   "id": "mainline-2026-12-24-closed-christmas-eve-christmas-day",
    "title": "CLOSED CHRISTMAS EVE/CHRISTMAS DAY",
-   "date": "2026-12-25",
+   "date": "2026-12-24",
    "doors": "",
    "show_time": "12:00 AM",
    "venue": "Main Line Brewery",
@@ -811,6 +599,23 @@
    "table_price": null,
    "tiers": [],
    "ticket_url": "https://www.instagram.com/bottomsuppizza/"
+  },
+  {
+   "id": "mainline-2026-12-26-the-come-hears-after-christmas-reunion",
+   "title": "The Come Hears After Christmas Reunion",
+   "date": "2026-12-26",
+   "doors": "",
+   "show_time": "2:00 PM",
+   "venue": "Main Line Brewery",
+   "url": "https://www.mainlinerva.com/eventsatmainline/the-come-hears-after-christmas-reunion",
+   "kind": "m",
+   "age": "",
+   "address": "1603 Ownby Ln, Richmond, VA",
+   "price_display": "Free",
+   "free": true,
+   "table_price": null,
+   "tiers": [],
+   "ticket_url": "https://www.mainlinerva.com/eventsatmainline/the-come-hears-after-christmas-reunion"
   },
   {
    "id": "reveler-2026-12-26-plunky-oneness-of-juju-9-30-pm",
@@ -1548,6 +1353,40 @@
    "ticket_url": "https://thebroadberry.com/event/cash-only-tonys-w-lorraine-ostraca-and-gif-from-god/richmond-music-hall/richmond-virginia/"
   },
   {
+   "id": "reveler-2027-01-06-bobby-blackhat-blues-party-7-00-pm",
+   "title": "Bobby Blackhat: Blues Party!",
+   "date": "2027-01-06",
+   "doors": "",
+   "show_time": "7:00 PM",
+   "venue": "Révéler",
+   "url": "https://www.revelerexperiences.com/event/bobby-blackhats-blues-party-012027",
+   "kind": "m",
+   "age": "",
+   "address": "3108 W Cary St, Richmond, VA",
+   "price_display": "$20",
+   "free": false,
+   "table_price": null,
+   "tiers": [],
+   "ticket_url": "https://buytickets.at/reveler/2595258"
+  },
+  {
+   "id": "literary-open-mic-night-at-the-camel-07-jan",
+   "title": "Literary Open Mic Night at The Camel",
+   "date": "2027-01-07",
+   "doors": "5:00 PM",
+   "show_time": "5:30 PM",
+   "venue": "The Camel",
+   "url": "https://www.thecamel.org/shows/literary-open-mic-night-at-the-camel-07-jan",
+   "kind": "m",
+   "age": "All Ages",
+   "address": "1621 West Broad Street, Richmond, VA, 23220, US",
+   "price_display": "",
+   "free": false,
+   "table_price": null,
+   "tiers": [],
+   "ticket_url": "https://app.opendate.io/confirms/736421/web_orders/new"
+  },
+  {
    "id": "reveler-2027-01-07-b-a-d-thursday-powerhouse-open-mic-for-vocalists-8-00-pm",
    "title": "B.A.D. Thursday Powerhouse Open Mic For Vocalists",
    "date": "2027-01-07",
@@ -1578,7 +1417,15 @@
    "price_display": "Free · $15 tables",
    "free": true,
    "table_price": 15.0,
-   "tiers": [],
+   "tiers": [
+    {
+     "name": "Seats up to 4",
+     "base": 18.54,
+     "fee": 0.0,
+     "total": 18.54,
+     "status": ""
+    }
+   ],
    "ticket_url": "https://app.opendate.io/confirms/816203/web_orders/new"
   },
   {
@@ -1622,6 +1469,23 @@
     }
    ],
    "ticket_url": "https://app.opendate.io/confirms/757965/web_orders/new"
+  },
+  {
+   "id": "reveler-2027-01-09-say-less-brass-band-3-00-pm",
+   "title": "Say Less Brass Band",
+   "date": "2027-01-09",
+   "doors": "",
+   "show_time": "3:00 PM",
+   "venue": "Révéler",
+   "url": "https://www.revelerexperiences.com/event/say-less-brass-band",
+   "kind": "m",
+   "age": "",
+   "address": "3108 W Cary St, Richmond, VA",
+   "price_display": "$15",
+   "free": false,
+   "table_price": null,
+   "tiers": [],
+   "ticket_url": "https://buytickets.at/reveler/2595088"
   },
   {
    "id": "hardywood-2027-01-09-tropical-christmas-3-with-kadencia-orchestra-three-kings-day",
@@ -1717,6 +1581,23 @@
    "ticket_url": "https://app.opendate.io/confirms/801920/web_orders/new"
   },
   {
+   "id": "reveler-2027-01-10-jazz-workshop-a-jam-session-with-mike-hawkins-dr-weldon-hill-7-00-pm",
+   "title": "Jazz Workshop A Jam Session With Mike Hawkins, Dr. Weldon Hill, And Karl Tietze",
+   "date": "2027-01-10",
+   "doors": "",
+   "show_time": "7:00 PM",
+   "venue": "Révéler",
+   "url": "https://www.revelerexperiences.com/event/jazz-workshop-01102027",
+   "kind": "m",
+   "age": "",
+   "address": "3108 W Cary St, Richmond, VA",
+   "price_display": "$9",
+   "free": false,
+   "table_price": null,
+   "tiers": [],
+   "ticket_url": "https://buytickets.at/reveler/2595564"
+  },
+  {
    "id": "bb-2027-01-11-dot-dot-curve-it-was-never-a-phase-tour-lil-reigndrop-and-sa",
    "title": "DOT DOT CURVE: IT WAS NEVER A PHASE TOUR, LIL REIGNDROP AND SAMII SYKES B2B XDWILD",
    "date": "2027-01-11",
@@ -1757,6 +1638,23 @@
     }
    ],
    "ticket_url": "https://app.opendate.io/confirms/802910/web_orders/new"
+  },
+  {
+   "id": "reveler-2027-01-12-rattlemouth-7-00-pm",
+   "title": "Rattlemouth",
+   "date": "2027-01-12",
+   "doors": "",
+   "show_time": "7:00 PM",
+   "venue": "Révéler",
+   "url": "https://www.revelerexperiences.com/event/rattlemouth-01122027",
+   "kind": "m",
+   "age": "",
+   "address": "3108 W Cary St, Richmond, VA",
+   "price_display": "$15",
+   "free": false,
+   "table_price": null,
+   "tiers": [],
+   "ticket_url": "https://buytickets.at/reveler/2595140"
   },
   {
    "id": "bb-2027-01-13-eddie-9v-jordan-rein-rescheduled-date",
@@ -1833,6 +1731,23 @@
    "ticket_url": "https://app.opendate.io/e/division-of-mind-special-move-outta-pocket-brawler-unit-january-13-2027-798798"
   },
   {
+   "id": "reveler-2027-01-13-funk-soul-party-a-jam-session-featuring-therochelle-sign-o-t-8-00-pm",
+   "title": "Funk + Soul Party! A Jam Session Featuring Therochelle & Sign 'O' The Times",
+   "date": "2027-01-13",
+   "doors": "",
+   "show_time": "8:00 PM",
+   "venue": "Révéler",
+   "url": "https://www.revelerexperiences.com/event/funk-soul-party-hll-01132027",
+   "kind": "m",
+   "age": "",
+   "address": "3108 W Cary St, Richmond, VA",
+   "price_display": "$8",
+   "free": false,
+   "table_price": null,
+   "tiers": [],
+   "ticket_url": "https://buytickets.at/reveler/1515983"
+  },
+  {
    "id": "beers-and-banjos-creek-mill-grass-co-15-jan",
    "title": "Beers and Banjos: Creek Mill Grass Co.",
    "date": "2027-01-15",
@@ -1846,7 +1761,22 @@
    "price_display": "Free · $15 tables",
    "free": true,
    "table_price": 15.0,
-   "tiers": [],
+   "tiers": [
+    {
+     "name": "Seats up to 4",
+     "base": 18.54,
+     "fee": 0.0,
+     "total": 18.54,
+     "status": ""
+    },
+    {
+     "name": "Seats up to 5",
+     "base": 18.54,
+     "fee": 0.0,
+     "total": 18.54,
+     "status": ""
+    }
+   ],
    "ticket_url": "https://app.opendate.io/confirms/759208/web_orders/new"
   },
   {
@@ -1924,6 +1854,23 @@
     }
    ],
    "ticket_url": "https://app.opendate.io/confirms/803484/web_orders/new"
+  },
+  {
+   "id": "reveler-2027-01-16-john-moser-and-the-blue-cosmos-3-00-pm",
+   "title": "John Moser And The Blue Cosmos",
+   "date": "2027-01-16",
+   "doors": "",
+   "show_time": "3:00 PM",
+   "venue": "Révéler",
+   "url": "https://www.revelerexperiences.com/event/john-moser-and-the-blue-cosmos-01162027",
+   "kind": "m",
+   "age": "",
+   "address": "3108 W Cary St, Richmond, VA",
+   "price_display": "$15",
+   "free": false,
+   "table_price": null,
+   "tiers": [],
+   "ticket_url": "https://buytickets.at/reveler/2595208"
   },
   {
    "id": "bb-2027-01-16-better-off-dead",
@@ -2019,6 +1966,23 @@
    "ticket_url": "https://thebroadberry.com/event/my-friend-phish-tribute/richmond-music-hall/richmond-virginia/"
   },
   {
+   "id": "reveler-2027-01-17-jazz-workshop-a-jam-session-with-mike-hawkins-dr-weldon-hill-7-00-pm",
+   "title": "Jazz Workshop A Jam Session With Mike Hawkins, Dr. Weldon Hill, And Karl Tietze",
+   "date": "2027-01-17",
+   "doors": "",
+   "show_time": "7:00 PM",
+   "venue": "Révéler",
+   "url": "https://www.revelerexperiences.com/event/jazz-workshop-01172027",
+   "kind": "m",
+   "age": "",
+   "address": "3108 W Cary St, Richmond, VA",
+   "price_display": "$9",
+   "free": false,
+   "table_price": null,
+   "tiers": [],
+   "ticket_url": "https://buytickets.at/reveler/2595564"
+  },
+  {
    "id": "christian-nomillionaires-hazel-grove-bijoux-nouveau-18-jan",
    "title": "Christian, Nomillionaires, Hazel Grove, Bijoux Nouveau",
    "date": "2027-01-18",
@@ -2061,6 +2025,23 @@
    "ticket_url": "https://www.eventbrite.com/e/morgan-garrett-with-navi-and-white-beast-tickets-2004393909139"
   },
   {
+   "id": "reveler-2027-01-20-funk-soul-party-a-jam-session-featuring-therochelle-sign-o-t-8-00-pm",
+   "title": "Funk + Soul Party! A Jam Session Featuring Therochelle & Sign 'O' The Times",
+   "date": "2027-01-20",
+   "doors": "",
+   "show_time": "8:00 PM",
+   "venue": "Révéler",
+   "url": "https://www.revelerexperiences.com/event/funk-soul-party-01202027",
+   "kind": "m",
+   "age": "",
+   "address": "3108 W Cary St, Richmond, VA",
+   "price_display": "$8",
+   "free": false,
+   "table_price": null,
+   "tiers": [],
+   "ticket_url": "https://buytickets.at/reveler/1515983"
+  },
+  {
    "id": "sicard-hollow-21-jan",
    "title": "Sicard Hollow w/ Radish",
    "date": "2027-01-21",
@@ -2084,6 +2065,23 @@
     }
    ],
    "ticket_url": "https://app.opendate.io/confirms/755590/web_orders/new"
+  },
+  {
+   "id": "reveler-2027-01-22-frens-featuring-rudy-faulkner-carl-lester-el-fabian-lance-di-",
+   "title": "Frens Featuring Rudy Faulkner, Carl Lester El, Fabian Lance Dickerson, Baron Tymas, Luther \"Junnie\" Collins, And James \"Saxsmo\" Gates",
+   "date": "2027-01-22",
+   "doors": "",
+   "show_time": "",
+   "venue": "Révéler",
+   "url": "https://www.revelerexperiences.com/event/frens-01222027",
+   "kind": "m",
+   "age": "",
+   "address": "3108 W Cary St, Richmond, VA",
+   "price_display": "$35",
+   "free": false,
+   "table_price": null,
+   "tiers": [],
+   "ticket_url": "https://buytickets.at/reveler/2595166"
   },
   {
    "id": "canalclub-2027-01-22-shovelhead-a-d-the-ziggurat-spiral-fracture-wolf-legion-bata",
@@ -2253,6 +2251,23 @@
    "table_price": null,
    "tiers": [],
    "ticket_url": "https://www.tixr.com/groups/thecanalclub/events/here-comes-your-band-pixies-tribute-216232"
+  },
+  {
+   "id": "reveler-2027-01-24-jazz-workshop-a-jam-session-with-mike-hawkins-dr-weldon-hill-7-00-pm",
+   "title": "Jazz Workshop A Jam Session With Mike Hawkins, Dr. Weldon Hill, And Karl Tietze",
+   "date": "2027-01-24",
+   "doors": "",
+   "show_time": "7:00 PM",
+   "venue": "Révéler",
+   "url": "https://www.revelerexperiences.com/event/jazz-workshop-01242027",
+   "kind": "m",
+   "age": "",
+   "address": "3108 W Cary St, Richmond, VA",
+   "price_display": "$9",
+   "free": false,
+   "table_price": null,
+   "tiers": [],
+   "ticket_url": "https://buytickets.at/reveler/2595564"
   },
   {
    "id": "bb-2027-01-27-jeromes-dream-policy-of-3-and-ostraca",
@@ -2534,6 +2549,23 @@
    "ticket_url": "https://thebroadberry.com/event/crooked-fingers-swet-deth-dignity-and-shame-tour-w-julia-barfield/richmond-music-hall/richmond-virginia/"
   },
   {
+   "id": "reveler-2027-01-31-jazz-workshop-a-jam-session-with-mike-hawkins-dr-weldon-hill-7-00-pm",
+   "title": "Jazz Workshop A Jam Session With Mike Hawkins, Dr. Weldon Hill, And Karl Tietze",
+   "date": "2027-01-31",
+   "doors": "",
+   "show_time": "7:00 PM",
+   "venue": "Révéler",
+   "url": "https://www.revelerexperiences.com/event/jazz-workshop-01312027",
+   "kind": "m",
+   "age": "",
+   "address": "3108 W Cary St, Richmond, VA",
+   "price_display": "$9",
+   "free": false,
+   "table_price": null,
+   "tiers": [],
+   "ticket_url": "https://buytickets.at/reveler/2595564"
+  },
+  {
    "id": "amelia-day-04-feb",
    "title": "Amelia Day",
    "date": "2027-02-04",
@@ -2564,7 +2596,15 @@
    "price_display": "Free · $15 tables",
    "free": true,
    "table_price": 15.0,
-   "tiers": [],
+   "tiers": [
+    {
+     "name": "Seats up to 4",
+     "base": 18.54,
+     "fee": 0.0,
+     "total": 18.54,
+     "status": ""
+    }
+   ],
    "ticket_url": "https://app.opendate.io/confirms/816201/web_orders/new"
   },
   {
@@ -2886,13 +2926,13 @@
    "ticket_url": "https://app.opendate.io/confirms/814505/web_orders/new"
   },
   {
-   "id": "cobra-2005215779375",
+   "id": "cobra-2005970383416",
    "title": "2/14/27 KNOLL at Cobra Cabana",
    "date": "2027-02-14",
    "doors": "",
    "show_time": "6:00 PM",
    "venue": "Cobra Cabana",
-   "url": "https://www.eventbrite.com/e/1219-deceased-vigil-amputee-at-cobra-cabana-tickets-2005215779375",
+   "url": "https://www.eventbrite.com/e/21427-knoll-at-cobra-cabana-tickets-2005970383416",
    "kind": "m",
    "age": "",
    "address": "901 W Marshall St, Richmond, VA",
@@ -2900,7 +2940,7 @@
    "free": false,
    "table_price": null,
    "tiers": [],
-   "ticket_url": "https://www.eventbrite.com/e/1219-deceased-vigil-amputee-at-cobra-cabana-tickets-2005215779375"
+   "ticket_url": "https://www.eventbrite.com/e/21427-knoll-at-cobra-cabana-tickets-2005970383416"
   },
   {
    "id": "bb-2027-02-16-concrete-x-selias-winter-of-oppression-tour",
@@ -2958,17 +2998,25 @@
    "price_display": "Free · $15 tables",
    "free": true,
    "table_price": 15.0,
-   "tiers": [],
+   "tiers": [
+    {
+     "name": "Seats up to 4",
+     "base": 18.54,
+     "fee": 0.0,
+     "total": 18.54,
+     "status": ""
+    }
+   ],
    "ticket_url": "https://app.opendate.io/confirms/750098/web_orders/new"
   },
   {
-   "id": "cobra-2005970383416",
+   "id": "cobra-2005602876192",
    "title": "2/19/27 ONSLAUGHT!!, Profanatica & Void at Cobra Cabana",
    "date": "2027-02-19",
    "doors": "",
    "show_time": "6:00 PM",
    "venue": "Cobra Cabana",
-   "url": "https://www.eventbrite.com/e/21427-knoll-at-cobra-cabana-tickets-2005970383416",
+   "url": "https://www.eventbrite.com/e/21927-onslaught-w-profanatica-void-at-cobra-cabana-tickets-2005602876192",
    "kind": "m",
    "age": "",
    "address": "901 W Marshall St, Richmond, VA",
@@ -2976,7 +3024,7 @@
    "free": false,
    "table_price": null,
    "tiers": [],
-   "ticket_url": "https://www.eventbrite.com/e/21427-knoll-at-cobra-cabana-tickets-2005970383416"
+   "ticket_url": "https://www.eventbrite.com/e/21927-onslaught-w-profanatica-void-at-cobra-cabana-tickets-2005602876192"
   },
   {
    "id": "bb-2027-02-19-raynes-kohanna",
@@ -3366,7 +3414,15 @@
    "price_display": "Free · $15 tables",
    "free": true,
    "table_price": 15.0,
-   "tiers": [],
+   "tiers": [
+    {
+     "name": "Seats up to 4",
+     "base": 18.54,
+     "fee": 0.0,
+     "total": 18.54,
+     "status": ""
+    }
+   ],
    "ticket_url": "https://app.opendate.io/confirms/816206/web_orders/new"
   },
   {
@@ -3463,13 +3519,13 @@
    "ticket_url": "https://www.tixr.com/groups/thecanalclub/events/rev3rent-216632"
   },
   {
-   "id": "cobra-2005602876192",
+   "id": "cobra-2006519392517",
    "title": "3/9/27 BULLDOZER, Demiser, Bastard Cross, Earthling",
    "date": "2027-03-09",
    "doors": "",
    "show_time": "6:00 PM",
    "venue": "Cobra Cabana",
-   "url": "https://www.eventbrite.com/e/21927-onslaught-w-profanatica-void-at-cobra-cabana-tickets-2005602876192",
+   "url": "https://www.eventbrite.com/e/3927-bulldozer-w-demiser-bastard-cross-earthling-cobra-cabana-tickets-2006519392517",
    "kind": "m",
    "age": "",
    "address": "901 W Marshall St, Richmond, VA",
@@ -3477,7 +3533,7 @@
    "free": false,
    "table_price": null,
    "tiers": [],
-   "ticket_url": "https://www.eventbrite.com/e/21927-onslaught-w-profanatica-void-at-cobra-cabana-tickets-2005602876192"
+   "ticket_url": "https://www.eventbrite.com/e/3927-bulldozer-w-demiser-bastard-cross-earthling-cobra-cabana-tickets-2006519392517"
   },
   {
    "id": "bb-2027-03-10-asiris-the-summerside-final-lap-tour",
@@ -3814,7 +3870,15 @@
    "price_display": "Free · $15 tables",
    "free": true,
    "table_price": 15.0,
-   "tiers": [],
+   "tiers": [
+    {
+     "name": "Seats up to 4",
+     "base": 18.54,
+     "fee": 0.0,
+     "total": 18.54,
+     "status": ""
+    }
+   ],
    "ticket_url": "https://app.opendate.io/confirms/816208/web_orders/new"
   },
   {
@@ -4241,11 +4305,19 @@
    "url": "https://www.thecamel.org/shows/beers-banjos-slack-family-band-07-may",
    "kind": "m",
    "age": "",
-   "address": "",
+   "address": "1621 West Broad Street, Richmond, VA, 23220, US",
    "price_display": "Free · $15 tables",
    "free": true,
    "table_price": 15.0,
-   "tiers": [],
+   "tiers": [
+    {
+     "name": "Seats up to 4",
+     "base": 18.54,
+     "fee": 0.0,
+     "total": 18.54,
+     "status": ""
+    }
+   ],
    "ticket_url": "https://app.opendate.io/confirms/816207/web_orders/new"
   },
   {
@@ -4415,7 +4487,15 @@
    "price_display": "Free · $15 tables",
    "free": true,
    "table_price": 15.0,
-   "tiers": [],
+   "tiers": [
+    {
+     "name": "Seats up to 4",
+     "base": 18.54,
+     "fee": 0.0,
+     "total": 18.54,
+     "status": ""
+    }
+   ],
    "ticket_url": "https://app.opendate.io/confirms/816205/web_orders/new"
   },
   {

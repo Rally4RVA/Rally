@@ -1,17 +1,17 @@
 {
- "updated": "2026-12-19T10:28:51-05:00",
+ "updated": "2026-12-20T10:39:41-05:00",
  "venues": [
   "The Camel"
  ],
  "events": [
   {
-   "id": "rikki-rakki-shagwuf-prabir-19-dec",
-   "title": "Rikki Rakki, Shagwuf, Prabir",
-   "date": "2026-12-19",
-   "doors": "7:00 PM",
-   "show_time": "8:00 PM",
+   "id": "zhtml-nomillionaires-dhemo-20-dec",
+   "title": "ZHTML, Nomillionaires, Dhemo",
+   "date": "2026-12-20",
+   "doors": "6:00 PM",
+   "show_time": "7:00 PM",
    "venue": "The Camel",
-   "url": "https://www.thecamel.org/shows/rikki-rakki-shagwuf-prabir-19-dec",
+   "url": "https://www.thecamel.org/shows/zhtml-nomillionaires-dhemo-20-dec",
    "kind": "m",
    "age": "All Ages",
    "address": "1621 West Broad Street, Richmond, VA, 23220, US",
@@ -32,31 +32,6 @@
      "fee": 3.22,
      "total": 13.22,
      "status": "Sale ended"
-    }
-   ],
-   "ticket_url": "https://app.opendate.io/confirms/749864/web_orders/new"
-  },
-  {
-   "id": "zhtml-nomillionaires-dhemo-20-dec",
-   "title": "ZHTML, Nomillionaires, Dhemo",
-   "date": "2026-12-20",
-   "doors": "6:00 PM",
-   "show_time": "7:00 PM",
-   "venue": "The Camel",
-   "url": "https://www.thecamel.org/shows/zhtml-nomillionaires-dhemo-20-dec",
-   "kind": "m",
-   "age": "All Ages",
-   "address": "1621 West Broad Street, Richmond, VA, 23220, US",
-   "price_display": "$13.22",
-   "free": false,
-   "table_price": null,
-   "tiers": [
-    {
-     "name": "Advance (1)",
-     "base": 10.0,
-     "fee": 3.22,
-     "total": 13.22,
-     "status": ""
     }
    ],
    "ticket_url": "https://app.opendate.io/confirms/798097/web_orders/new"
@@ -159,6 +134,23 @@
    "table_price": null,
    "tiers": [],
    "ticket_url": "https://app.opendate.io/confirms/817350/web_orders/new"
+  },
+  {
+   "id": "closed-for-the-holidays-24-dec-be0a3",
+   "title": "CLOSED FOR THE HOLIDAYS",
+   "date": "2026-12-24",
+   "doors": "12:00 AM",
+   "show_time": "12:00 AM",
+   "venue": "The Camel",
+   "url": "https://www.thecamel.org/shows/closed-for-the-holidays-24-dec-be0a3",
+   "kind": "m",
+   "age": "All Ages",
+   "address": "1621 West Broad Street, Richmond, VA, 23220, US",
+   "price_display": "",
+   "free": false,
+   "table_price": null,
+   "tiers": [],
+   "ticket_url": "https://app.opendate.io/confirms/627209/web_orders/new"
   },
   {
    "id": "drag-brunch-sleigh-what-27-dec",
@@ -361,6 +353,23 @@
    "ticket_url": "https://app.opendate.io/confirms/801887/web_orders/new"
   },
   {
+   "id": "literary-open-mic-night-at-the-camel-07-jan",
+   "title": "Literary Open Mic Night at The Camel",
+   "date": "2027-01-07",
+   "doors": "5:00 PM",
+   "show_time": "5:30 PM",
+   "venue": "The Camel",
+   "url": "https://www.thecamel.org/shows/literary-open-mic-night-at-the-camel-07-jan",
+   "kind": "m",
+   "age": "All Ages",
+   "address": "1621 West Broad Street, Richmond, VA, 23220, US",
+   "price_display": "",
+   "free": false,
+   "table_price": null,
+   "tiers": [],
+   "ticket_url": "https://app.opendate.io/confirms/736421/web_orders/new"
+  },
+  {
    "id": "beers-banjos-slack-family-band-08-jan",
    "title": "Beers & Banjos: Slack Family Band",
    "date": "2027-01-08",
@@ -374,7 +383,15 @@
    "price_display": "Free · $15 tables",
    "free": true,
    "table_price": 15.0,
-   "tiers": [],
+   "tiers": [
+    {
+     "name": "Seats up to 4",
+     "base": 18.54,
+     "fee": 0.0,
+     "total": 18.54,
+     "status": ""
+    }
+   ],
    "ticket_url": "https://app.opendate.io/confirms/816203/web_orders/new"
   },
   {
@@ -498,7 +515,22 @@
    "price_display": "Free · $15 tables",
    "free": true,
    "table_price": 15.0,
-   "tiers": [],
+   "tiers": [
+    {
+     "name": "Seats up to 4",
+     "base": 18.54,
+     "fee": 0.0,
+     "total": 18.54,
+     "status": ""
+    },
+    {
+     "name": "Seats up to 5",
+     "base": 18.54,
+     "fee": 0.0,
+     "total": 18.54,
+     "status": ""
+    }
+   ],
    "ticket_url": "https://app.opendate.io/confirms/759208/web_orders/new"
   },
   {
@@ -707,7 +739,15 @@
    "price_display": "Free · $15 tables",
    "free": true,
    "table_price": 15.0,
-   "tiers": [],
+   "tiers": [
+    {
+     "name": "Seats up to 4",
+     "base": 18.54,
+     "fee": 0.0,
+     "total": 18.54,
+     "status": ""
+    }
+   ],
    "ticket_url": "https://app.opendate.io/confirms/816201/web_orders/new"
   },
   {
@@ -838,7 +878,15 @@
    "price_display": "Free · $15 tables",
    "free": true,
    "table_price": 15.0,
-   "tiers": [],
+   "tiers": [
+    {
+     "name": "Seats up to 4",
+     "base": 18.54,
+     "fee": 0.0,
+     "total": 18.54,
+     "status": ""
+    }
+   ],
    "ticket_url": "https://app.opendate.io/confirms/750098/web_orders/new"
   },
   {
@@ -1008,7 +1056,15 @@
    "price_display": "Free · $15 tables",
    "free": true,
    "table_price": 15.0,
-   "tiers": [],
+   "tiers": [
+    {
+     "name": "Seats up to 4",
+     "base": 18.54,
+     "fee": 0.0,
+     "total": 18.54,
+     "status": ""
+    }
+   ],
    "ticket_url": "https://app.opendate.io/confirms/816206/web_orders/new"
   },
   {
@@ -1082,7 +1138,15 @@
    "price_display": "Free · $15 tables",
    "free": true,
    "table_price": 15.0,
-   "tiers": [],
+   "tiers": [
+    {
+     "name": "Seats up to 4",
+     "base": 18.54,
+     "fee": 0.0,
+     "total": 18.54,
+     "status": ""
+    }
+   ],
    "ticket_url": "https://app.opendate.io/confirms/816208/web_orders/new"
   },
   {
@@ -1237,11 +1301,19 @@
    "url": "https://www.thecamel.org/shows/beers-banjos-slack-family-band-07-may",
    "kind": "m",
    "age": "",
-   "address": "",
+   "address": "1621 West Broad Street, Richmond, VA, 23220, US",
    "price_display": "Free · $15 tables",
    "free": true,
    "table_price": 15.0,
-   "tiers": [],
+   "tiers": [
+    {
+     "name": "Seats up to 4",
+     "base": 18.54,
+     "fee": 0.0,
+     "total": 18.54,
+     "status": ""
+    }
+   ],
    "ticket_url": "https://app.opendate.io/confirms/816207/web_orders/new"
   },
   {
@@ -1275,7 +1347,15 @@
    "price_display": "Free · $15 tables",
    "free": true,
    "table_price": 15.0,
-   "tiers": [],
+   "tiers": [
+    {
+     "name": "Seats up to 4",
+     "base": 18.54,
+     "fee": 0.0,
+     "total": 18.54,
+     "status": ""
+    }
+   ],
    "ticket_url": "https://app.opendate.io/confirms/816205/web_orders/new"
   },
   {
