@@ -1,41 +1,9 @@
 {
- "updated": "2026-12-20T10:39:41-05:00",
+ "updated": "2026-12-21T14:46:57-05:00",
  "venues": [
   "The Camel"
  ],
  "events": [
-  {
-   "id": "zhtml-nomillionaires-dhemo-20-dec",
-   "title": "ZHTML, Nomillionaires, Dhemo",
-   "date": "2026-12-20",
-   "doors": "6:00 PM",
-   "show_time": "7:00 PM",
-   "venue": "The Camel",
-   "url": "https://www.thecamel.org/shows/zhtml-nomillionaires-dhemo-20-dec",
-   "kind": "m",
-   "age": "All Ages",
-   "address": "1621 West Broad Street, Richmond, VA, 23220, US",
-   "price_display": "$15.44 door",
-   "free": false,
-   "table_price": null,
-   "tiers": [
-    {
-     "name": "Day Of Show",
-     "base": 12.0,
-     "fee": 3.44,
-     "total": 15.44,
-     "status": ""
-    },
-    {
-     "name": "Advance (1)",
-     "base": 10.0,
-     "fee": 3.22,
-     "total": 13.22,
-     "status": "Sale ended"
-    }
-   ],
-   "ticket_url": "https://app.opendate.io/confirms/798097/web_orders/new"
-  },
   {
    "id": "visiting-hour-homecoming-show-w-canaries-doreen-21-dec",
    "title": "Visiting Hour Homecoming show w/Canaries, Doreen",
@@ -137,7 +105,7 @@
   },
   {
    "id": "closed-for-the-holidays-24-dec-be0a3",
-   "title": "CLOSED FOR THE HOLIDAYS",
+   "title": "CLOSED FOR THE HOLIDAYS (24th - 26th)",
    "date": "2026-12-24",
    "doors": "12:00 AM",
    "show_time": "12:00 AM",
@@ -229,7 +197,7 @@
   },
   {
    "id": "80404-club-friends-clwdwlkr-trapcry-30-dec",
-   "title": "80404 club+friends, CLWDWLKR, Trapcry",
+   "title": "Billy Capricorn's SILVER LINING starring: 80404club + friends, TRAPCRY, CLWDWLKR",
    "date": "2026-12-30",
    "doors": "7:00 PM",
    "show_time": "8:00 PM",
@@ -522,13 +490,6 @@
      "fee": 0.0,
      "total": 18.54,
      "status": ""
-    },
-    {
-     "name": "Seats up to 5",
-     "base": 18.54,
-     "fee": 0.0,
-     "total": 18.54,
-     "status": ""
     }
    ],
    "ticket_url": "https://app.opendate.io/confirms/759208/web_orders/new"
@@ -749,6 +710,38 @@
     }
    ],
    "ticket_url": "https://app.opendate.io/confirms/816201/web_orders/new"
+  },
+  {
+   "id": "for-the-girls-at-the-rock-show-a-valentine-s-day-event-hosted-by-pop-topic-06-feb",
+   "title": "For The Girls at The Rock Show a Valentine's Day Event hosted by Pop Topic",
+   "date": "2027-02-06",
+   "doors": "7:00 PM",
+   "show_time": "8:00 PM",
+   "venue": "The Camel",
+   "url": "https://www.thecamel.org/shows/for-the-girls-at-the-rock-show-a-valentine-s-day-event-hosted-by-pop-topic-06-feb",
+   "kind": "m",
+   "age": "All Ages",
+   "address": "1621 West Broad Street, Richmond, VA, 23220, US",
+   "price_display": "$13.22–$55.98",
+   "free": false,
+   "table_price": null,
+   "tiers": [
+    {
+     "name": "Early Bird Tickets",
+     "base": 10.0,
+     "fee": 3.22,
+     "total": 13.22,
+     "status": ""
+    },
+    {
+     "name": "Squad Pack Ticket",
+     "base": 45.0,
+     "fee": 10.98,
+     "total": 55.98,
+     "status": ""
+    }
+   ],
+   "ticket_url": "https://app.opendate.io/confirms/821061/web_orders/new"
   },
   {
    "id": "benefit-show-for-safe-harbor-rva-w-lair-pesterer-cunt-punch-satanic-war-machine-07-feb",
@@ -1093,6 +1086,31 @@
    "ticket_url": "https://app.opendate.io/confirms/746797/web_orders/new"
   },
   {
+   "id": "orbital-gate-bonginator-four-wheel-drive-short-bus-pile-up-buckgoose-16-mar",
+   "title": "Orbital Gate, Bonginator, Four Wheel Drive, Short Bus Pile Up, Buckgoose",
+   "date": "2027-03-16",
+   "doors": "7:00 PM",
+   "show_time": "8:00 PM",
+   "venue": "The Camel",
+   "url": "https://www.thecamel.org/shows/orbital-gate-bonginator-four-wheel-drive-short-bus-pile-up-buckgoose-16-mar",
+   "kind": "m",
+   "age": "All Ages",
+   "address": "1621 West Broad Street, Richmond, VA, 23220, US",
+   "price_display": "$25.25",
+   "free": false,
+   "table_price": null,
+   "tiers": [
+    {
+     "name": "Advance",
+     "base": 20.0,
+     "fee": 5.25,
+     "total": 25.25,
+     "status": ""
+    }
+   ],
+   "ticket_url": "https://app.opendate.io/confirms/815549/web_orders/new"
+  },
+  {
    "id": "dug-w-nat-myers-23-mar",
    "title": "DUG w/ TBA support",
    "date": "2027-03-23",
@@ -1123,6 +1141,31 @@
     }
    ],
    "ticket_url": "https://app.opendate.io/confirms/799570/web_orders/new"
+  },
+  {
+   "id": "midamerican-elevator-phrases-daphne-eckman-24-mar",
+   "title": "Midamerican Elevator, Phrases, Daphne Eckman",
+   "date": "2027-03-24",
+   "doors": "7:00 PM",
+   "show_time": "8:00 PM",
+   "venue": "The Camel",
+   "url": "https://www.thecamel.org/shows/midamerican-elevator-phrases-daphne-eckman-24-mar",
+   "kind": "m",
+   "age": "All Ages",
+   "address": "1621 West Broad Street, Richmond, VA, 23220, US",
+   "price_display": "$18.54",
+   "free": false,
+   "table_price": null,
+   "tiers": [
+    {
+     "name": "General Admissions",
+     "base": 15.0,
+     "fee": 3.54,
+     "total": 18.54,
+     "status": ""
+    }
+   ],
+   "ticket_url": "https://app.opendate.io/confirms/802843/web_orders/new"
   },
   {
    "id": "beers-banjos-slack-family-band-02-apr",
@@ -1330,7 +1373,15 @@
    "price_display": "Free · $15 tables",
    "free": true,
    "table_price": 15.0,
-   "tiers": [],
+   "tiers": [
+    {
+     "name": "Seats up to 4",
+     "base": 18.54,
+     "fee": 0.0,
+     "total": 18.54,
+     "status": ""
+    }
+   ],
    "ticket_url": "https://app.opendate.io/confirms/816209/web_orders/new"
   },
   {
@@ -1372,7 +1423,15 @@
    "price_display": "Free · $15 tables",
    "free": true,
    "table_price": 15.0,
-   "tiers": [],
+   "tiers": [
+    {
+     "name": "Seats up to 4",
+     "base": 18.54,
+     "fee": 0.0,
+     "total": 18.54,
+     "status": ""
+    }
+   ],
    "ticket_url": "https://app.opendate.io/confirms/816211/web_orders/new"
   },
   {
@@ -1389,7 +1448,15 @@
    "price_display": "Free · $15 tables",
    "free": true,
    "table_price": 15.0,
-   "tiers": [],
+   "tiers": [
+    {
+     "name": "Seats up to 4",
+     "base": 18.54,
+     "fee": 0.0,
+     "total": 18.54,
+     "status": ""
+    }
+   ],
    "ticket_url": "https://app.opendate.io/confirms/816202/web_orders/new"
   },
   {
