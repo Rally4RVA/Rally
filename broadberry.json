@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T14:47:20-05:00",
+ "updated": "2026-12-22T12:38:19-05:00",
  "venues": [
   "Richmond Music Hall",
   "The Broadberry",
@@ -668,6 +668,23 @@
    "table_price": null,
    "tiers": [],
    "ticket_url": "https://thebroadberry.com/event/mitchell-ferguson/richmond-music-hall/richmond-virginia/"
+  },
+  {
+   "id": "bb-2027-03-07-sunsquabi",
+   "title": "SUNSQUABI",
+   "date": "2027-03-07",
+   "doors": "7:00 PM",
+   "show_time": "",
+   "venue": "The Broadberry",
+   "url": "https://thebroadberry.com/event/sunsquabi/the-broadberry-2/richmond-virginia/",
+   "kind": "m",
+   "age": "",
+   "address": "",
+   "price_display": "Pricier tickets",
+   "free": false,
+   "table_price": null,
+   "tiers": [],
+   "ticket_url": "https://thebroadberry.com/event/sunsquabi/the-broadberry-2/richmond-virginia/"
   },
   {
    "id": "bb-2027-03-10-asiris-the-summerside-final-lap-tour",

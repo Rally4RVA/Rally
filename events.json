@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T14:52:24-05:00",
+ "updated": "2026-12-22T12:43:23-05:00",
  "venues": [
   "The Camel",
   "Cobra Cabana",
@@ -19,65 +19,6 @@
   "Bottoms Up Pizza"
  ],
  "events": [
-  {
-   "id": "gettight-2026-12-21-5th-annual-get-tight-lounge-holiday-party-5-00-pm",
-   "title": "5TH ANNUAL GET TIGHT LOUNGE HOLIDAY PARTY",
-   "date": "2026-12-21",
-   "doors": "",
-   "show_time": "5:00 PM",
-   "venue": "The Get Tight Lounge",
-   "url": "https://calendar.gettightrva.com/shows/5th-annual-get-tight-lounge-holiday-party-21-dec",
-   "kind": "m",
-   "age": "All Ages",
-   "address": "Richmond, VA",
-   "price_display": "Free",
-   "free": true,
-   "table_price": null,
-   "tiers": [],
-   "ticket_url": "https://calendar.gettightrva.com/shows/5th-annual-get-tight-lounge-holiday-party-21-dec"
-  },
-  {
-   "id": "reveler-2026-12-21-woo-woo-fest-featuring-caroline-scruggs-and-prabir-7-00-pm",
-   "title": "Woo Woo Fest Featuring Caroline Scruggs And Prabir",
-   "date": "2026-12-21",
-   "doors": "",
-   "show_time": "7:00 PM",
-   "venue": "Révéler",
-   "url": "https://www.revelerexperiences.com/event/woo-woo-fest-caroline-scruggs-prabir-12212026",
-   "kind": "m",
-   "age": "",
-   "address": "3108 W Cary St, Richmond, VA",
-   "price_display": "$15",
-   "free": false,
-   "table_price": null,
-   "tiers": [],
-   "ticket_url": "https://buytickets.at/reveler/2554345"
-  },
-  {
-   "id": "visiting-hour-homecoming-show-w-canaries-doreen-21-dec",
-   "title": "Visiting Hour Homecoming show w/Canaries, Doreen",
-   "date": "2026-12-21",
-   "doors": "7:00 PM",
-   "show_time": "8:00 PM",
-   "venue": "The Camel",
-   "url": "https://www.thecamel.org/shows/visiting-hour-homecoming-show-w-canaries-doreen-21-dec",
-   "kind": "m",
-   "age": "All Ages",
-   "address": "1621 West Broad Street, Richmond, VA, 23220, US",
-   "price_display": "$18.54",
-   "free": false,
-   "table_price": null,
-   "tiers": [
-    {
-     "name": "General Admissions",
-     "base": 15.0,
-     "fee": 3.54,
-     "total": 18.54,
-     "status": ""
-    }
-   ],
-   "ticket_url": "https://app.opendate.io/confirms/783266/web_orders/new"
-  },
   {
    "id": "brambly-2026-12-22-trivia-in-the-restaurant",
    "title": "Trivia in the Restaurant",
@@ -560,6 +501,31 @@
    "ticket_url": "https://app.opendate.io/confirms/630348/web_orders/new"
   },
   {
+   "id": "magic-the-gathering-commander-party-28-dec",
+   "title": "Magic: The Gathering Commander Party",
+   "date": "2026-12-28",
+   "doors": "5:00 PM",
+   "show_time": "6:00 PM",
+   "venue": "The Camel",
+   "url": "https://www.thecamel.org/shows/magic-the-gathering-commander-party-28-dec",
+   "kind": "m",
+   "age": "All Ages",
+   "address": "1621 West Broad Street, Richmond, VA, 23220, US",
+   "price_display": "$10.12",
+   "free": false,
+   "table_price": null,
+   "tiers": [
+    {
+     "name": "Event Entry",
+     "base": 7.0,
+     "fee": 3.12,
+     "total": 10.12,
+     "status": ""
+    }
+   ],
+   "ticket_url": "https://app.opendate.io/confirms/747442/web_orders/new"
+  },
+  {
    "id": "bb-2026-12-28-barstool-rodeo-the-music-of-widespread-panic",
    "title": "BARSTOOL RODEO: THE MUSIC OF WIDESPREAD PANIC",
    "date": "2026-12-28",
@@ -841,18 +807,10 @@
    "kind": "m",
    "age": "21+",
    "address": "1621 West Broad Street, Richmond, VA, 23220, US",
-   "price_display": "$25.25",
+   "price_display": "",
    "free": false,
    "table_price": null,
-   "tiers": [
-    {
-     "name": "General Admissions",
-     "base": 20.0,
-     "fee": 5.25,
-     "total": 25.25,
-     "status": ""
-    }
-   ],
+   "tiers": [],
    "ticket_url": "https://app.opendate.io/confirms/730722/web_orders/new"
   },
   {
@@ -1278,21 +1236,13 @@
    "venue": "The Camel",
    "url": "https://www.thecamel.org/shows/first-fridays-w-receiver-feat-human-worm-this-man-may-die-transgender-basketball-player-08-jan",
    "kind": "m",
-   "age": "All Ages",
-   "address": "1621 West Broad Street, Richmond, VA, 23220, US",
-   "price_display": "$15.44",
+   "age": "",
+   "address": "",
+   "price_display": "",
    "free": false,
    "table_price": null,
-   "tiers": [
-    {
-     "name": "Advance (1)",
-     "base": 12.0,
-     "fee": 3.44,
-     "total": 15.44,
-     "status": ""
-    }
-   ],
-   "ticket_url": "https://app.opendate.io/confirms/757965/web_orders/new"
+   "tiers": [],
+   "ticket_url": "https://app.opendate.io/forms/c0596fb2-9f37-4685-bb53-4e6481ec6bed"
   },
   {
    "id": "reveler-2027-01-09-say-less-brass-band-3-00-pm",
@@ -1346,8 +1296,8 @@
    "ticket_url": "https://thebroadberry.com/event/life-on-mars-a-tribute-to-david-bowie-w-the-notorious-byrd/the-broadberry-2/richmond-virginia/"
   },
   {
-   "id": "reveler-2027-01-09-zarove-8-00-pm",
-   "title": "Zarove",
+   "id": "reveler-2027-01-09-zarove-featuring-cellist-aliya-ultan-8-00-pm",
+   "title": "Zarove Featuring Cellist Aliya Ultan",
    "date": "2027-01-09",
    "doors": "",
    "show_time": "8:00 PM",
@@ -1403,6 +1353,31 @@
     }
    ],
    "ticket_url": "https://app.opendate.io/confirms/801920/web_orders/new"
+  },
+  {
+   "id": "duct-tape-jesus-the-get-off-gonzo-bomb-molt-10-jan",
+   "title": "Duct Tape Jesus, The Get Off, Gonzo Bomb, Molt",
+   "date": "2027-01-10",
+   "doors": "6:00 PM",
+   "show_time": "7:00 PM",
+   "venue": "The Camel",
+   "url": "https://www.thecamel.org/shows/duct-tape-jesus-the-get-off-gonzo-bomb-molt-10-jan",
+   "kind": "m",
+   "age": "All Ages",
+   "address": "1621 West Broad Street, Richmond, VA, 23220, US",
+   "price_display": "$13.22",
+   "free": false,
+   "table_price": null,
+   "tiers": [
+    {
+     "name": "General Admissions",
+     "base": 10.0,
+     "fee": 3.22,
+     "total": 13.22,
+     "status": ""
+    }
+   ],
+   "ticket_url": "https://app.opendate.io/confirms/814831/web_orders/new"
   },
   {
    "id": "reveler-2027-01-10-jazz-workshop-a-jam-session-with-mike-hawkins-dr-weldon-hill-7-00-pm",
@@ -1479,6 +1454,31 @@
    "table_price": null,
    "tiers": [],
    "ticket_url": "https://buytickets.at/reveler/2595140"
+  },
+  {
+   "id": "fawn-response-the-laterals-heron-s-loss-12-jan",
+   "title": "Fawn Response, The Laterals, Heron's Loss",
+   "date": "2027-01-12",
+   "doors": "7:00 PM",
+   "show_time": "8:00 PM",
+   "venue": "The Camel",
+   "url": "https://www.thecamel.org/shows/fawn-response-the-laterals-heron-s-loss-12-jan",
+   "kind": "m",
+   "age": "All Ages",
+   "address": "1621 West Broad Street, Richmond, VA, 23220, US",
+   "price_display": "$13.22",
+   "free": false,
+   "table_price": null,
+   "tiers": [
+    {
+     "name": "Advance",
+     "base": 10.0,
+     "fee": 3.22,
+     "total": 13.22,
+     "status": ""
+    }
+   ],
+   "ticket_url": "https://app.opendate.io/confirms/814813/web_orders/new"
   },
   {
    "id": "bb-2027-01-13-eddie-9v-jordan-rein-rescheduled-date",
@@ -1585,15 +1585,7 @@
    "price_display": "Free · $15 tables",
    "free": true,
    "table_price": 15.0,
-   "tiers": [
-    {
-     "name": "Seats up to 4",
-     "base": 18.54,
-     "fee": 0.0,
-     "total": 18.54,
-     "status": ""
-    }
-   ],
+   "tiers": [],
    "ticket_url": "https://app.opendate.io/confirms/759208/web_orders/new"
   },
   {
@@ -2413,15 +2405,7 @@
    "price_display": "Free · $15 tables",
    "free": true,
    "table_price": 15.0,
-   "tiers": [
-    {
-     "name": "Seats up to 4",
-     "base": 18.54,
-     "fee": 0.0,
-     "total": 18.54,
-     "status": ""
-    }
-   ],
+   "tiers": [],
    "ticket_url": "https://app.opendate.io/confirms/816201/web_orders/new"
   },
   {
@@ -2847,15 +2831,7 @@
    "price_display": "Free · $15 tables",
    "free": true,
    "table_price": 15.0,
-   "tiers": [
-    {
-     "name": "Seats up to 4",
-     "base": 18.54,
-     "fee": 0.0,
-     "total": 18.54,
-     "status": ""
-    }
-   ],
+   "tiers": [],
    "ticket_url": "https://app.opendate.io/confirms/750098/web_orders/new"
   },
   {
@@ -3263,15 +3239,7 @@
    "price_display": "Free · $15 tables",
    "free": true,
    "table_price": 15.0,
-   "tiers": [
-    {
-     "name": "Seats up to 4",
-     "base": 18.54,
-     "fee": 0.0,
-     "total": 18.54,
-     "status": ""
-    }
-   ],
+   "tiers": [],
    "ticket_url": "https://app.opendate.io/confirms/816206/web_orders/new"
   },
   {
@@ -3349,6 +3317,23 @@
    "table_price": null,
    "tiers": [],
    "ticket_url": "https://buytickets.at/reveler/2590981"
+  },
+  {
+   "id": "bb-2027-03-07-sunsquabi",
+   "title": "SUNSQUABI",
+   "date": "2027-03-07",
+   "doors": "7:00 PM",
+   "show_time": "",
+   "venue": "The Broadberry",
+   "url": "https://thebroadberry.com/event/sunsquabi/the-broadberry-2/richmond-virginia/",
+   "kind": "m",
+   "age": "",
+   "address": "",
+   "price_display": "Pricier tickets",
+   "free": false,
+   "table_price": null,
+   "tiers": [],
+   "ticket_url": "https://thebroadberry.com/event/sunsquabi/the-broadberry-2/richmond-virginia/"
   },
   {
    "id": "canalclub-2027-03-08-rev3rent-mauled-destroy-all-humans-displaced",
@@ -3786,15 +3771,7 @@
    "price_display": "Free · $15 tables",
    "free": true,
    "table_price": 15.0,
-   "tiers": [
-    {
-     "name": "Seats up to 4",
-     "base": 18.54,
-     "fee": 0.0,
-     "total": 18.54,
-     "status": ""
-    }
-   ],
+   "tiers": [],
    "ticket_url": "https://app.opendate.io/confirms/816208/web_orders/new"
   },
   {
@@ -4335,15 +4312,7 @@
    "price_display": "Free · $15 tables",
    "free": true,
    "table_price": 15.0,
-   "tiers": [
-    {
-     "name": "Seats up to 4",
-     "base": 18.54,
-     "fee": 0.0,
-     "total": 18.54,
-     "status": ""
-    }
-   ],
+   "tiers": [],
    "ticket_url": "https://app.opendate.io/confirms/816209/web_orders/new"
   },
   {
@@ -4411,15 +4380,7 @@
    "price_display": "Free · $15 tables",
    "free": true,
    "table_price": 15.0,
-   "tiers": [
-    {
-     "name": "Seats up to 4",
-     "base": 18.54,
-     "fee": 0.0,
-     "total": 18.54,
-     "status": ""
-    }
-   ],
+   "tiers": [],
    "ticket_url": "https://app.opendate.io/confirms/816205/web_orders/new"
   },
   {
@@ -4453,15 +4414,7 @@
    "price_display": "Free · $15 tables",
    "free": true,
    "table_price": 15.0,
-   "tiers": [
-    {
-     "name": "Seats up to 4",
-     "base": 18.54,
-     "fee": 0.0,
-     "total": 18.54,
-     "status": ""
-    }
-   ],
+   "tiers": [],
    "ticket_url": "https://app.opendate.io/confirms/816211/web_orders/new"
   },
   {
@@ -4478,15 +4431,7 @@
    "price_display": "Free · $15 tables",
    "free": true,
    "table_price": 15.0,
-   "tiers": [
-    {
-     "name": "Seats up to 4",
-     "base": 18.54,
-     "fee": 0.0,
-     "total": 18.54,
-     "status": ""
-    }
-   ],
+   "tiers": [],
    "ticket_url": "https://app.opendate.io/confirms/816202/web_orders/new"
   },
   {
