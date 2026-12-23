@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T12:38:37-05:00",
+ "updated": "2026-12-23T12:12:08-05:00",
  "venues": [
   "Gallery5"
  ],
@@ -22,6 +22,57 @@
    "ticket_url": "https://gallery5arts.org/calendar/rival-booking-remembrance-doomhauer-plutonium-womb-biscuitslut-sc"
   },
   {
+   "id": "gallery5-2027-01-08-first-fridays-no-prompt-required",
+   "title": "First Fridays: \"No Prompt Required\"",
+   "date": "2027-01-08",
+   "doors": "",
+   "show_time": "5:00 PM",
+   "venue": "Gallery5",
+   "url": "https://gallery5arts.org/calendar/first-fridays-no-prompt-required",
+   "kind": "m",
+   "age": "",
+   "address": "200 W Marshall St, Richmond, VA",
+   "price_display": "Free",
+   "free": true,
+   "table_price": null,
+   "tiers": [],
+   "ticket_url": "https://gallery5arts.org/calendar/first-fridays-no-prompt-required"
+  },
+  {
+   "id": "gallery5-2027-01-17-activism-in-action-sewing-circle-with-megan-nolde",
+   "title": "Activism in Action - Sewing Circle with Megan Nolde",
+   "date": "2027-01-17",
+   "doors": "",
+   "show_time": "2:00 PM",
+   "venue": "Gallery5",
+   "url": "https://gallery5arts.org/calendar/activism-in-action-sewing-circle-megan-nolde",
+   "kind": "m",
+   "age": "",
+   "address": "200 W Marshall St, Richmond, VA",
+   "price_display": "Free",
+   "free": true,
+   "table_price": null,
+   "tiers": [],
+   "ticket_url": "https://gallery5arts.org/calendar/activism-in-action-sewing-circle-megan-nolde"
+  },
+  {
+   "id": "gallery5-2027-01-18-activism-in-action-mlk-day-of-service-with-friends-of-east-e",
+   "title": "Activism in Action - MLK Day of Service with Friends of East End",
+   "date": "2027-01-18",
+   "doors": "",
+   "show_time": "10:00 AM",
+   "venue": "Gallery5",
+   "url": "https://gallery5arts.org/calendar/activism-in-action-mlk-day-service-friends-east-end",
+   "kind": "m",
+   "age": "",
+   "address": "200 W Marshall St, Richmond, VA",
+   "price_display": "Free",
+   "free": true,
+   "table_price": null,
+   "tiers": [],
+   "ticket_url": "https://www.eventbrite.com/e/activism-in-action-mlk-day-of-service-with-friends-of-east-end-registration-2007717188156"
+  },
+  {
    "id": "gallery5-2027-01-19-morgan-garrett-with-navi-and-white-beast",
    "title": "Morgan Garrett with Navi and White Beast",
    "date": "2027-01-19",
@@ -39,6 +90,40 @@
    "ticket_url": "https://www.eventbrite.com/e/morgan-garrett-with-navi-and-white-beast-tickets-2004393909139"
   },
   {
+   "id": "gallery5-2027-01-24-night-hawk-sneaky-miles-and-johanna-wacker",
+   "title": "Night Hawk, Sneaky Miles and Johanna Wacker",
+   "date": "2027-01-24",
+   "doors": "",
+   "show_time": "7:00 PM",
+   "venue": "Gallery5",
+   "url": "https://gallery5arts.org/calendar/night-hawk-sneaky-miles-johanna-wacker",
+   "kind": "m",
+   "age": "",
+   "address": "200 W Marshall St, Richmond, VA",
+   "price_display": "$15 adv · $18 door",
+   "free": false,
+   "table_price": null,
+   "tiers": [],
+   "ticket_url": "https://gallery5arts.org/calendar/night-hawk-sneaky-miles-johanna-wacker"
+  },
+  {
+   "id": "gallery5-2027-01-31-activism-in-action-planning-your-spring-garden-with-sara-rae",
+   "title": "Activism in Action - Planning Your Spring Garden with Sara & Rae",
+   "date": "2027-01-31",
+   "doors": "",
+   "show_time": "1:00 PM",
+   "venue": "Gallery5",
+   "url": "https://gallery5arts.org/calendar/activism-in-action-planning-your-spring-garden-sara-rae",
+   "kind": "m",
+   "age": "",
+   "address": "200 W Marshall St, Richmond, VA",
+   "price_display": "Free",
+   "free": true,
+   "table_price": null,
+   "tiers": [],
+   "ticket_url": "https://gallery5arts.org/calendar/activism-in-action-planning-your-spring-garden-sara-rae"
+  },
+  {
    "id": "gallery5-2027-02-13-cold-heat-a-pole-showcase",
    "title": "Cold Heat: A Pole Showcase",
    "date": "2027-02-13",
@@ -54,6 +139,23 @@
    "table_price": null,
    "tiers": [],
    "ticket_url": "https://www.eventbrite.com/e/cold-heat-tickets-2006341843463?aff=oddtdtcreator"
+  },
+  {
+   "id": "gallery5-2027-04-15-nico-play",
+   "title": "Nico Play",
+   "date": "2027-04-15",
+   "doors": "",
+   "show_time": "7:00 PM",
+   "venue": "Gallery5",
+   "url": "https://gallery5arts.org/calendar/nico-play",
+   "kind": "m",
+   "age": "",
+   "address": "200 W Marshall St, Richmond, VA",
+   "price_display": "$20",
+   "free": false,
+   "table_price": null,
+   "tiers": [],
+   "ticket_url": "https://gallery5arts.org/calendar/nico-play"
   }
  ]
 }

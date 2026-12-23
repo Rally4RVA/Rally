@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T12:43:23-05:00",
+ "updated": "2026-12-23T12:16:50-05:00",
  "venues": [
   "The Camel",
   "Cobra Cabana",
@@ -19,106 +19,6 @@
   "Bottoms Up Pizza"
  ],
  "events": [
-  {
-   "id": "brambly-2026-12-22-trivia-in-the-restaurant",
-   "title": "Trivia in the Restaurant",
-   "date": "2026-12-22",
-   "doors": "",
-   "show_time": "",
-   "venue": "Brambly Park",
-   "url": "https://www.bramblypark.com/eventscalendar",
-   "kind": "o",
-   "age": "",
-   "address": "1708 Belleville St, Richmond, VA",
-   "price_display": "",
-   "free": false,
-   "table_price": null,
-   "tiers": [],
-   "ticket_url": "https://www.bramblypark.com/eventscalendar"
-  },
-  {
-   "id": "hardywood-2026-12-22-hardywood-presents-carols-and-barrels",
-   "title": "HARDYWOOD PRESENTS: Carols and Barrels",
-   "date": "2026-12-22",
-   "doors": "",
-   "show_time": "7:00 PM",
-   "venue": "Hardywood",
-   "url": "https://www.hardywood.com/richmond-events/hardywood-presents-carols-and-barrels",
-   "kind": "o",
-   "age": "",
-   "address": "2410 Ownby Ln, Richmond, VA",
-   "price_display": "Free",
-   "free": true,
-   "table_price": null,
-   "tiers": [],
-   "ticket_url": "https://www.hardywood.com/richmond-events/hardywood-presents-carols-and-barrels"
-  },
-  {
-   "id": "hardywood-2026-12-22-high-five-trivia-every-tuesday",
-   "title": "High Five Trivia - Every Tuesday!",
-   "date": "2026-12-22",
-   "doors": "",
-   "show_time": "7:00 PM",
-   "venue": "Hardywood",
-   "url": "https://www.hardywood.com/richmond-events/ap4rdll4634ayfn-36n7g-tmc58-y4t5y-7bn9a-xdw8g-cwb7j-elbwk-mhyr7-3xzwm-5sy7k-bkr3j-gxaez-59mn2-khdap-7mg2w-bl4jj-hdznl-gpt2a-aak9z-7c3y7-pzltz-el58y-gejxg-jl9cw-rcp5a-m5lzf",
-   "kind": "o",
-   "age": "",
-   "address": "2410 Ownby Ln, Richmond, VA",
-   "price_display": "Free",
-   "free": true,
-   "table_price": null,
-   "tiers": [],
-   "ticket_url": "https://www.hardywood.com/richmond-events/ap4rdll4634ayfn-36n7g-tmc58-y4t5y-7bn9a-xdw8g-cwb7j-elbwk-mhyr7-3xzwm-5sy7k-bkr3j-gxaez-59mn2-khdap-7mg2w-bl4jj-hdznl-gpt2a-aak9z-7c3y7-pzltz-el58y-gejxg-jl9cw-rcp5a-m5lzf"
-  },
-  {
-   "id": "reveler-2026-12-22-clarke-caputo-randazzo-holiday-gala-show-7-00-pm",
-   "title": "Clarke / Caputo / Randazzo Holiday Gala Show",
-   "date": "2026-12-22",
-   "doors": "",
-   "show_time": "7:00 PM",
-   "venue": "Révéler",
-   "url": "https://www.revelerexperiences.com/event/clarke-caputo-randazzo-122026",
-   "kind": "m",
-   "age": "",
-   "address": "3108 W Cary St, Richmond, VA",
-   "price_display": "$17.50",
-   "free": false,
-   "table_price": null,
-   "tiers": [],
-   "ticket_url": "https://buytickets.at/reveler/2552947"
-  },
-  {
-   "id": "j-roddy-xmas-to-the-bone-22-dec",
-   "title": "J Roddy: Xmas to the Bone",
-   "date": "2026-12-22",
-   "doors": "7:00 PM",
-   "show_time": "8:00 PM",
-   "venue": "The Camel",
-   "url": "https://www.thecamel.org/shows/j-roddy-xmas-to-the-bone-22-dec",
-   "kind": "m",
-   "age": "All Ages",
-   "address": "1621 West Broad Street, Richmond, VA, 23220, US",
-   "price_display": "$61.15",
-   "free": false,
-   "table_price": null,
-   "tiers": [
-    {
-     "name": "Early Bird",
-     "base": 40.0,
-     "fee": 10.82,
-     "total": 50.82,
-     "status": "Sold out"
-    },
-    {
-     "name": "General Admission",
-     "base": 50.0,
-     "fee": 11.15,
-     "total": 61.15,
-     "status": ""
-    }
-   ],
-   "ticket_url": "https://app.opendate.io/confirms/751664/web_orders/new"
-  },
   {
    "id": "reveler-2026-12-23-duke-ellington-s-nutcracker-performed-by-the-orbital-big-ban-",
    "title": "Duke Ellington'S Nutcracker Performed By The Orbital Big Band",
@@ -211,23 +111,6 @@
    "table_price": null,
    "tiers": [],
    "ticket_url": "https://thebroadberry.com/event/fear-of-music-a-talking-heads-tribute-w-night-idea/the-broadberry-2/richmond-virginia/"
-  },
-  {
-   "id": "mainline-2026-12-23-jammin-on-the-tracks",
-   "title": "Jammin' on the Tracks",
-   "date": "2026-12-23",
-   "doors": "",
-   "show_time": "7:00 PM",
-   "venue": "Main Line Brewery",
-   "url": "https://www.mainlinerva.com/eventsatmainline/new-event-jammin-on-the-tracks-hcdd8-tkkyt-8acsf-pamh3-y5rd7",
-   "kind": "m",
-   "age": "",
-   "address": "1603 Ownby Ln, Richmond, VA",
-   "price_display": "Free",
-   "free": true,
-   "table_price": null,
-   "tiers": [],
-   "ticket_url": "https://www.mainlinerva.com/eventsatmainline/new-event-jammin-on-the-tracks-hcdd8-tkkyt-8acsf-pamh3-y5rd7"
   },
   {
    "id": "holiday-karaoke-party-23-dec",
@@ -1186,6 +1069,40 @@
    "ticket_url": "https://buytickets.at/reveler/2568755"
   },
   {
+   "id": "gallery5-2027-01-08-first-fridays-no-prompt-required",
+   "title": "First Fridays: \"No Prompt Required\"",
+   "date": "2027-01-08",
+   "doors": "",
+   "show_time": "5:00 PM",
+   "venue": "Gallery5",
+   "url": "https://gallery5arts.org/calendar/first-fridays-no-prompt-required",
+   "kind": "m",
+   "age": "",
+   "address": "200 W Marshall St, Richmond, VA",
+   "price_display": "Free",
+   "free": true,
+   "table_price": null,
+   "tiers": [],
+   "ticket_url": "https://gallery5arts.org/calendar/first-fridays-no-prompt-required"
+  },
+  {
+   "id": "hardywood-2027-01-08-baila-mambo-at-hardywood",
+   "title": "BAILA MAMBO AT HARDYWOOD",
+   "date": "2027-01-08",
+   "doors": "",
+   "show_time": "5:30 PM",
+   "venue": "Hardywood",
+   "url": "https://www.hardywood.com/richmond-events/bailamos-rva-x-mambo-bones",
+   "kind": "m",
+   "age": "",
+   "address": "2410 Ownby Ln, Richmond, VA",
+   "price_display": "Free",
+   "free": true,
+   "table_price": null,
+   "tiers": [],
+   "ticket_url": "https://www.hardywood.com/richmond-events/bailamos-rva-x-mambo-bones"
+  },
+  {
    "id": "beers-banjos-slack-family-band-08-jan",
    "title": "Beers & Banjos: Slack Family Band",
    "date": "2027-01-08",
@@ -1199,15 +1116,7 @@
    "price_display": "Free · $15 tables",
    "free": true,
    "table_price": 15.0,
-   "tiers": [
-    {
-     "name": "Seats up to 4",
-     "base": 18.54,
-     "fee": 0.0,
-     "total": 18.54,
-     "status": ""
-    }
-   ],
+   "tiers": [],
    "ticket_url": "https://app.opendate.io/confirms/816203/web_orders/new"
   },
   {
@@ -1236,13 +1145,21 @@
    "venue": "The Camel",
    "url": "https://www.thecamel.org/shows/first-fridays-w-receiver-feat-human-worm-this-man-may-die-transgender-basketball-player-08-jan",
    "kind": "m",
-   "age": "",
-   "address": "",
-   "price_display": "",
+   "age": "All Ages",
+   "address": "1621 West Broad Street, Richmond, VA, 23220, US",
+   "price_display": "$15.44",
    "free": false,
    "table_price": null,
-   "tiers": [],
-   "ticket_url": "https://app.opendate.io/forms/c0596fb2-9f37-4685-bb53-4e6481ec6bed"
+   "tiers": [
+    {
+     "name": "Advance (1)",
+     "base": 12.0,
+     "fee": 3.44,
+     "total": 15.44,
+     "status": ""
+    }
+   ],
+   "ticket_url": "https://app.opendate.io/confirms/757965/web_orders/new"
   },
   {
    "id": "reveler-2027-01-09-say-less-brass-band-3-00-pm",
@@ -1585,7 +1502,15 @@
    "price_display": "Free · $15 tables",
    "free": true,
    "table_price": 15.0,
-   "tiers": [],
+   "tiers": [
+    {
+     "name": "Seats up to 4",
+     "base": 18.54,
+     "fee": 0.0,
+     "total": 18.54,
+     "status": ""
+    }
+   ],
    "ticket_url": "https://app.opendate.io/confirms/759208/web_orders/new"
   },
   {
@@ -1733,6 +1658,23 @@
    "ticket_url": "https://buytickets.at/reveler/2554297"
   },
   {
+   "id": "gallery5-2027-01-17-activism-in-action-sewing-circle-with-megan-nolde",
+   "title": "Activism in Action - Sewing Circle with Megan Nolde",
+   "date": "2027-01-17",
+   "doors": "",
+   "show_time": "2:00 PM",
+   "venue": "Gallery5",
+   "url": "https://gallery5arts.org/calendar/activism-in-action-sewing-circle-megan-nolde",
+   "kind": "m",
+   "age": "",
+   "address": "200 W Marshall St, Richmond, VA",
+   "price_display": "Free",
+   "free": true,
+   "table_price": null,
+   "tiers": [],
+   "ticket_url": "https://gallery5arts.org/calendar/activism-in-action-sewing-circle-megan-nolde"
+  },
+  {
    "id": "poison-run-rigourous-institution-destruct-gnostics-housie-17-jan",
    "title": "Poison Run, Rigourous Institution, Destruct, Gnostics, Housie",
    "date": "2027-01-17",
@@ -1790,6 +1732,23 @@
    "table_price": null,
    "tiers": [],
    "ticket_url": "https://buytickets.at/reveler/2595564"
+  },
+  {
+   "id": "gallery5-2027-01-18-activism-in-action-mlk-day-of-service-with-friends-of-east-e",
+   "title": "Activism in Action - MLK Day of Service with Friends of East End",
+   "date": "2027-01-18",
+   "doors": "",
+   "show_time": "10:00 AM",
+   "venue": "Gallery5",
+   "url": "https://gallery5arts.org/calendar/activism-in-action-mlk-day-service-friends-east-end",
+   "kind": "m",
+   "age": "",
+   "address": "200 W Marshall St, Richmond, VA",
+   "price_display": "Free",
+   "free": true,
+   "table_price": null,
+   "tiers": [],
+   "ticket_url": "https://www.eventbrite.com/e/activism-in-action-mlk-day-of-service-with-friends-of-east-end-registration-2007717188156"
   },
   {
    "id": "christian-nomillionaires-hazel-grove-bijoux-nouveau-18-jan",
@@ -2062,6 +2021,23 @@
    "ticket_url": "https://www.tixr.com/groups/thecanalclub/events/here-comes-your-band-pixies-tribute-216232"
   },
   {
+   "id": "gallery5-2027-01-24-night-hawk-sneaky-miles-and-johanna-wacker",
+   "title": "Night Hawk, Sneaky Miles and Johanna Wacker",
+   "date": "2027-01-24",
+   "doors": "",
+   "show_time": "7:00 PM",
+   "venue": "Gallery5",
+   "url": "https://gallery5arts.org/calendar/night-hawk-sneaky-miles-johanna-wacker",
+   "kind": "m",
+   "age": "",
+   "address": "200 W Marshall St, Richmond, VA",
+   "price_display": "$15 adv · $18 door",
+   "free": false,
+   "table_price": null,
+   "tiers": [],
+   "ticket_url": "https://gallery5arts.org/calendar/night-hawk-sneaky-miles-johanna-wacker"
+  },
+  {
    "id": "reveler-2027-01-24-jazz-workshop-a-jam-session-with-mike-hawkins-dr-weldon-hill-7-00-pm",
    "title": "Jazz Workshop A Jam Session With Mike Hawkins, Dr. Weldon Hill, And Karl Tietze",
    "date": "2027-01-24",
@@ -2077,6 +2053,31 @@
    "table_price": null,
    "tiers": [],
    "ticket_url": "https://buytickets.at/reveler/2595564"
+  },
+  {
+   "id": "midmajor-dead-billionaires-babe-lewis-jake-the-dog-26-jan",
+   "title": "Midmajor, Dead Billionaires, Jake The Dog",
+   "date": "2027-01-26",
+   "doors": "7:00 PM",
+   "show_time": "8:00 PM",
+   "venue": "The Camel",
+   "url": "https://www.thecamel.org/shows/midmajor-dead-billionaires-babe-lewis-jake-the-dog-26-jan",
+   "kind": "m",
+   "age": "All Ages",
+   "address": "1621 West Broad Street, Richmond, VA, 23220, US",
+   "price_display": "$18.54",
+   "free": false,
+   "table_price": null,
+   "tiers": [
+    {
+     "name": "General Admissions",
+     "base": 15.0,
+     "fee": 3.54,
+     "total": 18.54,
+     "status": ""
+    }
+   ],
+   "ticket_url": "https://app.opendate.io/confirms/798720/web_orders/new"
   },
   {
    "id": "bb-2027-01-27-jeromes-dream-policy-of-3-and-ostraca",
@@ -2314,6 +2315,40 @@
    "table_price": null,
    "tiers": [],
    "ticket_url": "https://thebroadberry.com/event/hot-in-herre-2000s-dance-party-18-2/the-broadberry-2/richmond-virginia/"
+  },
+  {
+   "id": "gallery5-2027-01-31-activism-in-action-planning-your-spring-garden-with-sara-rae",
+   "title": "Activism in Action - Planning Your Spring Garden with Sara & Rae",
+   "date": "2027-01-31",
+   "doors": "",
+   "show_time": "1:00 PM",
+   "venue": "Gallery5",
+   "url": "https://gallery5arts.org/calendar/activism-in-action-planning-your-spring-garden-sara-rae",
+   "kind": "m",
+   "age": "",
+   "address": "200 W Marshall St, Richmond, VA",
+   "price_display": "Free",
+   "free": true,
+   "table_price": null,
+   "tiers": [],
+   "ticket_url": "https://gallery5arts.org/calendar/activism-in-action-planning-your-spring-garden-sara-rae"
+  },
+  {
+   "id": "hardywood-2027-01-31-the-mystics-caravan",
+   "title": "The Mystics Caravan",
+   "date": "2027-01-31",
+   "doors": "",
+   "show_time": "2:00 PM",
+   "venue": "Hardywood",
+   "url": "https://www.hardywood.com/richmond-events/the-mystics-caravan",
+   "kind": "o",
+   "age": "",
+   "address": "2410 Ownby Ln, Richmond, VA",
+   "price_display": "Free",
+   "free": true,
+   "table_price": null,
+   "tiers": [],
+   "ticket_url": "https://www.hardywood.com/richmond-events/the-mystics-caravan"
   },
   {
    "id": "spiral-drifters-rival-martyr-driftw00d-ataraxia-31-jan",
@@ -2831,7 +2866,15 @@
    "price_display": "Free · $15 tables",
    "free": true,
    "table_price": 15.0,
-   "tiers": [],
+   "tiers": [
+    {
+     "name": "Seats up to 4",
+     "base": 18.54,
+     "fee": 0.0,
+     "total": 18.54,
+     "status": ""
+    }
+   ],
    "ticket_url": "https://app.opendate.io/confirms/750098/web_orders/new"
   },
   {
@@ -3970,6 +4013,23 @@
    "ticket_url": "https://www.etix.com/ticket/p/82759865/?partner_id=240"
   },
   {
+   "id": "gallery5-2027-04-15-nico-play",
+   "title": "Nico Play",
+   "date": "2027-04-15",
+   "doors": "",
+   "show_time": "7:00 PM",
+   "venue": "Gallery5",
+   "url": "https://gallery5arts.org/calendar/nico-play",
+   "kind": "m",
+   "age": "",
+   "address": "200 W Marshall St, Richmond, VA",
+   "price_display": "$20",
+   "free": false,
+   "table_price": null,
+   "tiers": [],
+   "ticket_url": "https://gallery5arts.org/calendar/nico-play"
+  },
+  {
    "id": "beers-and-banjos-garden-variety-string-band-16-apr",
    "title": "Beers and Banjos: Garden Variety String Band",
    "date": "2027-04-16",
@@ -3983,7 +4043,15 @@
    "price_display": "Free · $15 tables",
    "free": true,
    "table_price": 15.0,
-   "tiers": [],
+   "tiers": [
+    {
+     "name": "Seats up to 4",
+     "base": 25.25,
+     "fee": 0.0,
+     "total": 25.25,
+     "status": ""
+    }
+   ],
    "ticket_url": "https://app.opendate.io/confirms/750117/web_orders/new"
   },
   {
@@ -4202,15 +4270,7 @@
    "price_display": "Free · $15 tables",
    "free": true,
    "table_price": 15.0,
-   "tiers": [
-    {
-     "name": "Seats up to 4",
-     "base": 18.54,
-     "fee": 0.0,
-     "total": 18.54,
-     "status": ""
-    }
-   ],
+   "tiers": [],
    "ticket_url": "https://app.opendate.io/confirms/816207/web_orders/new"
   },
   {
@@ -4410,7 +4470,7 @@
    "url": "https://www.thecamel.org/shows/beers-banjos-slack-family-band-06-aug",
    "kind": "m",
    "age": "",
-   "address": "1621 West Broad Street, Richmond, VA, 23220, US",
+   "address": "",
    "price_display": "Free · $15 tables",
    "free": true,
    "table_price": 15.0,
@@ -4444,7 +4504,7 @@
    "url": "https://www.thecamel.org/shows/beers-banjos-slack-family-band-01-oct",
    "kind": "m",
    "age": "",
-   "address": "1621 West Broad Street, Richmond, VA, 23220, US",
+   "address": "",
    "price_display": "Free · $15 tables",
    "free": true,
    "table_price": 15.0,

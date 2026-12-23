@@ -1,41 +1,9 @@
 {
- "updated": "2026-12-22T12:37:57-05:00",
+ "updated": "2026-12-23T12:11:19-05:00",
  "venues": [
   "The Camel"
  ],
  "events": [
-  {
-   "id": "j-roddy-xmas-to-the-bone-22-dec",
-   "title": "J Roddy: Xmas to the Bone",
-   "date": "2026-12-22",
-   "doors": "7:00 PM",
-   "show_time": "8:00 PM",
-   "venue": "The Camel",
-   "url": "https://www.thecamel.org/shows/j-roddy-xmas-to-the-bone-22-dec",
-   "kind": "m",
-   "age": "All Ages",
-   "address": "1621 West Broad Street, Richmond, VA, 23220, US",
-   "price_display": "$61.15",
-   "free": false,
-   "table_price": null,
-   "tiers": [
-    {
-     "name": "Early Bird",
-     "base": 40.0,
-     "fee": 10.82,
-     "total": 50.82,
-     "status": "Sold out"
-    },
-    {
-     "name": "General Admission",
-     "base": 50.0,
-     "fee": 11.15,
-     "total": 61.15,
-     "status": ""
-    }
-   ],
-   "ticket_url": "https://app.opendate.io/confirms/751664/web_orders/new"
-  },
   {
    "id": "fundraiser-and-holiday-concert-for-mako-music-school-23-dec",
    "title": "Fundraiser and Holiday Concert for Mako Music School",
@@ -343,15 +311,7 @@
    "price_display": "Free · $15 tables",
    "free": true,
    "table_price": 15.0,
-   "tiers": [
-    {
-     "name": "Seats up to 4",
-     "base": 18.54,
-     "fee": 0.0,
-     "total": 18.54,
-     "status": ""
-    }
-   ],
+   "tiers": [],
    "ticket_url": "https://app.opendate.io/confirms/816203/web_orders/new"
   },
   {
@@ -363,13 +323,21 @@
    "venue": "The Camel",
    "url": "https://www.thecamel.org/shows/first-fridays-w-receiver-feat-human-worm-this-man-may-die-transgender-basketball-player-08-jan",
    "kind": "m",
-   "age": "",
-   "address": "",
-   "price_display": "",
+   "age": "All Ages",
+   "address": "1621 West Broad Street, Richmond, VA, 23220, US",
+   "price_display": "$15.44",
    "free": false,
    "table_price": null,
-   "tiers": [],
-   "ticket_url": "https://app.opendate.io/forms/c0596fb2-9f37-4685-bb53-4e6481ec6bed"
+   "tiers": [
+    {
+     "name": "Advance (1)",
+     "base": 12.0,
+     "fee": 3.44,
+     "total": 15.44,
+     "status": ""
+    }
+   ],
+   "ticket_url": "https://app.opendate.io/confirms/757965/web_orders/new"
   },
   {
    "id": "way-she-goes-single-release-w-heavy-friends-false-nectar-luna-light-09-jan",
@@ -517,7 +485,15 @@
    "price_display": "Free · $15 tables",
    "free": true,
    "table_price": 15.0,
-   "tiers": [],
+   "tiers": [
+    {
+     "name": "Seats up to 4",
+     "base": 18.54,
+     "fee": 0.0,
+     "total": 18.54,
+     "status": ""
+    }
+   ],
    "ticket_url": "https://app.opendate.io/confirms/759208/web_orders/new"
   },
   {
@@ -669,6 +645,31 @@
     }
    ],
    "ticket_url": "https://app.opendate.io/confirms/747431/web_orders/new"
+  },
+  {
+   "id": "midmajor-dead-billionaires-babe-lewis-jake-the-dog-26-jan",
+   "title": "Midmajor, Dead Billionaires, Jake The Dog",
+   "date": "2027-01-26",
+   "doors": "7:00 PM",
+   "show_time": "8:00 PM",
+   "venue": "The Camel",
+   "url": "https://www.thecamel.org/shows/midmajor-dead-billionaires-babe-lewis-jake-the-dog-26-jan",
+   "kind": "m",
+   "age": "All Ages",
+   "address": "1621 West Broad Street, Richmond, VA, 23220, US",
+   "price_display": "$18.54",
+   "free": false,
+   "table_price": null,
+   "tiers": [
+    {
+     "name": "General Admissions",
+     "base": 15.0,
+     "fee": 3.54,
+     "total": 18.54,
+     "status": ""
+    }
+   ],
+   "ticket_url": "https://app.opendate.io/confirms/798720/web_orders/new"
   },
   {
    "id": "spiral-drifters-rival-martyr-driftw00d-ataraxia-31-jan",
@@ -889,7 +890,15 @@
    "price_display": "Free · $15 tables",
    "free": true,
    "table_price": 15.0,
-   "tiers": [],
+   "tiers": [
+    {
+     "name": "Seats up to 4",
+     "base": 18.54,
+     "fee": 0.0,
+     "total": 18.54,
+     "status": ""
+    }
+   ],
    "ticket_url": "https://app.opendate.io/confirms/750098/web_orders/new"
   },
   {
@@ -1225,7 +1234,15 @@
    "price_display": "Free · $15 tables",
    "free": true,
    "table_price": 15.0,
-   "tiers": [],
+   "tiers": [
+    {
+     "name": "Seats up to 4",
+     "base": 25.25,
+     "fee": 0.0,
+     "total": 25.25,
+     "status": ""
+    }
+   ],
    "ticket_url": "https://app.opendate.io/confirms/750117/web_orders/new"
   },
   {
@@ -1342,15 +1359,7 @@
    "price_display": "Free · $15 tables",
    "free": true,
    "table_price": 15.0,
-   "tiers": [
-    {
-     "name": "Seats up to 4",
-     "base": 18.54,
-     "fee": 0.0,
-     "total": 18.54,
-     "status": ""
-    }
-   ],
+   "tiers": [],
    "ticket_url": "https://app.opendate.io/confirms/816207/web_orders/new"
   },
   {
@@ -1397,7 +1406,7 @@
    "url": "https://www.thecamel.org/shows/beers-banjos-slack-family-band-06-aug",
    "kind": "m",
    "age": "",
-   "address": "1621 West Broad Street, Richmond, VA, 23220, US",
+   "address": "",
    "price_display": "Free · $15 tables",
    "free": true,
    "table_price": 15.0,
@@ -1431,7 +1440,7 @@
    "url": "https://www.thecamel.org/shows/beers-banjos-slack-family-band-01-oct",
    "kind": "m",
    "age": "",
-   "address": "1621 West Broad Street, Richmond, VA, 23220, US",
+   "address": "",
    "price_display": "Free · $15 tables",
    "free": true,
    "table_price": 15.0,
