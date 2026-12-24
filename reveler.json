@@ -1,26 +1,9 @@
 {
- "updated": "2026-12-23T12:14:06-05:00",
+ "updated": "2026-12-24T12:13:48-05:00",
  "venues": [
   "Révéler"
  ],
  "events": [
-  {
-   "id": "reveler-2026-12-23-duke-ellington-s-nutcracker-performed-by-the-orbital-big-ban-",
-   "title": "Duke Ellington'S Nutcracker Performed By The Orbital Big Band",
-   "date": "2026-12-23",
-   "doors": "",
-   "show_time": "",
-   "venue": "Révéler",
-   "url": "https://www.revelerexperiences.com/event/duke-ellingtons-nutcracker-12232026",
-   "kind": "m",
-   "age": "",
-   "address": "3108 W Cary St, Richmond, VA",
-   "price_display": "Sold out",
-   "free": false,
-   "table_price": null,
-   "tiers": [],
-   "ticket_url": "https://buytickets.at/reveler/2547644"
-  },
   {
    "id": "reveler-2026-12-26-plunky-oneness-of-juju-9-30-pm",
    "title": "Plunky & Oneness Of Juju",
@@ -311,6 +294,23 @@
    "ticket_url": "https://buytickets.at/reveler/2595564"
   },
   {
+   "id": "reveler-2027-01-11-elizabeth-wise-7-00-pm",
+   "title": "Elizabeth Wise",
+   "date": "2027-01-11",
+   "doors": "",
+   "show_time": "7:00 PM",
+   "venue": "Révéler",
+   "url": "https://www.revelerexperiences.com/event/elizabeth-wise-01112027",
+   "kind": "m",
+   "age": "21+",
+   "address": "3108 W Cary St, Richmond, VA",
+   "price_display": "$15",
+   "free": false,
+   "table_price": null,
+   "tiers": [],
+   "ticket_url": "https://buytickets.at/reveler/2595560"
+  },
+  {
    "id": "reveler-2027-01-12-rattlemouth-7-00-pm",
    "title": "Rattlemouth",
    "date": "2027-01-12",
@@ -479,6 +479,23 @@
    "table_price": null,
    "tiers": [],
    "ticket_url": "https://buytickets.at/reveler/2595564"
+  },
+  {
+   "id": "reveler-2027-01-27-lady-e-blues-on-the-menu-",
+   "title": "Lady E: Blues On The Menu",
+   "date": "2027-01-27",
+   "doors": "",
+   "show_time": "",
+   "venue": "Révéler",
+   "url": "https://www.revelerexperiences.com/event/lady-e-blues-on-the-menu",
+   "kind": "m",
+   "age": "",
+   "address": "3108 W Cary St, Richmond, VA",
+   "price_display": "$30",
+   "free": false,
+   "table_price": null,
+   "tiers": [],
+   "ticket_url": "https://buytickets.at/reveler/2601041"
   },
   {
    "id": "reveler-2027-01-29-skydog-unplugged-",

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T12:16:50-05:00",
+ "updated": "2026-12-24T12:16:32-05:00",
  "venues": [
   "The Camel",
   "Cobra Cabana",
@@ -19,133 +19,6 @@
   "Bottoms Up Pizza"
  ],
  "events": [
-  {
-   "id": "reveler-2026-12-23-duke-ellington-s-nutcracker-performed-by-the-orbital-big-ban-",
-   "title": "Duke Ellington'S Nutcracker Performed By The Orbital Big Band",
-   "date": "2026-12-23",
-   "doors": "",
-   "show_time": "",
-   "venue": "Révéler",
-   "url": "https://www.revelerexperiences.com/event/duke-ellingtons-nutcracker-12232026",
-   "kind": "m",
-   "age": "",
-   "address": "3108 W Cary St, Richmond, VA",
-   "price_display": "Sold out",
-   "free": false,
-   "table_price": null,
-   "tiers": [],
-   "ticket_url": "https://buytickets.at/reveler/2547644"
-  },
-  {
-   "id": "northside-2026-12-23-flash-the-band",
-   "title": "Flash the Band",
-   "date": "2026-12-23",
-   "doors": "",
-   "show_time": "",
-   "venue": "Northside Grille",
-   "url": "https://www.thenorthsidegrille.com/band-calendar",
-   "kind": "m",
-   "age": "",
-   "address": "1217 Bellevue Ave, Richmond, VA",
-   "price_display": "Free",
-   "free": true,
-   "table_price": null,
-   "tiers": [],
-   "ticket_url": "https://www.thenorthsidegrille.com/band-calendar"
-  },
-  {
-   "id": "brambly-2026-12-23-wine-down-wednesdays",
-   "title": "Wine Down Wednesdays",
-   "date": "2026-12-23",
-   "doors": "",
-   "show_time": "",
-   "venue": "Brambly Park",
-   "url": "https://www.bramblypark.com/eventscalendar",
-   "kind": "o",
-   "age": "",
-   "address": "1708 Belleville St, Richmond, VA",
-   "price_display": "",
-   "free": false,
-   "table_price": null,
-   "tiers": [],
-   "ticket_url": "https://www.bramblypark.com/eventscalendar"
-  },
-  {
-   "id": "fundraiser-and-holiday-concert-for-mako-music-school-23-dec",
-   "title": "Fundraiser and Holiday Concert for Mako Music School",
-   "date": "2026-12-23",
-   "doors": "5:00 PM",
-   "show_time": "6:00 PM",
-   "venue": "The Camel",
-   "url": "https://www.thecamel.org/shows/fundraiser-and-holiday-concert-for-mako-music-school-23-dec",
-   "kind": "m",
-   "age": "All Ages",
-   "address": "1621 West Broad Street, Richmond, VA, 23220, US",
-   "price_display": "$13.22",
-   "free": false,
-   "table_price": null,
-   "tiers": [
-    {
-     "name": "General Admissions",
-     "base": 10.0,
-     "fee": 3.22,
-     "total": 13.22,
-     "status": ""
-    }
-   ],
-   "ticket_url": "https://app.opendate.io/confirms/819226/web_orders/new"
-  },
-  {
-   "id": "bb-2026-12-23-fear-of-music-a-talking-heads-tribute-night-idea",
-   "title": "FEAR OF MUSIC: A TALKING HEADS TRIBUTE, NIGHT IDEA",
-   "date": "2026-12-23",
-   "doors": "7:00 PM",
-   "show_time": "",
-   "venue": "The Broadberry",
-   "url": "https://thebroadberry.com/event/fear-of-music-a-talking-heads-tribute-w-night-idea/the-broadberry-2/richmond-virginia/",
-   "kind": "m",
-   "age": "",
-   "address": "",
-   "price_display": "Pricier tickets",
-   "free": false,
-   "table_price": null,
-   "tiers": [],
-   "ticket_url": "https://thebroadberry.com/event/fear-of-music-a-talking-heads-tribute-w-night-idea/the-broadberry-2/richmond-virginia/"
-  },
-  {
-   "id": "holiday-karaoke-party-23-dec",
-   "title": "Holiday Karaoke Party",
-   "date": "2026-12-23",
-   "doors": "7:30 PM",
-   "show_time": "8:00 PM",
-   "venue": "The Camel",
-   "url": "https://www.thecamel.org/shows/holiday-karaoke-party-23-dec",
-   "kind": "m",
-   "age": "All Ages",
-   "address": "1621 West Broad Street, Richmond, VA, 23220, US",
-   "price_display": "",
-   "free": false,
-   "table_price": null,
-   "tiers": [],
-   "ticket_url": "https://app.opendate.io/confirms/817350/web_orders/new"
-  },
-  {
-   "id": "gettight-2026-12-23-acid-s-groove-presented-by-hip-hop-henry-billy-crystal-finge-9-00-pm",
-   "title": "ACID’S GROOVE: PRESENTED BY HIP HOP HENRY, BILLY CRYSTAL FINGERS",
-   "date": "2026-12-23",
-   "doors": "",
-   "show_time": "9:00 PM",
-   "venue": "The Get Tight Lounge",
-   "url": "https://calendar.gettightrva.com/shows/acid-s-groove-presented-by-hip-hop-henry-billy-crystal-fingers-23-dec",
-   "kind": "m",
-   "age": "21+",
-   "address": "Richmond, VA",
-   "price_display": "Free",
-   "free": true,
-   "table_price": null,
-   "tiers": [],
-   "ticket_url": "https://calendar.gettightrva.com/shows/acid-s-groove-presented-by-hip-hop-henry-billy-crystal-fingers-23-dec"
-  },
   {
    "id": "closed-for-the-holidays-24-dec-be0a3",
    "title": "CLOSED FOR THE HOLIDAYS (24th - 26th)",
@@ -1092,7 +965,7 @@
    "doors": "",
    "show_time": "5:30 PM",
    "venue": "Hardywood",
-   "url": "https://www.hardywood.com/richmond-events/bailamos-rva-x-mambo-bones",
+   "url": "https://www.hardywood.com/richmond-events/bailamos-rva-x-mambo-bones-rxnfb",
    "kind": "m",
    "age": "",
    "address": "2410 Ownby Ln, Richmond, VA",
@@ -1100,7 +973,7 @@
    "free": true,
    "table_price": null,
    "tiers": [],
-   "ticket_url": "https://www.hardywood.com/richmond-events/bailamos-rva-x-mambo-bones"
+   "ticket_url": "https://www.hardywood.com/richmond-events/bailamos-rva-x-mambo-bones-rxnfb"
   },
   {
    "id": "beers-banjos-slack-family-band-08-jan",
@@ -1116,7 +989,15 @@
    "price_display": "Free · $15 tables",
    "free": true,
    "table_price": 15.0,
-   "tiers": [],
+   "tiers": [
+    {
+     "name": "Seats up to 4",
+     "base": 18.54,
+     "fee": 0.0,
+     "total": 18.54,
+     "status": ""
+    }
+   ],
    "ticket_url": "https://app.opendate.io/confirms/816203/web_orders/new"
   },
   {
@@ -1329,6 +1210,23 @@
    "table_price": null,
    "tiers": [],
    "ticket_url": "https://thebroadberry.com/event/dot-dot-curve-it-was-never-a-phase-tour-w-lil-reigndrop-and-samii-sykes-b2b-xdwild/richmond-music-hall/richmond-virginia/"
+  },
+  {
+   "id": "reveler-2027-01-11-elizabeth-wise-7-00-pm",
+   "title": "Elizabeth Wise",
+   "date": "2027-01-11",
+   "doors": "",
+   "show_time": "7:00 PM",
+   "venue": "Révéler",
+   "url": "https://www.revelerexperiences.com/event/elizabeth-wise-01112027",
+   "kind": "m",
+   "age": "21+",
+   "address": "3108 W Cary St, Richmond, VA",
+   "price_display": "$15",
+   "free": false,
+   "table_price": null,
+   "tiers": [],
+   "ticket_url": "https://buytickets.at/reveler/2595560"
   },
   {
    "id": "jo-malicotte-ebony-nicole-c-burrows-sami-gardner-11-jan",
@@ -1641,6 +1539,23 @@
    "ticket_url": "https://thebroadberry.com/event/folk-night-out-the-indie-folk-dj-night-18/richmond-music-hall/richmond-virginia/"
   },
   {
+   "id": "gallery5-2027-01-16-welcome-to-draglesque",
+   "title": "Welcome to Draglesque!!",
+   "date": "2027-01-16",
+   "doors": "",
+   "show_time": "8:00 PM",
+   "venue": "Gallery5",
+   "url": "https://gallery5arts.org/calendar/2027/1/16/welcome-to-draglesque",
+   "kind": "o",
+   "age": "18+",
+   "address": "200 W Marshall St, Richmond, VA",
+   "price_display": "$17.85–$97.88",
+   "free": false,
+   "table_price": null,
+   "tiers": [],
+   "ticket_url": "https://www.eventbrite.com/e/welcome-to-draglesque-tickets-2007771623975?aff=oddtdtcreator"
+  },
+  {
    "id": "reveler-2027-01-16-horsehead-transcendental-hesitation-album-release-8-00-pm",
    "title": "Horsehead Transcendental Hesitation Album Release",
    "date": "2027-01-16",
@@ -1896,15 +1811,22 @@
    "kind": "m",
    "age": "All Ages",
    "address": "1621 West Broad Street, Richmond, VA, 23220, US",
-   "price_display": "$13.22",
+   "price_display": "$13.22 adv · $15.44 door",
    "free": false,
    "table_price": null,
    "tiers": [
     {
-     "name": "General Admissions",
+     "name": "Advance",
      "base": 10.0,
      "fee": 3.22,
      "total": 13.22,
+     "status": ""
+    },
+    {
+     "name": "Day of Show",
+     "base": 12.0,
+     "fee": 3.44,
+     "total": 15.44,
      "status": ""
     }
    ],
@@ -2078,6 +2000,23 @@
     }
    ],
    "ticket_url": "https://app.opendate.io/confirms/798720/web_orders/new"
+  },
+  {
+   "id": "reveler-2027-01-27-lady-e-blues-on-the-menu-",
+   "title": "Lady E: Blues On The Menu",
+   "date": "2027-01-27",
+   "doors": "",
+   "show_time": "",
+   "venue": "Révéler",
+   "url": "https://www.revelerexperiences.com/event/lady-e-blues-on-the-menu",
+   "kind": "m",
+   "age": "",
+   "address": "3108 W Cary St, Richmond, VA",
+   "price_display": "$30",
+   "free": false,
+   "table_price": null,
+   "tiers": [],
+   "ticket_url": "https://buytickets.at/reveler/2601041"
   },
   {
    "id": "bb-2027-01-27-jeromes-dream-policy-of-3-and-ostraca",
@@ -2440,7 +2379,15 @@
    "price_display": "Free · $15 tables",
    "free": true,
    "table_price": 15.0,
-   "tiers": [],
+   "tiers": [
+    {
+     "name": "Seats up to 4",
+     "base": 18.54,
+     "fee": 0.0,
+     "total": 18.54,
+     "status": ""
+    }
+   ],
    "ticket_url": "https://app.opendate.io/confirms/816201/web_orders/new"
   },
   {
@@ -2703,6 +2650,23 @@
    "ticket_url": "https://www.tixr.com/groups/thecanalclub/events/adelitas-way-206722"
   },
   {
+   "id": "gallery5-2027-02-11-cold-heat-a-pole-showcase",
+   "title": "Cold Heat: A Pole Showcase",
+   "date": "2027-02-11",
+   "doors": "",
+   "show_time": "8:00 PM",
+   "venue": "Gallery5",
+   "url": "https://gallery5arts.org/calendar/2027/2/13/cold-heat-a-pole-showcase",
+   "kind": "m",
+   "age": "18+",
+   "address": "200 W Marshall St, Richmond, VA",
+   "price_display": "$33.85–$81.88",
+   "free": false,
+   "table_price": null,
+   "tiers": [],
+   "ticket_url": "https://www.eventbrite.com/e/cold-heat-tickets-2006092267976?aff=oddtdtcreator"
+  },
+  {
    "id": "bb-2027-02-13-dogpark-never-ending-fall",
    "title": "DOGPARK, NEVER ENDING FALL",
    "date": "2027-02-13",
@@ -2718,23 +2682,6 @@
    "table_price": null,
    "tiers": [],
    "ticket_url": "https://thebroadberry.com/event/dogpark-w-never-ending-fall/the-broadberry-2/richmond-virginia/"
-  },
-  {
-   "id": "gallery5-2027-02-13-cold-heat-a-pole-showcase",
-   "title": "Cold Heat: A Pole Showcase",
-   "date": "2027-02-13",
-   "doors": "",
-   "show_time": "8:00 PM",
-   "venue": "Gallery5",
-   "url": "https://gallery5arts.org/calendar/2027/2/13/cold-heat-a-pole-showcase",
-   "kind": "m",
-   "age": "18+",
-   "address": "200 W Marshall St, Richmond, VA",
-   "price_display": "",
-   "free": false,
-   "table_price": null,
-   "tiers": [],
-   "ticket_url": "https://www.eventbrite.com/e/cold-heat-tickets-2006341843463?aff=oddtdtcreator"
   },
   {
    "id": "bandito-2027-02-13-40-reps-bashful-shehehe-wolvesx4",
@@ -3282,7 +3229,15 @@
    "price_display": "Free · $15 tables",
    "free": true,
    "table_price": 15.0,
-   "tiers": [],
+   "tiers": [
+    {
+     "name": "Seats up to 4",
+     "base": 18.54,
+     "fee": 0.0,
+     "total": 18.54,
+     "status": ""
+    }
+   ],
    "ticket_url": "https://app.opendate.io/confirms/816206/web_orders/new"
   },
   {
@@ -4043,15 +3998,7 @@
    "price_display": "Free · $15 tables",
    "free": true,
    "table_price": 15.0,
-   "tiers": [
-    {
-     "name": "Seats up to 4",
-     "base": 25.25,
-     "fee": 0.0,
-     "total": 25.25,
-     "status": ""
-    }
-   ],
+   "tiers": [],
    "ticket_url": "https://app.opendate.io/confirms/750117/web_orders/new"
   },
   {
@@ -4440,7 +4387,15 @@
    "price_display": "Free · $15 tables",
    "free": true,
    "table_price": 15.0,
-   "tiers": [],
+   "tiers": [
+    {
+     "name": "Seats up to 4",
+     "base": 18.54,
+     "fee": 0.0,
+     "total": 18.54,
+     "status": ""
+    }
+   ],
    "ticket_url": "https://app.opendate.io/confirms/816205/web_orders/new"
   },
   {
@@ -4470,11 +4425,19 @@
    "url": "https://www.thecamel.org/shows/beers-banjos-slack-family-band-06-aug",
    "kind": "m",
    "age": "",
-   "address": "",
+   "address": "1621 West Broad Street, Richmond, VA, 23220, US",
    "price_display": "Free · $15 tables",
    "free": true,
    "table_price": 15.0,
-   "tiers": [],
+   "tiers": [
+    {
+     "name": "Seats up to 4",
+     "base": 18.54,
+     "fee": 0.0,
+     "total": 18.54,
+     "status": ""
+    }
+   ],
    "ticket_url": "https://app.opendate.io/confirms/816211/web_orders/new"
   },
   {
@@ -4491,7 +4454,15 @@
    "price_display": "Free · $15 tables",
    "free": true,
    "table_price": 15.0,
-   "tiers": [],
+   "tiers": [
+    {
+     "name": "Seats up to 4",
+     "base": 18.54,
+     "fee": 0.0,
+     "total": 18.54,
+     "status": ""
+    }
+   ],
    "ticket_url": "https://app.opendate.io/confirms/816202/web_orders/new"
   },
   {
@@ -4504,7 +4475,7 @@
    "url": "https://www.thecamel.org/shows/beers-banjos-slack-family-band-01-oct",
    "kind": "m",
    "age": "",
-   "address": "",
+   "address": "1621 West Broad Street, Richmond, VA, 23220, US",
    "price_display": "Free · $15 tables",
    "free": true,
    "table_price": 15.0,
@@ -4542,7 +4513,15 @@
    "price_display": "Free · $15 tables",
    "free": true,
    "table_price": 15.0,
-   "tiers": [],
+   "tiers": [
+    {
+     "name": "Seats up to 4",
+     "base": 18.54,
+     "fee": 0.0,
+     "total": 18.54,
+     "status": ""
+    }
+   ],
    "ticket_url": "https://app.opendate.io/confirms/816204/web_orders/new"
   },
   {

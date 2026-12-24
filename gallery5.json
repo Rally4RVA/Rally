@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T12:12:08-05:00",
+ "updated": "2026-12-24T12:11:52-05:00",
  "venues": [
   "Gallery5"
  ],
@@ -37,6 +37,23 @@
    "table_price": null,
    "tiers": [],
    "ticket_url": "https://gallery5arts.org/calendar/first-fridays-no-prompt-required"
+  },
+  {
+   "id": "gallery5-2027-01-16-welcome-to-draglesque",
+   "title": "Welcome to Draglesque!!",
+   "date": "2027-01-16",
+   "doors": "",
+   "show_time": "8:00 PM",
+   "venue": "Gallery5",
+   "url": "https://gallery5arts.org/calendar/2027/1/16/welcome-to-draglesque",
+   "kind": "o",
+   "age": "18+",
+   "address": "200 W Marshall St, Richmond, VA",
+   "price_display": "$17.85–$97.88",
+   "free": false,
+   "table_price": null,
+   "tiers": [],
+   "ticket_url": "https://www.eventbrite.com/e/welcome-to-draglesque-tickets-2007771623975?aff=oddtdtcreator"
   },
   {
    "id": "gallery5-2027-01-17-activism-in-action-sewing-circle-with-megan-nolde",
@@ -124,9 +141,9 @@
    "ticket_url": "https://gallery5arts.org/calendar/activism-in-action-planning-your-spring-garden-sara-rae"
   },
   {
-   "id": "gallery5-2027-02-13-cold-heat-a-pole-showcase",
+   "id": "gallery5-2027-02-11-cold-heat-a-pole-showcase",
    "title": "Cold Heat: A Pole Showcase",
-   "date": "2027-02-13",
+   "date": "2027-02-11",
    "doors": "",
    "show_time": "8:00 PM",
    "venue": "Gallery5",
@@ -134,11 +151,11 @@
    "kind": "m",
    "age": "18+",
    "address": "200 W Marshall St, Richmond, VA",
-   "price_display": "",
+   "price_display": "$33.85–$81.88",
    "free": false,
    "table_price": null,
    "tiers": [],
-   "ticket_url": "https://www.eventbrite.com/e/cold-heat-tickets-2006341843463?aff=oddtdtcreator"
+   "ticket_url": "https://www.eventbrite.com/e/cold-heat-tickets-2006092267976?aff=oddtdtcreator"
   },
   {
    "id": "gallery5-2027-04-15-nico-play",

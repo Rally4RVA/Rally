@@ -1,26 +1,9 @@
 {
- "updated": "2026-12-23T12:15:23-05:00",
+ "updated": "2026-12-24T12:15:03-05:00",
  "venues": [
   "Northside Grille"
  ],
  "events": [
-  {
-   "id": "northside-2026-12-23-flash-the-band",
-   "title": "Flash the Band",
-   "date": "2026-12-23",
-   "doors": "",
-   "show_time": "",
-   "venue": "Northside Grille",
-   "url": "https://www.thenorthsidegrille.com/band-calendar",
-   "kind": "m",
-   "age": "",
-   "address": "1217 Bellevue Ave, Richmond, VA",
-   "price_display": "Free",
-   "free": true,
-   "table_price": null,
-   "tiers": [],
-   "ticket_url": "https://www.thenorthsidegrille.com/band-calendar"
-  },
   {
    "id": "northside-2026-12-26-scott-morese-the-live-wire-blues-review",
    "title": "Scott Morese & The Live Wire Blues Review",
