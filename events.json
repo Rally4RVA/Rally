@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T12:16:32-05:00",
+ "updated": "2026-12-25T12:18:28-05:00",
  "venues": [
   "The Camel",
   "Cobra Cabana",
@@ -19,40 +19,6 @@
   "Bottoms Up Pizza"
  ],
  "events": [
-  {
-   "id": "closed-for-the-holidays-24-dec-be0a3",
-   "title": "CLOSED FOR THE HOLIDAYS (24th - 26th)",
-   "date": "2026-12-24",
-   "doors": "12:00 AM",
-   "show_time": "12:00 AM",
-   "venue": "The Camel",
-   "url": "https://www.thecamel.org/shows/closed-for-the-holidays-24-dec-be0a3",
-   "kind": "m",
-   "age": "All Ages",
-   "address": "1621 West Broad Street, Richmond, VA, 23220, US",
-   "price_display": "",
-   "free": false,
-   "table_price": null,
-   "tiers": [],
-   "ticket_url": "https://app.opendate.io/confirms/627209/web_orders/new"
-  },
-  {
-   "id": "mainline-2026-12-24-closed-christmas-eve-christmas-day",
-   "title": "CLOSED CHRISTMAS EVE/CHRISTMAS DAY",
-   "date": "2026-12-24",
-   "doors": "",
-   "show_time": "12:00 AM",
-   "venue": "Main Line Brewery",
-   "url": "https://www.mainlinerva.com/eventsatmainline/closed",
-   "kind": "m",
-   "age": "",
-   "address": "1603 Ownby Ln, Richmond, VA",
-   "price_display": "Free",
-   "free": true,
-   "table_price": null,
-   "tiers": [],
-   "ticket_url": "https://www.mainlinerva.com/eventsatmainline/closed"
-  },
   {
    "id": "recurring-bottomsuppizza-2026-12-25",
    "title": "Live music (see Instagram for the band)",
@@ -942,6 +908,23 @@
    "ticket_url": "https://buytickets.at/reveler/2568755"
   },
   {
+   "id": "recurring-bottomsuppizza-2027-01-08",
+   "title": "Live music (see Instagram for the band)",
+   "date": "2027-01-08",
+   "doors": "",
+   "show_time": "",
+   "venue": "Bottoms Up Pizza",
+   "url": "https://www.instagram.com/bottomsuppizza/",
+   "kind": "m",
+   "age": "",
+   "address": "1700 Dock St, Richmond, VA",
+   "price_display": "Free",
+   "free": true,
+   "table_price": null,
+   "tiers": [],
+   "ticket_url": "https://www.instagram.com/bottomsuppizza/"
+  },
+  {
    "id": "gallery5-2027-01-08-first-fridays-no-prompt-required",
    "title": "First Fridays: \"No Prompt Required\"",
    "date": "2027-01-08",
@@ -1400,15 +1383,7 @@
    "price_display": "Free · $15 tables",
    "free": true,
    "table_price": 15.0,
-   "tiers": [
-    {
-     "name": "Seats up to 4",
-     "base": 18.54,
-     "fee": 0.0,
-     "total": 18.54,
-     "status": ""
-    }
-   ],
+   "tiers": [],
    "ticket_url": "https://app.opendate.io/confirms/759208/web_orders/new"
   },
   {
@@ -2813,15 +2788,7 @@
    "price_display": "Free · $15 tables",
    "free": true,
    "table_price": 15.0,
-   "tiers": [
-    {
-     "name": "Seats up to 4",
-     "base": 18.54,
-     "fee": 0.0,
-     "total": 18.54,
-     "status": ""
-    }
-   ],
+   "tiers": [],
    "ticket_url": "https://app.opendate.io/confirms/750098/web_orders/new"
   },
   {
@@ -3229,15 +3196,7 @@
    "price_display": "Free · $15 tables",
    "free": true,
    "table_price": 15.0,
-   "tiers": [
-    {
-     "name": "Seats up to 4",
-     "base": 18.54,
-     "fee": 0.0,
-     "total": 18.54,
-     "status": ""
-    }
-   ],
+   "tiers": [],
    "ticket_url": "https://app.opendate.io/confirms/816206/web_orders/new"
   },
   {
@@ -3769,7 +3728,15 @@
    "price_display": "Free · $15 tables",
    "free": true,
    "table_price": 15.0,
-   "tiers": [],
+   "tiers": [
+    {
+     "name": "Seats up to 4",
+     "base": 18.54,
+     "fee": 0.0,
+     "total": 18.54,
+     "status": ""
+    }
+   ],
    "ticket_url": "https://app.opendate.io/confirms/816208/web_orders/new"
   },
   {
@@ -3998,7 +3965,15 @@
    "price_display": "Free · $15 tables",
    "free": true,
    "table_price": 15.0,
-   "tiers": [],
+   "tiers": [
+    {
+     "name": "Seats up to 4",
+     "base": 25.25,
+     "fee": 0.0,
+     "total": 25.25,
+     "status": ""
+    }
+   ],
    "ticket_url": "https://app.opendate.io/confirms/750117/web_orders/new"
   },
   {
@@ -4217,7 +4192,15 @@
    "price_display": "Free · $15 tables",
    "free": true,
    "table_price": 15.0,
-   "tiers": [],
+   "tiers": [
+    {
+     "name": "Seats up to 4",
+     "base": 18.54,
+     "fee": 0.0,
+     "total": 18.54,
+     "status": ""
+    }
+   ],
    "ticket_url": "https://app.opendate.io/confirms/816207/web_orders/new"
   },
   {
@@ -4387,15 +4370,7 @@
    "price_display": "Free · $15 tables",
    "free": true,
    "table_price": 15.0,
-   "tiers": [
-    {
-     "name": "Seats up to 4",
-     "base": 18.54,
-     "fee": 0.0,
-     "total": 18.54,
-     "status": ""
-    }
-   ],
+   "tiers": [],
    "ticket_url": "https://app.opendate.io/confirms/816205/web_orders/new"
   },
   {
@@ -4429,15 +4404,7 @@
    "price_display": "Free · $15 tables",
    "free": true,
    "table_price": 15.0,
-   "tiers": [
-    {
-     "name": "Seats up to 4",
-     "base": 18.54,
-     "fee": 0.0,
-     "total": 18.54,
-     "status": ""
-    }
-   ],
+   "tiers": [],
    "ticket_url": "https://app.opendate.io/confirms/816211/web_orders/new"
   },
   {

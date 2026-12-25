@@ -1,26 +1,9 @@
 {
- "updated": "2026-12-24T12:12:15-05:00",
+ "updated": "2026-12-25T12:14:07-05:00",
  "venues": [
   "Main Line Brewery"
  ],
  "events": [
-  {
-   "id": "mainline-2026-12-24-closed-christmas-eve-christmas-day",
-   "title": "CLOSED CHRISTMAS EVE/CHRISTMAS DAY",
-   "date": "2026-12-24",
-   "doors": "",
-   "show_time": "12:00 AM",
-   "venue": "Main Line Brewery",
-   "url": "https://www.mainlinerva.com/eventsatmainline/closed",
-   "kind": "m",
-   "age": "",
-   "address": "1603 Ownby Ln, Richmond, VA",
-   "price_display": "Free",
-   "free": true,
-   "table_price": null,
-   "tiers": [],
-   "ticket_url": "https://www.mainlinerva.com/eventsatmainline/closed"
-  },
   {
    "id": "mainline-2026-12-26-the-come-hears-after-christmas-reunion",
    "title": "The Come Hears After Christmas Reunion",
