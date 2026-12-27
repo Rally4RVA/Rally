@@ -1,26 +1,9 @@
 {
- "updated": "2026-12-26T11:14:12-05:00",
+ "updated": "2026-12-27T11:57:56-05:00",
  "venues": [
   "Révéler"
  ],
  "events": [
-  {
-   "id": "reveler-2026-12-26-plunky-oneness-of-juju-9-30-pm",
-   "title": "Plunky & Oneness Of Juju",
-   "date": "2026-12-26",
-   "doors": "",
-   "show_time": "9:30 PM",
-   "venue": "Révéler",
-   "url": "https://www.revelerexperiences.com/event/plunky-oneness-of-juju-122026",
-   "kind": "m",
-   "age": "",
-   "address": "3108 W Cary St, Richmond, VA",
-   "price_display": "$35",
-   "free": false,
-   "table_price": null,
-   "tiers": [],
-   "ticket_url": "https://buytickets.at/reveler/2561713"
-  },
   {
    "id": "reveler-2026-12-27-junior-senior-",
    "title": "Junior Senior",
@@ -277,6 +260,23 @@
    "ticket_url": "https://buytickets.at/reveler/2582324"
   },
   {
+   "id": "reveler-2027-01-10-big-easy-jazz-4-00-pm",
+   "title": "Big Easy Jazz",
+   "date": "2027-01-10",
+   "doors": "",
+   "show_time": "4:00 PM",
+   "venue": "Révéler",
+   "url": "https://www.revelerexperiences.com/event/big-easy-jazz-01102027",
+   "kind": "m",
+   "age": "",
+   "address": "3108 W Cary St, Richmond, VA",
+   "price_display": "$15",
+   "free": false,
+   "table_price": null,
+   "tiers": [],
+   "ticket_url": "https://buytickets.at/reveler/2602777"
+  },
+  {
    "id": "reveler-2027-01-10-jazz-workshop-a-jam-session-with-mike-hawkins-dr-weldon-hill-7-00-pm",
    "title": "Jazz Workshop A Jam Session With Mike Hawkins, Dr. Weldon Hill, And Karl Tietze",
    "date": "2027-01-10",
@@ -302,7 +302,7 @@
    "venue": "Révéler",
    "url": "https://www.revelerexperiences.com/event/elizabeth-wise-01112027",
    "kind": "m",
-   "age": "21+",
+   "age": "",
    "address": "3108 W Cary St, Richmond, VA",
    "price_display": "$15",
    "free": false,

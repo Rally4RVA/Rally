@@ -1,26 +1,9 @@
 {
- "updated": "2026-12-26T11:12:39-05:00",
+ "updated": "2026-12-27T11:56:25-05:00",
  "venues": [
   "Main Line Brewery"
  ],
  "events": [
-  {
-   "id": "mainline-2026-12-26-the-come-hears-after-christmas-reunion",
-   "title": "The Come Hears After Christmas Reunion",
-   "date": "2026-12-26",
-   "doors": "",
-   "show_time": "2:00 PM",
-   "venue": "Main Line Brewery",
-   "url": "https://www.mainlinerva.com/eventsatmainline/the-come-hears-after-christmas-reunion",
-   "kind": "m",
-   "age": "",
-   "address": "1603 Ownby Ln, Richmond, VA",
-   "price_display": "Free",
-   "free": true,
-   "table_price": null,
-   "tiers": [],
-   "ticket_url": "https://www.mainlinerva.com/eventsatmainline/the-come-hears-after-christmas-reunion"
-  },
   {
    "id": "mainline-2027-01-01-blue-years-day",
    "title": "Blue Years Day",

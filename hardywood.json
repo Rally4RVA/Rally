@@ -1,26 +1,9 @@
 {
- "updated": "2026-12-26T11:12:25-05:00",
+ "updated": "2026-12-27T11:56:12-05:00",
  "venues": [
   "Hardywood"
  ],
  "events": [
-  {
-   "id": "hardywood-2026-12-26-silent-party-with-unlocking-rva",
-   "title": "Silent Party with Unlocking RVA",
-   "date": "2026-12-26",
-   "doors": "",
-   "show_time": "7:00 PM",
-   "venue": "Hardywood",
-   "url": "https://www.hardywood.com/richmond-events/silent-party-with-unlocking-rva",
-   "kind": "o",
-   "age": "",
-   "address": "2410 Ownby Ln, Richmond, VA",
-   "price_display": "Free",
-   "free": true,
-   "table_price": null,
-   "tiers": [],
-   "ticket_url": "https://www.hardywood.com/richmond-events/silent-party-with-unlocking-rva"
-  },
   {
    "id": "hardywood-2026-12-29-high-five-trivia-every-tuesday",
    "title": "High Five Trivia - Every Tuesday!",
