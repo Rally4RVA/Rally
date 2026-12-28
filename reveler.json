@@ -1,26 +1,9 @@
 {
- "updated": "2026-12-27T11:57:56-05:00",
+ "updated": "2026-12-28T15:47:49-05:00",
  "venues": [
   "Révéler"
  ],
  "events": [
-  {
-   "id": "reveler-2026-12-27-junior-senior-",
-   "title": "Junior Senior",
-   "date": "2026-12-27",
-   "doors": "",
-   "show_time": "",
-   "venue": "Révéler",
-   "url": "https://www.revelerexperiences.com/event/junior-senior-122026",
-   "kind": "m",
-   "age": "",
-   "address": "3108 W Cary St, Richmond, VA",
-   "price_display": "$25",
-   "free": false,
-   "table_price": null,
-   "tiers": [],
-   "ticket_url": "https://buytickets.at/reveler/2546526"
-  },
   {
    "id": "reveler-2026-12-28-anyfolk-anniversary-holiday-special-7-30-pm",
    "title": "Anyfolk Anniversary Holiday Special",
@@ -32,7 +15,7 @@
    "kind": "m",
    "age": "",
    "address": "3108 W Cary St, Richmond, VA",
-   "price_display": "$15",
+   "price_display": "Sold out",
    "free": false,
    "table_price": null,
    "tiers": [],
