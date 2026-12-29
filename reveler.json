@@ -1,26 +1,9 @@
 {
- "updated": "2026-12-28T15:47:49-05:00",
+ "updated": "2026-12-29T12:55:00-05:00",
  "venues": [
   "Révéler"
  ],
  "events": [
-  {
-   "id": "reveler-2026-12-28-anyfolk-anniversary-holiday-special-7-30-pm",
-   "title": "Anyfolk Anniversary Holiday Special",
-   "date": "2026-12-28",
-   "doors": "",
-   "show_time": "7:30 PM",
-   "venue": "Révéler",
-   "url": "https://www.revelerexperiences.com/event/anyfolk",
-   "kind": "m",
-   "age": "",
-   "address": "3108 W Cary St, Richmond, VA",
-   "price_display": "Sold out",
-   "free": false,
-   "table_price": null,
-   "tiers": [],
-   "ticket_url": "https://buytickets.at/reveler/2554888"
-  },
   {
    "id": "reveler-2026-12-29-martha-spencer-the-wonderland-country-band-7-00-pm",
    "title": "Martha Spencer & The Wonderland Country Band",
@@ -49,7 +32,7 @@
    "kind": "m",
    "age": "",
    "address": "3108 W Cary St, Richmond, VA",
-   "price_display": "$8",
+   "price_display": "Sold out",
    "free": false,
    "table_price": null,
    "tiers": [],
@@ -396,6 +379,23 @@
    "ticket_url": "https://buytickets.at/reveler/2595564"
   },
   {
+   "id": "reveler-2027-01-19-freedom-imani-featuring-0-griot-8-00-pm",
+   "title": "Freedom Imani Featuring 0.Griot",
+   "date": "2027-01-19",
+   "doors": "",
+   "show_time": "8:00 PM",
+   "venue": "Révéler",
+   "url": "https://www.revelerexperiences.com/event/freedom-imani-01192027",
+   "kind": "m",
+   "age": "",
+   "address": "3108 W Cary St, Richmond, VA",
+   "price_display": "$20",
+   "free": false,
+   "table_price": null,
+   "tiers": [],
+   "ticket_url": "https://buytickets.at/reveler/2605071"
+  },
+  {
    "id": "reveler-2027-01-20-funk-soul-party-a-jam-session-featuring-therochelle-sign-o-t-8-00-pm",
    "title": "Funk + Soul Party! A Jam Session Featuring Therochelle & Sign 'O' The Times",
    "date": "2027-01-20",
@@ -479,6 +479,23 @@
    "table_price": null,
    "tiers": [],
    "ticket_url": "https://buytickets.at/reveler/2601041"
+  },
+  {
+   "id": "reveler-2027-01-28-forever-an-indian-take-on-the-beatles-celebrating-the-60th-a-8-00-pm",
+   "title": "Forever: An Indian Take On The Beatles Celebrating The 60Th Anniversary Of Strawberry Fields Forever",
+   "date": "2027-01-28",
+   "doors": "",
+   "show_time": "8:00 PM",
+   "venue": "Révéler",
+   "url": "https://www.revelerexperiences.com/event/forever-an-indian-take-on-the-beatles",
+   "kind": "m",
+   "age": "",
+   "address": "3108 W Cary St, Richmond, VA",
+   "price_display": "$17.50",
+   "free": false,
+   "table_price": null,
+   "tiers": [],
+   "ticket_url": "https://buytickets.at/reveler/2605020"
   },
   {
    "id": "reveler-2027-01-29-skydog-unplugged-",

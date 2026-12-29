@@ -1,34 +1,9 @@
 {
- "updated": "2026-12-28T15:45:04-05:00",
+ "updated": "2026-12-29T12:52:12-05:00",
  "venues": [
   "The Camel"
  ],
  "events": [
-  {
-   "id": "magic-the-gathering-commander-party-28-dec",
-   "title": "Magic: The Gathering Commander Party",
-   "date": "2026-12-28",
-   "doors": "5:00 PM",
-   "show_time": "6:00 PM",
-   "venue": "The Camel",
-   "url": "https://www.thecamel.org/shows/magic-the-gathering-commander-party-28-dec",
-   "kind": "m",
-   "age": "All Ages",
-   "address": "1621 West Broad Street, Richmond, VA, 23220, US",
-   "price_display": "$10.12",
-   "free": false,
-   "table_price": null,
-   "tiers": [
-    {
-     "name": "Event Entry",
-     "base": 7.0,
-     "fee": 3.12,
-     "total": 10.12,
-     "status": ""
-    }
-   ],
-   "ticket_url": "https://app.opendate.io/confirms/747442/web_orders/new"
-  },
   {
    "id": "handsome-grandson-megafauna-cyrussx-29-dec",
    "title": "Handsome Grandson, Chameleon, Megafauna",
@@ -40,7 +15,7 @@
    "kind": "m",
    "age": "All Ages",
    "address": "1621 West Broad Street, Richmond, VA, 23220, US",
-   "price_display": "$13.22",
+   "price_display": "$15.44 door",
    "free": false,
    "table_price": null,
    "tiers": [
@@ -49,6 +24,13 @@
      "base": 10.0,
      "fee": 3.22,
      "total": 13.22,
+     "status": "Sale ended"
+    },
+    {
+     "name": "Day Of Show",
+     "base": 12.0,
+     "fee": 3.44,
+     "total": 15.44,
      "status": ""
     }
    ],
@@ -189,6 +171,31 @@
    "ticket_url": "https://app.opendate.io/confirms/822856/web_orders/new"
   },
   {
+   "id": "project-vertigo-joey-testani-gavin-crocket-05-jan",
+   "title": "Project Vertigo, Joey Testani, Gavin Crocket",
+   "date": "2027-01-05",
+   "doors": "8:30 PM",
+   "show_time": "9:00 PM",
+   "venue": "The Camel",
+   "url": "https://www.thecamel.org/shows/project-vertigo-joey-testani-gavin-crocket-05-jan",
+   "kind": "m",
+   "age": "All Ages",
+   "address": "1621 West Broad Street, Richmond, VA, 23220, US",
+   "price_display": "$13.22",
+   "free": false,
+   "table_price": null,
+   "tiers": [
+    {
+     "name": "General Admissions",
+     "base": 10.0,
+     "fee": 3.22,
+     "total": 13.22,
+     "status": ""
+    }
+   ],
+   "ticket_url": "https://app.opendate.io/confirms/823373/web_orders/new"
+  },
+  {
    "id": "literary-open-mic-07-jan-822894",
    "title": "Literary Open Mic",
    "date": "2027-01-07",
@@ -206,6 +213,31 @@
    "ticket_url": "https://app.opendate.io/confirms/822894/web_orders/new"
   },
   {
+   "id": "arabesque-amherst-box-office-07-jan",
+   "title": "Arabesque, Amherst, Box Office",
+   "date": "2027-01-07",
+   "doors": "7:00 PM",
+   "show_time": "8:00 PM",
+   "venue": "The Camel",
+   "url": "https://www.thecamel.org/shows/arabesque-amherst-box-office-07-jan",
+   "kind": "m",
+   "age": "All Ages",
+   "address": "1621 West Broad Street, Richmond, VA, 23220, US",
+   "price_display": "$13.22",
+   "free": false,
+   "table_price": null,
+   "tiers": [
+    {
+     "name": "General Admissions",
+     "base": 10.0,
+     "fee": 3.22,
+     "total": 13.22,
+     "status": ""
+    }
+   ],
+   "ticket_url": "https://app.opendate.io/confirms/818709/web_orders/new"
+  },
+  {
    "id": "beers-banjos-slack-family-band-08-jan",
    "title": "Beers & Banjos: Slack Family Band",
    "date": "2027-01-08",
@@ -219,15 +251,7 @@
    "price_display": "Free · $15 tables",
    "free": true,
    "table_price": 15.0,
-   "tiers": [
-    {
-     "name": "Seats up to 4",
-     "base": 18.54,
-     "fee": 0.0,
-     "total": 18.54,
-     "status": ""
-    }
-   ],
+   "tiers": [],
    "ticket_url": "https://app.opendate.io/confirms/816203/web_orders/new"
   },
   {
@@ -460,15 +484,7 @@
    "price_display": "Free · $15 tables",
    "free": true,
    "table_price": 15.0,
-   "tiers": [
-    {
-     "name": "Seats up to 4",
-     "base": 18.54,
-     "fee": 0.0,
-     "total": 18.54,
-     "status": ""
-    }
-   ],
+   "tiers": [],
    "ticket_url": "https://app.opendate.io/confirms/759208/web_orders/new"
   },
   {
@@ -718,15 +734,7 @@
    "price_display": "Free · $15 tables",
    "free": true,
    "table_price": 15.0,
-   "tiers": [
-    {
-     "name": "Seats up to 4",
-     "base": 18.54,
-     "fee": 0.0,
-     "total": 18.54,
-     "status": ""
-    }
-   ],
+   "tiers": [],
    "ticket_url": "https://app.opendate.io/confirms/778491/web_orders/new"
   },
   {
@@ -785,7 +793,15 @@
    "price_display": "Free · $15 tables",
    "free": true,
    "table_price": 15.0,
-   "tiers": [],
+   "tiers": [
+    {
+     "name": "Seats up to 4",
+     "base": 18.54,
+     "fee": 0.0,
+     "total": 18.54,
+     "status": ""
+    }
+   ],
    "ticket_url": "https://app.opendate.io/confirms/816201/web_orders/new"
   },
   {
@@ -944,7 +960,7 @@
    "url": "https://www.thecamel.org/shows/beers-and-banjos-garden-variety-string-band-19-feb",
    "kind": "m",
    "age": "",
-   "address": "1621 West Broad Street, Richmond, VA, 23220, US",
+   "address": "",
    "price_display": "Free · $15 tables",
    "free": true,
    "table_price": 15.0,
@@ -1242,15 +1258,7 @@
    "price_display": "Free · $15 tables",
    "free": true,
    "table_price": 15.0,
-   "tiers": [
-    {
-     "name": "Seats up to 4",
-     "base": 18.54,
-     "fee": 0.0,
-     "total": 18.54,
-     "status": ""
-    }
-   ],
+   "tiers": [],
    "ticket_url": "https://app.opendate.io/confirms/816208/web_orders/new"
   },
   {
@@ -1292,7 +1300,15 @@
    "price_display": "Free · $15 tables",
    "free": true,
    "table_price": 15.0,
-   "tiers": [],
+   "tiers": [
+    {
+     "name": "Seats up to 4",
+     "base": 25.25,
+     "fee": 0.0,
+     "total": 25.25,
+     "status": ""
+    }
+   ],
    "ticket_url": "https://app.opendate.io/confirms/750117/web_orders/new"
   },
   {
@@ -1426,15 +1442,7 @@
    "price_display": "Free · $15 tables",
    "free": true,
    "table_price": 15.0,
-   "tiers": [
-    {
-     "name": "Seats up to 4",
-     "base": 18.54,
-     "fee": 0.0,
-     "total": 18.54,
-     "status": ""
-    }
-   ],
+   "tiers": [],
    "ticket_url": "https://app.opendate.io/confirms/816209/web_orders/new"
   },
   {
@@ -1468,7 +1476,15 @@
    "price_display": "Free · $15 tables",
    "free": true,
    "table_price": 15.0,
-   "tiers": [],
+   "tiers": [
+    {
+     "name": "Seats up to 4",
+     "base": 18.54,
+     "fee": 0.0,
+     "total": 18.54,
+     "status": ""
+    }
+   ],
    "ticket_url": "https://app.opendate.io/confirms/816211/web_orders/new"
   },
   {
@@ -1536,7 +1552,15 @@
    "price_display": "Free · $15 tables",
    "free": true,
    "table_price": 15.0,
-   "tiers": [],
+   "tiers": [
+    {
+     "name": "Seats up to 4",
+     "base": 18.54,
+     "fee": 0.0,
+     "total": 18.54,
+     "status": ""
+    }
+   ],
    "ticket_url": "https://app.opendate.io/confirms/816212/web_orders/new"
   }
  ]
