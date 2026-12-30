@@ -1,41 +1,9 @@
 {
- "updated": "2026-12-29T12:52:12-05:00",
+ "updated": "2026-12-30T17:04:00-05:00",
  "venues": [
   "The Camel"
  ],
  "events": [
-  {
-   "id": "handsome-grandson-megafauna-cyrussx-29-dec",
-   "title": "Handsome Grandson, Chameleon, Megafauna",
-   "date": "2026-12-29",
-   "doors": "7:00 PM",
-   "show_time": "8:00 PM",
-   "venue": "The Camel",
-   "url": "https://www.thecamel.org/shows/handsome-grandson-megafauna-cyrussx-29-dec",
-   "kind": "m",
-   "age": "All Ages",
-   "address": "1621 West Broad Street, Richmond, VA, 23220, US",
-   "price_display": "$15.44 door",
-   "free": false,
-   "table_price": null,
-   "tiers": [
-    {
-     "name": "Advance",
-     "base": 10.0,
-     "fee": 3.22,
-     "total": 13.22,
-     "status": "Sale ended"
-    },
-    {
-     "name": "Day Of Show",
-     "base": 12.0,
-     "fee": 3.44,
-     "total": 15.44,
-     "status": ""
-    }
-   ],
-   "ticket_url": "https://app.opendate.io/confirms/802939/web_orders/new"
-  },
   {
    "id": "80404-club-friends-clwdwlkr-trapcry-30-dec",
    "title": "Billy Capricorn's SILVER LINING starring: 80404club + friends, TRAPCRY, CLWDWLKR",
@@ -47,16 +15,23 @@
    "kind": "m",
    "age": "All Ages",
    "address": "1621 West Broad Street, Richmond, VA, 23220, US",
-   "price_display": "$13.22",
+   "price_display": "$18.54 door",
    "free": false,
    "table_price": null,
    "tiers": [
+    {
+     "name": "Day Of Show",
+     "base": 15.0,
+     "fee": 3.54,
+     "total": 18.54,
+     "status": ""
+    },
     {
      "name": "Advance (1)",
      "base": 10.0,
      "fee": 3.22,
      "total": 13.22,
-     "status": ""
+     "status": "Sale ended"
     }
    ],
    "ticket_url": "https://app.opendate.io/confirms/799095/web_orders/new"
@@ -77,6 +52,23 @@
    "table_price": null,
    "tiers": [],
    "ticket_url": "https://app.opendate.io/confirms/730722/web_orders/new"
+  },
+  {
+   "id": "closed-for-da-new-years-01-jan-76443",
+   "title": "CLOSED FOR DA NEW YEARS",
+   "date": "2027-01-01",
+   "doors": "12:05 AM",
+   "show_time": "12:05 AM",
+   "venue": "The Camel",
+   "url": "https://www.thecamel.org/shows/closed-for-da-new-years-01-jan-76443",
+   "kind": "m",
+   "age": "All Ages",
+   "address": "1621 West Broad Street, Richmond, VA, 23220, US",
+   "price_display": "",
+   "free": false,
+   "table_price": null,
+   "tiers": [],
+   "ticket_url": "https://app.opendate.io/confirms/803331/web_orders/new"
   },
   {
    "id": "champagne-campaign-w-the-big-payback-a-tribute-to-james-brown-02-jan",
@@ -194,6 +186,31 @@
     }
    ],
    "ticket_url": "https://app.opendate.io/confirms/823373/web_orders/new"
+  },
+  {
+   "id": "woman-crush-wednesday-summer-school-holtfaction-more-tba-06-jan",
+   "title": "Woman Crush Wednesday: Summer School, Holtfaction more TBA",
+   "date": "2027-01-06",
+   "doors": "7:00 PM",
+   "show_time": "8:00 PM",
+   "venue": "The Camel",
+   "url": "https://www.thecamel.org/shows/woman-crush-wednesday-summer-school-holtfaction-more-tba-06-jan",
+   "kind": "m",
+   "age": "All Ages",
+   "address": "1621 West Broad Street, Richmond, VA, 23220, US",
+   "price_display": "$15.44",
+   "free": false,
+   "table_price": null,
+   "tiers": [
+    {
+     "name": "General Admissions",
+     "base": 12.0,
+     "fee": 3.44,
+     "total": 15.44,
+     "status": ""
+    }
+   ],
+   "ticket_url": "https://app.opendate.io/confirms/747457/web_orders/new"
   },
   {
    "id": "literary-open-mic-07-jan-822894",
@@ -479,9 +496,9 @@
    "venue": "The Camel",
    "url": "https://www.thecamel.org/shows/beers-and-banjos-creek-mill-grass-co-15-jan",
    "kind": "m",
-   "age": "",
+   "age": "All Ages",
    "address": "1621 West Broad Street, Richmond, VA, 23220, US",
-   "price_display": "Free · $15 tables",
+   "price_display": "Free · tables sold out",
    "free": true,
    "table_price": 15.0,
    "tiers": [],
@@ -679,6 +696,23 @@
    "ticket_url": "https://app.opendate.io/confirms/747431/web_orders/new"
   },
   {
+   "id": "closed-for-the-camel-holiday-party-24-jan",
+   "title": "Closed for The Camel Holiday Party",
+   "date": "2027-01-24",
+   "doors": "7:00 PM",
+   "show_time": "8:00 PM",
+   "venue": "The Camel",
+   "url": "https://www.thecamel.org/shows/closed-for-the-camel-holiday-party-24-jan",
+   "kind": "m",
+   "age": "All Ages",
+   "address": "1621 West Broad Street, Richmond, VA, 23220, US",
+   "price_display": "",
+   "free": false,
+   "table_price": null,
+   "tiers": [],
+   "ticket_url": "https://app.opendate.io/confirms/752524/web_orders/new"
+  },
+  {
    "id": "midmajor-dead-billionaires-babe-lewis-jake-the-dog-26-jan",
    "title": "Midmajor, Dead Billionaires, Jake The Dog",
    "date": "2027-01-26",
@@ -702,6 +736,23 @@
     }
    ],
    "ticket_url": "https://app.opendate.io/confirms/798720/web_orders/new"
+  },
+  {
+   "id": "open-mic-hosted-by-leslie-the-dots-27-jan",
+   "title": "Open Mic Hosted by Leslie & The Dots",
+   "date": "2027-01-27",
+   "doors": "7:00 PM",
+   "show_time": "8:00 PM",
+   "venue": "The Camel",
+   "url": "https://www.thecamel.org/shows/open-mic-hosted-by-leslie-the-dots-27-jan",
+   "kind": "m",
+   "age": "All Ages",
+   "address": "1621 West Broad Street, Richmond, VA, 23220, US",
+   "price_display": "",
+   "free": false,
+   "table_price": null,
+   "tiers": [],
+   "ticket_url": "https://app.opendate.io/confirms/732823/web_orders/new"
   },
   {
    "id": "camel-comedy-happy-hour-open-mic-28-jan",
@@ -734,7 +785,15 @@
    "price_display": "Free · $15 tables",
    "free": true,
    "table_price": 15.0,
-   "tiers": [],
+   "tiers": [
+    {
+     "name": "Seats up to 4",
+     "base": 18.54,
+     "fee": 0.0,
+     "total": 18.54,
+     "status": ""
+    }
+   ],
    "ticket_url": "https://app.opendate.io/confirms/778491/web_orders/new"
   },
   {
@@ -761,6 +820,31 @@
     }
    ],
    "ticket_url": "https://app.opendate.io/confirms/805549/web_orders/new"
+  },
+  {
+   "id": "alla-prima-human-worm-dilemmas-02-feb",
+   "title": "Alla Prima, Human Worm, Dilemmas",
+   "date": "2027-02-02",
+   "doors": "7:00 PM",
+   "show_time": "8:00 PM",
+   "venue": "The Camel",
+   "url": "https://www.thecamel.org/shows/alla-prima-human-worm-dilemmas-02-feb",
+   "kind": "m",
+   "age": "All Ages",
+   "address": "1621 West Broad Street, Richmond, VA, 23220, US",
+   "price_display": "$15.44",
+   "free": false,
+   "table_price": null,
+   "tiers": [
+    {
+     "name": "General Admissions",
+     "base": 12.0,
+     "fee": 3.44,
+     "total": 15.44,
+     "status": ""
+    }
+   ],
+   "ticket_url": "https://app.opendate.io/confirms/814801/web_orders/new"
   },
   {
    "id": "amelia-day-04-feb",
@@ -894,6 +978,31 @@
    "ticket_url": "https://app.opendate.io/confirms/801520/web_orders/new"
   },
   {
+   "id": "deathcat-album-release-w-flowers-for-the-dead-kitty-corner-buffie-13-feb",
+   "title": "Deathcat Album Release w/ Flowers for The Dead, Kitty Corner, Buffie",
+   "date": "2027-02-13",
+   "doors": "8:00 PM",
+   "show_time": "9:00 PM",
+   "venue": "The Camel",
+   "url": "https://www.thecamel.org/shows/deathcat-album-release-w-flowers-for-the-dead-kitty-corner-buffie-13-feb",
+   "kind": "m",
+   "age": "All Ages",
+   "address": "1621 West Broad Street, Richmond, VA, 23220, US",
+   "price_display": "$15.44",
+   "free": false,
+   "table_price": null,
+   "tiers": [
+    {
+     "name": "Advance",
+     "base": 12.0,
+     "fee": 3.44,
+     "total": 15.44,
+     "status": ""
+    }
+   ],
+   "ticket_url": "https://app.opendate.io/confirms/796466/web_orders/new"
+  },
+  {
    "id": "riffing-for-love-richmond-edition-14-feb",
    "title": "Riffing for Love: Richmond Edition",
    "date": "2027-02-14",
@@ -960,7 +1069,7 @@
    "url": "https://www.thecamel.org/shows/beers-and-banjos-garden-variety-string-band-19-feb",
    "kind": "m",
    "age": "",
-   "address": "",
+   "address": "1621 West Broad Street, Richmond, VA, 23220, US",
    "price_display": "Free · $15 tables",
    "free": true,
    "table_price": 15.0,
@@ -1134,7 +1243,15 @@
    "price_display": "Free · $15 tables",
    "free": true,
    "table_price": 15.0,
-   "tiers": [],
+   "tiers": [
+    {
+     "name": "Seats up to 4",
+     "base": 18.54,
+     "fee": 0.0,
+     "total": 18.54,
+     "status": ""
+    }
+   ],
    "ticket_url": "https://app.opendate.io/confirms/816206/web_orders/new"
   },
   {
@@ -1258,7 +1375,15 @@
    "price_display": "Free · $15 tables",
    "free": true,
    "table_price": 15.0,
-   "tiers": [],
+   "tiers": [
+    {
+     "name": "Seats up to 4",
+     "base": 18.54,
+     "fee": 0.0,
+     "total": 18.54,
+     "status": ""
+    }
+   ],
    "ticket_url": "https://app.opendate.io/confirms/816208/web_orders/new"
   },
   {
@@ -1300,15 +1425,7 @@
    "price_display": "Free · $15 tables",
    "free": true,
    "table_price": 15.0,
-   "tiers": [
-    {
-     "name": "Seats up to 4",
-     "base": 25.25,
-     "fee": 0.0,
-     "total": 25.25,
-     "status": ""
-    }
-   ],
+   "tiers": [],
    "ticket_url": "https://app.opendate.io/confirms/750117/web_orders/new"
   },
   {

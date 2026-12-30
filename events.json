@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T12:57:44-05:00",
+ "updated": "2026-12-30T17:09:27-05:00",
  "venues": [
   "The Camel",
   "Cobra Cabana",
@@ -19,89 +19,6 @@
   "Bottoms Up Pizza"
  ],
  "events": [
-  {
-   "id": "brambly-2026-12-29-trivia-in-the-restaurant",
-   "title": "Trivia in the Restaurant",
-   "date": "2026-12-29",
-   "doors": "",
-   "show_time": "",
-   "venue": "Brambly Park",
-   "url": "https://www.bramblypark.com/eventscalendar",
-   "kind": "o",
-   "age": "",
-   "address": "1708 Belleville St, Richmond, VA",
-   "price_display": "",
-   "free": false,
-   "table_price": null,
-   "tiers": [],
-   "ticket_url": "https://www.bramblypark.com/eventscalendar"
-  },
-  {
-   "id": "hardywood-2026-12-29-high-five-trivia-every-tuesday",
-   "title": "High Five Trivia - Every Tuesday!",
-   "date": "2026-12-29",
-   "doors": "",
-   "show_time": "7:00 PM",
-   "venue": "Hardywood",
-   "url": "https://www.hardywood.com/richmond-events/ap4rdll4634ayfn-36n7g-tmc58-y4t5y-7bn9a-xdw8g-cwb7j-elbwk-mhyr7-3xzwm-5sy7k-bkr3j-gxaez-59mn2-khdap-7mg2w-bl4jj-hdznl-gpt2a-aak9z-7c3y7-pzltz-el58y-gejxg-jl9cw-rcp5a-m5lzf",
-   "kind": "o",
-   "age": "",
-   "address": "2410 Ownby Ln, Richmond, VA",
-   "price_display": "Free",
-   "free": true,
-   "table_price": null,
-   "tiers": [],
-   "ticket_url": "https://www.hardywood.com/richmond-events/ap4rdll4634ayfn-36n7g-tmc58-y4t5y-7bn9a-xdw8g-cwb7j-elbwk-mhyr7-3xzwm-5sy7k-bkr3j-gxaez-59mn2-khdap-7mg2w-bl4jj-hdznl-gpt2a-aak9z-7c3y7-pzltz-el58y-gejxg-jl9cw-rcp5a-m5lzf"
-  },
-  {
-   "id": "reveler-2026-12-29-martha-spencer-the-wonderland-country-band-7-00-pm",
-   "title": "Martha Spencer & The Wonderland Country Band",
-   "date": "2026-12-29",
-   "doors": "",
-   "show_time": "7:00 PM",
-   "venue": "Révéler",
-   "url": "https://www.revelerexperiences.com/event/martha-spencer-the-wonderland-country-band-12292026",
-   "kind": "m",
-   "age": "",
-   "address": "3108 W Cary St, Richmond, VA",
-   "price_display": "$20",
-   "free": false,
-   "table_price": null,
-   "tiers": [],
-   "ticket_url": "https://buytickets.at/reveler/2561645"
-  },
-  {
-   "id": "handsome-grandson-megafauna-cyrussx-29-dec",
-   "title": "Handsome Grandson, Chameleon, Megafauna",
-   "date": "2026-12-29",
-   "doors": "7:00 PM",
-   "show_time": "8:00 PM",
-   "venue": "The Camel",
-   "url": "https://www.thecamel.org/shows/handsome-grandson-megafauna-cyrussx-29-dec",
-   "kind": "m",
-   "age": "All Ages",
-   "address": "1621 West Broad Street, Richmond, VA, 23220, US",
-   "price_display": "$15.44 door",
-   "free": false,
-   "table_price": null,
-   "tiers": [
-    {
-     "name": "Advance",
-     "base": 10.0,
-     "fee": 3.22,
-     "total": 13.22,
-     "status": "Sale ended"
-    },
-    {
-     "name": "Day Of Show",
-     "base": 12.0,
-     "fee": 3.44,
-     "total": 15.44,
-     "status": ""
-    }
-   ],
-   "ticket_url": "https://app.opendate.io/confirms/802939/web_orders/new"
-  },
   {
    "id": "northside-2026-12-30-wednesday-year-end-wrap-up-celebration",
    "title": "Wednesday Year End Wrap Up Celebration",
@@ -147,16 +64,23 @@
    "kind": "m",
    "age": "All Ages",
    "address": "1621 West Broad Street, Richmond, VA, 23220, US",
-   "price_display": "$13.22",
+   "price_display": "$18.54 door",
    "free": false,
    "table_price": null,
    "tiers": [
+    {
+     "name": "Day Of Show",
+     "base": 15.0,
+     "fee": 3.54,
+     "total": 18.54,
+     "status": ""
+    },
     {
      "name": "Advance (1)",
      "base": 10.0,
      "fee": 3.22,
      "total": 13.22,
-     "status": ""
+     "status": "Sale ended"
     }
    ],
    "ticket_url": "https://app.opendate.io/confirms/799095/web_orders/new"
@@ -313,6 +237,23 @@
    "table_price": null,
    "tiers": [],
    "ticket_url": "https://www.instagram.com/bottomsuppizza/"
+  },
+  {
+   "id": "closed-for-da-new-years-01-jan-76443",
+   "title": "CLOSED FOR DA NEW YEARS",
+   "date": "2027-01-01",
+   "doors": "12:05 AM",
+   "show_time": "12:05 AM",
+   "venue": "The Camel",
+   "url": "https://www.thecamel.org/shows/closed-for-da-new-years-01-jan-76443",
+   "kind": "m",
+   "age": "All Ages",
+   "address": "1621 West Broad Street, Richmond, VA, 23220, US",
+   "price_display": "",
+   "free": false,
+   "table_price": null,
+   "tiers": [],
+   "ticket_url": "https://app.opendate.io/confirms/803331/web_orders/new"
   },
   {
    "id": "mainline-2027-01-01-blue-years-day",
@@ -585,6 +526,23 @@
    "ticket_url": "https://app.opendate.io/confirms/822856/web_orders/new"
   },
   {
+   "id": "hardywood-2027-01-05-high-five-trivia-every-tuesday",
+   "title": "High Five Trivia - Every Tuesday!",
+   "date": "2027-01-05",
+   "doors": "",
+   "show_time": "7:00 PM",
+   "venue": "Hardywood",
+   "url": "https://www.hardywood.com/richmond-events/ap4rdll4634ayfn-36n7g-tmc58-y4t5y-7bn9a-xdw8g-cwb7j-elbwk-mhyr7-3xzwm-5sy7k-bkr3j-gxaez-59mn2-khdap-7mg2w-bl4jj-hdznl-gpt2a-aak9z-7c3y7-pzltz-el58y-gejxg-jl9cw-rcp5a-m5lzf",
+   "kind": "o",
+   "age": "",
+   "address": "2410 Ownby Ln, Richmond, VA",
+   "price_display": "Free",
+   "free": true,
+   "table_price": null,
+   "tiers": [],
+   "ticket_url": "https://www.hardywood.com/richmond-events/ap4rdll4634ayfn-36n7g-tmc58-y4t5y-7bn9a-xdw8g-cwb7j-elbwk-mhyr7-3xzwm-5sy7k-bkr3j-gxaez-59mn2-khdap-7mg2w-bl4jj-hdznl-gpt2a-aak9z-7c3y7-pzltz-el58y-gejxg-jl9cw-rcp5a-m5lzf"
+  },
+  {
    "id": "reveler-2027-01-05-reckoning-presents-workingman-s-beauty-7-30-pm",
    "title": "Reckoning Presents: Workingman'S Beauty",
    "date": "2027-01-05",
@@ -659,6 +617,31 @@
    "table_price": null,
    "tiers": [],
    "ticket_url": "https://buytickets.at/reveler/2595258"
+  },
+  {
+   "id": "woman-crush-wednesday-summer-school-holtfaction-more-tba-06-jan",
+   "title": "Woman Crush Wednesday: Summer School, Holtfaction more TBA",
+   "date": "2027-01-06",
+   "doors": "7:00 PM",
+   "show_time": "8:00 PM",
+   "venue": "The Camel",
+   "url": "https://www.thecamel.org/shows/woman-crush-wednesday-summer-school-holtfaction-more-tba-06-jan",
+   "kind": "m",
+   "age": "All Ages",
+   "address": "1621 West Broad Street, Richmond, VA, 23220, US",
+   "price_display": "$15.44",
+   "free": false,
+   "table_price": null,
+   "tiers": [
+    {
+     "name": "General Admissions",
+     "base": 12.0,
+     "fee": 3.44,
+     "total": 15.44,
+     "status": ""
+    }
+   ],
+   "ticket_url": "https://app.opendate.io/confirms/747457/web_orders/new"
   },
   {
    "id": "literary-open-mic-07-jan-822894",
@@ -1275,9 +1258,9 @@
    "venue": "The Camel",
    "url": "https://www.thecamel.org/shows/beers-and-banjos-creek-mill-grass-co-15-jan",
    "kind": "m",
-   "age": "",
+   "age": "All Ages",
    "address": "1621 West Broad Street, Richmond, VA, 23220, US",
-   "price_display": "Free · $15 tables",
+   "price_display": "Free · tables sold out",
    "free": true,
    "table_price": 15.0,
    "tiers": [],
@@ -1443,6 +1426,23 @@
    "table_price": null,
    "tiers": [],
    "ticket_url": "https://buytickets.at/reveler/2554297"
+  },
+  {
+   "id": "hardywood-2027-01-17-pilates-pints",
+   "title": "Pilates & Pints",
+   "date": "2027-01-17",
+   "doors": "",
+   "show_time": "11:00 AM",
+   "venue": "Hardywood",
+   "url": "https://www.hardywood.com/richmond-events/pilates-pints-2",
+   "kind": "o",
+   "age": "",
+   "address": "2410 Ownby Ln, Richmond, VA",
+   "price_display": "Free",
+   "free": true,
+   "table_price": null,
+   "tiers": [],
+   "ticket_url": "https://www.hardywood.com/richmond-events/pilates-pints-2"
   },
   {
    "id": "gallery5-2027-01-17-activism-in-action-sewing-circle-with-megan-nolde",
@@ -1900,6 +1900,23 @@
    "ticket_url": "https://buytickets.at/reveler/2595564"
   },
   {
+   "id": "closed-for-the-camel-holiday-party-24-jan",
+   "title": "Closed for The Camel Holiday Party",
+   "date": "2027-01-24",
+   "doors": "7:00 PM",
+   "show_time": "8:00 PM",
+   "venue": "The Camel",
+   "url": "https://www.thecamel.org/shows/closed-for-the-camel-holiday-party-24-jan",
+   "kind": "m",
+   "age": "All Ages",
+   "address": "1621 West Broad Street, Richmond, VA, 23220, US",
+   "price_display": "",
+   "free": false,
+   "table_price": null,
+   "tiers": [],
+   "ticket_url": "https://app.opendate.io/confirms/752524/web_orders/new"
+  },
+  {
    "id": "midmajor-dead-billionaires-babe-lewis-jake-the-dog-26-jan",
    "title": "Midmajor, Dead Billionaires, Jake The Dog",
    "date": "2027-01-26",
@@ -1957,6 +1974,23 @@
    "table_price": null,
    "tiers": [],
    "ticket_url": "https://thebroadberry.com/event/jeromes-dream-w-policy-of-3-and-ostraca/richmond-music-hall/richmond-virginia/"
+  },
+  {
+   "id": "open-mic-hosted-by-leslie-the-dots-27-jan",
+   "title": "Open Mic Hosted by Leslie & The Dots",
+   "date": "2027-01-27",
+   "doors": "7:00 PM",
+   "show_time": "8:00 PM",
+   "venue": "The Camel",
+   "url": "https://www.thecamel.org/shows/open-mic-hosted-by-leslie-the-dots-27-jan",
+   "kind": "m",
+   "age": "All Ages",
+   "address": "1621 West Broad Street, Richmond, VA, 23220, US",
+   "price_display": "",
+   "free": false,
+   "table_price": null,
+   "tiers": [],
+   "ticket_url": "https://app.opendate.io/confirms/732823/web_orders/new"
   },
   {
    "id": "bandito-2027-01-27-sensory-overload-amser-segur-glaive-wielder",
@@ -2124,7 +2158,15 @@
    "price_display": "Free · $15 tables",
    "free": true,
    "table_price": 15.0,
-   "tiers": [],
+   "tiers": [
+    {
+     "name": "Seats up to 4",
+     "base": 18.54,
+     "fee": 0.0,
+     "total": 18.54,
+     "status": ""
+    }
+   ],
    "ticket_url": "https://app.opendate.io/confirms/778491/web_orders/new"
   },
   {
@@ -2323,6 +2365,31 @@
    "ticket_url": "https://buytickets.at/reveler/2595564"
   },
   {
+   "id": "alla-prima-human-worm-dilemmas-02-feb",
+   "title": "Alla Prima, Human Worm, Dilemmas",
+   "date": "2027-02-02",
+   "doors": "7:00 PM",
+   "show_time": "8:00 PM",
+   "venue": "The Camel",
+   "url": "https://www.thecamel.org/shows/alla-prima-human-worm-dilemmas-02-feb",
+   "kind": "m",
+   "age": "All Ages",
+   "address": "1621 West Broad Street, Richmond, VA, 23220, US",
+   "price_display": "$15.44",
+   "free": false,
+   "table_price": null,
+   "tiers": [
+    {
+     "name": "General Admissions",
+     "base": 12.0,
+     "fee": 3.44,
+     "total": 15.44,
+     "status": ""
+    }
+   ],
+   "ticket_url": "https://app.opendate.io/confirms/814801/web_orders/new"
+  },
+  {
    "id": "amelia-day-04-feb",
    "title": "Amelia Day",
    "date": "2027-02-04",
@@ -2499,8 +2566,8 @@
    "ticket_url": "https://app.opendate.io/confirms/821061/web_orders/new"
   },
   {
-   "id": "bb-2027-02-06-limited-early-bird-tickets-available-party-iconic-presents-h",
-   "title": "LIMITED EARLY BIRD TICKETS AVAILABLE party iconic presents: HEATED DANCE PARTY: THE ULTIMATE RIVALRY NIGHT (18+)",
+   "id": "bb-2027-02-06-party-iconic-presents-heated-dance-party-the-ultimate-rivalr",
+   "title": "party iconic presents: HEATED DANCE PARTY: THE ULTIMATE RIVALRY NIGHT (18+)",
    "date": "2027-02-06",
    "doors": "8:00 PM",
    "show_time": "",
@@ -2683,6 +2750,31 @@
    "ticket_url": "https://app.opendate.io/e/40-reps-bashful-shehehe-wolvesx4-february-13-2027-817485"
   },
   {
+   "id": "deathcat-album-release-w-flowers-for-the-dead-kitty-corner-buffie-13-feb",
+   "title": "Deathcat Album Release w/ Flowers for The Dead, Kitty Corner, Buffie",
+   "date": "2027-02-13",
+   "doors": "8:00 PM",
+   "show_time": "9:00 PM",
+   "venue": "The Camel",
+   "url": "https://www.thecamel.org/shows/deathcat-album-release-w-flowers-for-the-dead-kitty-corner-buffie-13-feb",
+   "kind": "m",
+   "age": "All Ages",
+   "address": "1621 West Broad Street, Richmond, VA, 23220, US",
+   "price_display": "$15.44",
+   "free": false,
+   "table_price": null,
+   "tiers": [
+    {
+     "name": "Advance",
+     "base": 12.0,
+     "fee": 3.44,
+     "total": 15.44,
+     "status": ""
+    }
+   ],
+   "ticket_url": "https://app.opendate.io/confirms/796466/web_orders/new"
+  },
+  {
    "id": "riffing-for-love-richmond-edition-14-feb",
    "title": "Riffing for Love: Richmond Edition",
    "date": "2027-02-14",
@@ -2783,7 +2875,7 @@
    "url": "https://www.thecamel.org/shows/beers-and-banjos-garden-variety-string-band-19-feb",
    "kind": "m",
    "age": "",
-   "address": "",
+   "address": "1621 West Broad Street, Richmond, VA, 23220, US",
    "price_display": "Free · $15 tables",
    "free": true,
    "table_price": 15.0,
@@ -3195,7 +3287,15 @@
    "price_display": "Free · $15 tables",
    "free": true,
    "table_price": 15.0,
-   "tiers": [],
+   "tiers": [
+    {
+     "name": "Seats up to 4",
+     "base": 18.54,
+     "fee": 0.0,
+     "total": 18.54,
+     "status": ""
+    }
+   ],
    "ticket_url": "https://app.opendate.io/confirms/816206/web_orders/new"
   },
   {
@@ -3727,7 +3827,15 @@
    "price_display": "Free · $15 tables",
    "free": true,
    "table_price": 15.0,
-   "tiers": [],
+   "tiers": [
+    {
+     "name": "Seats up to 4",
+     "base": 18.54,
+     "fee": 0.0,
+     "total": 18.54,
+     "status": ""
+    }
+   ],
    "ticket_url": "https://app.opendate.io/confirms/816208/web_orders/new"
   },
   {
@@ -3956,15 +4064,7 @@
    "price_display": "Free · $15 tables",
    "free": true,
    "table_price": 15.0,
-   "tiers": [
-    {
-     "name": "Seats up to 4",
-     "base": 25.25,
-     "fee": 0.0,
-     "total": 25.25,
-     "status": ""
-    }
-   ],
+   "tiers": [],
    "ticket_url": "https://app.opendate.io/confirms/750117/web_orders/new"
   },
   {

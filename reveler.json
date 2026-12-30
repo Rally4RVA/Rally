@@ -1,26 +1,9 @@
 {
- "updated": "2026-12-29T12:55:00-05:00",
+ "updated": "2026-12-30T17:06:45-05:00",
  "venues": [
   "Révéler"
  ],
  "events": [
-  {
-   "id": "reveler-2026-12-29-martha-spencer-the-wonderland-country-band-7-00-pm",
-   "title": "Martha Spencer & The Wonderland Country Band",
-   "date": "2026-12-29",
-   "doors": "",
-   "show_time": "7:00 PM",
-   "venue": "Révéler",
-   "url": "https://www.revelerexperiences.com/event/martha-spencer-the-wonderland-country-band-12292026",
-   "kind": "m",
-   "age": "",
-   "address": "3108 W Cary St, Richmond, VA",
-   "price_display": "$20",
-   "free": false,
-   "table_price": null,
-   "tiers": [],
-   "ticket_url": "https://buytickets.at/reveler/2561645"
-  },
   {
    "id": "reveler-2026-12-30-funk-soul-party-a-jam-session-featuring-therochelle-sign-o-t-8-00-pm",
    "title": "Funk + Soul Party! A Jam Session Featuring Therochelle & Sign 'O' The Times",
