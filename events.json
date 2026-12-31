@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T17:09:27-05:00",
+ "updated": "2026-12-31T12:55:23-05:00",
  "venues": [
   "The Camel",
   "Cobra Cabana",
@@ -19,106 +19,6 @@
   "Bottoms Up Pizza"
  ],
  "events": [
-  {
-   "id": "northside-2026-12-30-wednesday-year-end-wrap-up-celebration",
-   "title": "Wednesday Year End Wrap Up Celebration",
-   "date": "2026-12-30",
-   "doors": "",
-   "show_time": "",
-   "venue": "Northside Grille",
-   "url": "https://www.thenorthsidegrille.com/band-calendar",
-   "kind": "m",
-   "age": "",
-   "address": "1217 Bellevue Ave, Richmond, VA",
-   "price_display": "Free",
-   "free": true,
-   "table_price": null,
-   "tiers": [],
-   "ticket_url": "https://www.thenorthsidegrille.com/band-calendar"
-  },
-  {
-   "id": "brambly-2026-12-30-wine-down-wednesdays",
-   "title": "Wine Down Wednesdays",
-   "date": "2026-12-30",
-   "doors": "",
-   "show_time": "",
-   "venue": "Brambly Park",
-   "url": "https://www.bramblypark.com/eventscalendar",
-   "kind": "o",
-   "age": "",
-   "address": "1708 Belleville St, Richmond, VA",
-   "price_display": "",
-   "free": false,
-   "table_price": null,
-   "tiers": [],
-   "ticket_url": "https://www.bramblypark.com/eventscalendar"
-  },
-  {
-   "id": "80404-club-friends-clwdwlkr-trapcry-30-dec",
-   "title": "Billy Capricorn's SILVER LINING starring: 80404club + friends, TRAPCRY, CLWDWLKR",
-   "date": "2026-12-30",
-   "doors": "7:00 PM",
-   "show_time": "8:00 PM",
-   "venue": "The Camel",
-   "url": "https://www.thecamel.org/shows/80404-club-friends-clwdwlkr-trapcry-30-dec",
-   "kind": "m",
-   "age": "All Ages",
-   "address": "1621 West Broad Street, Richmond, VA, 23220, US",
-   "price_display": "$18.54 door",
-   "free": false,
-   "table_price": null,
-   "tiers": [
-    {
-     "name": "Day Of Show",
-     "base": 15.0,
-     "fee": 3.54,
-     "total": 18.54,
-     "status": ""
-    },
-    {
-     "name": "Advance (1)",
-     "base": 10.0,
-     "fee": 3.22,
-     "total": 13.22,
-     "status": "Sale ended"
-    }
-   ],
-   "ticket_url": "https://app.opendate.io/confirms/799095/web_orders/new"
-  },
-  {
-   "id": "reveler-2026-12-30-funk-soul-party-a-jam-session-featuring-therochelle-sign-o-t-8-00-pm",
-   "title": "Funk + Soul Party! A Jam Session Featuring Therochelle & Sign 'O' The Times",
-   "date": "2026-12-30",
-   "doors": "",
-   "show_time": "8:00 PM",
-   "venue": "Révéler",
-   "url": "https://www.revelerexperiences.com/event/funk-soul-party-12302026",
-   "kind": "m",
-   "age": "",
-   "address": "3108 W Cary St, Richmond, VA",
-   "price_display": "Sold out",
-   "free": false,
-   "table_price": null,
-   "tiers": [],
-   "ticket_url": "https://buytickets.at/reveler/1515983"
-  },
-  {
-   "id": "gettight-2026-12-30-acid-s-groove-presented-by-hip-hop-henry-billy-crystal-finge-9-00-pm",
-   "title": "ACID’S GROOVE: PRESENTED BY HIP HOP HENRY, BILLY CRYSTAL FINGERS",
-   "date": "2026-12-30",
-   "doors": "",
-   "show_time": "9:00 PM",
-   "venue": "The Get Tight Lounge",
-   "url": "https://calendar.gettightrva.com/shows/acid-s-groove-presented-by-hip-hop-henry-billy-crystal-fingers-30-dec",
-   "kind": "m",
-   "age": "21+",
-   "address": "Richmond, VA",
-   "price_display": "Free",
-   "free": true,
-   "table_price": null,
-   "tiers": [],
-   "ticket_url": "https://calendar.gettightrva.com/shows/acid-s-groove-presented-by-hip-hop-henry-billy-crystal-fingers-30-dec"
-  },
   {
    "id": "bb-2026-12-31-nye-at-the-broadberry-feat-1996-and-kevin-murder",
    "title": "NYE AT THE BROADBERRY FEAT. 1996 AND KEVIN MURDER",
@@ -222,6 +122,23 @@
    "ticket_url": "https://shotgun.live/en/events/colored-craig-nye"
   },
   {
+   "id": "northside-2027-01-01-first-fridays-karaoke",
+   "title": "First Fridays Karaoke",
+   "date": "2027-01-01",
+   "doors": "",
+   "show_time": "",
+   "venue": "Northside Grille",
+   "url": "https://www.thenorthsidegrille.com/band-calendar",
+   "kind": "m",
+   "age": "",
+   "address": "1217 Bellevue Ave, Richmond, VA",
+   "price_display": "Free",
+   "free": true,
+   "table_price": null,
+   "tiers": [],
+   "ticket_url": "https://www.thenorthsidegrille.com/band-calendar"
+  },
+  {
    "id": "recurring-bottomsuppizza-2027-01-01",
    "title": "Live music (see Instagram for the band)",
    "date": "2027-01-01",
@@ -290,6 +207,23 @@
    "ticket_url": "https://shotgun.live/en/events/planet-had2-junior-sanchez"
   },
   {
+   "id": "northside-2027-01-02-theocles-julian",
+   "title": "Theocles & Julian",
+   "date": "2027-01-02",
+   "doors": "",
+   "show_time": "",
+   "venue": "Northside Grille",
+   "url": "https://www.thenorthsidegrille.com/band-calendar",
+   "kind": "m",
+   "age": "",
+   "address": "1217 Bellevue Ave, Richmond, VA",
+   "price_display": "Free",
+   "free": true,
+   "table_price": null,
+   "tiers": [],
+   "ticket_url": "https://www.thenorthsidegrille.com/band-calendar"
+  },
+  {
    "id": "recurring-bottomsuppizza-2027-01-02",
    "title": "Live music (see Instagram for the band)",
    "date": "2027-01-02",
@@ -305,6 +239,23 @@
    "table_price": null,
    "tiers": [],
    "ticket_url": "https://www.instagram.com/bottomsuppizza/"
+  },
+  {
+   "id": "gallery5-2027-01-02-new-year-s-resonations-feat-the-richmond-synth-collective",
+   "title": "New Year’s Resonations feat The Richmond Synth Collective",
+   "date": "2027-01-02",
+   "doors": "",
+   "show_time": "3:00 PM",
+   "venue": "Gallery5",
+   "url": "https://gallery5arts.org/calendar/new-years-resonations-richmond-synth-collective",
+   "kind": "m",
+   "age": "",
+   "address": "200 W Marshall St, Richmond, VA",
+   "price_display": "$15",
+   "free": false,
+   "table_price": null,
+   "tiers": [],
+   "ticket_url": "https://gallery5arts.org/calendar/new-years-resonations-richmond-synth-collective"
   },
   {
    "id": "reveler-2027-01-02-reckoning-presents-workingman-s-beauty-7-30-pm",
@@ -389,6 +340,23 @@
    "table_price": null,
    "tiers": [],
    "ticket_url": "https://thebroadberry.com/event/%e2%8b%86%cb%99%e2%99%b1-preachers-daughters-lisbeth-vs-ethel-night-%e2%99%b1%cb%99%e2%8b%86-18/the-broadberry-2/richmond-virginia/"
+  },
+  {
+   "id": "northside-2027-01-03-mike-lucas",
+   "title": "Mike Lucas",
+   "date": "2027-01-03",
+   "doors": "",
+   "show_time": "",
+   "venue": "Northside Grille",
+   "url": "https://www.thenorthsidegrille.com/band-calendar",
+   "kind": "m",
+   "age": "",
+   "address": "1217 Bellevue Ave, Richmond, VA",
+   "price_display": "Free",
+   "free": true,
+   "table_price": null,
+   "tiers": [],
+   "ticket_url": "https://www.thenorthsidegrille.com/band-calendar"
   },
   {
    "id": "reveler-2027-01-03-reckoning-presents-workingman-s-beauty-3-00-pm",
@@ -509,6 +477,23 @@
    "ticket_url": "https://app.opendate.io/confirms/801887/web_orders/new"
   },
   {
+   "id": "brambly-2027-01-05-trivia-in-the-restaurant",
+   "title": "Trivia in the Restaurant",
+   "date": "2027-01-05",
+   "doors": "",
+   "show_time": "",
+   "venue": "Brambly Park",
+   "url": "https://www.bramblypark.com/eventscalendar",
+   "kind": "o",
+   "age": "",
+   "address": "1708 Belleville St, Richmond, VA",
+   "price_display": "",
+   "free": false,
+   "table_price": null,
+   "tiers": [],
+   "ticket_url": "https://www.bramblypark.com/eventscalendar"
+  },
+  {
    "id": "the-bachelor-boys-wedding-band-showcase-05-jan",
    "title": "The Bachelor Boys Wedding Band Showcase",
    "date": "2027-01-05",
@@ -585,6 +570,23 @@
    "ticket_url": "https://app.opendate.io/confirms/823373/web_orders/new"
   },
   {
+   "id": "brambly-2027-01-06-wine-down-wednesdays",
+   "title": "Wine Down Wednesdays",
+   "date": "2027-01-06",
+   "doors": "",
+   "show_time": "",
+   "venue": "Brambly Park",
+   "url": "https://www.bramblypark.com/eventscalendar",
+   "kind": "o",
+   "age": "",
+   "address": "1708 Belleville St, Richmond, VA",
+   "price_display": "",
+   "free": false,
+   "table_price": null,
+   "tiers": [],
+   "ticket_url": "https://www.bramblypark.com/eventscalendar"
+  },
+  {
    "id": "bb-2027-01-06-cash-only-tony-s-lorraine-ostraca-and-gif-from-god",
    "title": "CASH ONLY TONY’S, LORRAINE, OSTRACA, AND .GIF FROM GOD",
    "date": "2027-01-06",
@@ -642,6 +644,23 @@
     }
    ],
    "ticket_url": "https://app.opendate.io/confirms/747457/web_orders/new"
+  },
+  {
+   "id": "northside-2027-01-07-madly-backwards",
+   "title": "Madly Backwards",
+   "date": "2027-01-07",
+   "doors": "",
+   "show_time": "",
+   "venue": "Northside Grille",
+   "url": "https://www.thenorthsidegrille.com/band-calendar",
+   "kind": "m",
+   "age": "",
+   "address": "1217 Bellevue Ave, Richmond, VA",
+   "price_display": "Free",
+   "free": true,
+   "table_price": null,
+   "tiers": [],
+   "ticket_url": "https://www.thenorthsidegrille.com/band-calendar"
   },
   {
    "id": "literary-open-mic-07-jan-822894",
@@ -703,6 +722,23 @@
    "ticket_url": "https://buytickets.at/reveler/2568755"
   },
   {
+   "id": "northside-2027-01-08-lucky-stiffs",
+   "title": "Lucky Stiffs",
+   "date": "2027-01-08",
+   "doors": "",
+   "show_time": "",
+   "venue": "Northside Grille",
+   "url": "https://www.thenorthsidegrille.com/band-calendar",
+   "kind": "m",
+   "age": "",
+   "address": "1217 Bellevue Ave, Richmond, VA",
+   "price_display": "Free",
+   "free": true,
+   "table_price": null,
+   "tiers": [],
+   "ticket_url": "https://www.thenorthsidegrille.com/band-calendar"
+  },
+  {
    "id": "recurring-bottomsuppizza-2027-01-08",
    "title": "Live music (see Instagram for the band)",
    "date": "2027-01-08",
@@ -762,9 +798,9 @@
    "venue": "The Camel",
    "url": "https://www.thecamel.org/shows/beers-banjos-slack-family-band-08-jan",
    "kind": "m",
-   "age": "",
+   "age": "All Ages",
    "address": "1621 West Broad Street, Richmond, VA, 23220, US",
-   "price_display": "Free · $15 tables",
+   "price_display": "Free · tables sold out",
    "free": true,
    "table_price": 15.0,
    "tiers": [],
@@ -811,6 +847,23 @@
     }
    ],
    "ticket_url": "https://app.opendate.io/confirms/757965/web_orders/new"
+  },
+  {
+   "id": "northside-2027-01-09-prabir-trio-villages",
+   "title": "Prabir Trio & Villages",
+   "date": "2027-01-09",
+   "doors": "",
+   "show_time": "",
+   "venue": "Northside Grille",
+   "url": "https://www.thenorthsidegrille.com/band-calendar",
+   "kind": "m",
+   "age": "",
+   "address": "1217 Bellevue Ave, Richmond, VA",
+   "price_display": "Free",
+   "free": true,
+   "table_price": null,
+   "tiers": [],
+   "ticket_url": "https://www.thenorthsidegrille.com/band-calendar"
   },
   {
    "id": "recurring-bottomsuppizza-2027-01-09",
@@ -938,6 +991,23 @@
     }
    ],
    "ticket_url": "https://app.opendate.io/confirms/801920/web_orders/new"
+  },
+  {
+   "id": "northside-2027-01-10-lauren-cash",
+   "title": "Lauren Cash",
+   "date": "2027-01-10",
+   "doors": "",
+   "show_time": "",
+   "venue": "Northside Grille",
+   "url": "https://www.thenorthsidegrille.com/band-calendar",
+   "kind": "m",
+   "age": "",
+   "address": "1217 Bellevue Ave, Richmond, VA",
+   "price_display": "Free",
+   "free": true,
+   "table_price": null,
+   "tiers": [],
+   "ticket_url": "https://www.thenorthsidegrille.com/band-calendar"
   },
   {
    "id": "rcbs-holiday-party-10-jan",
@@ -1075,6 +1145,40 @@
    "ticket_url": "https://app.opendate.io/confirms/802910/web_orders/new"
   },
   {
+   "id": "brambly-2027-01-12-trivia-in-the-restaurant",
+   "title": "Trivia in the Restaurant",
+   "date": "2027-01-12",
+   "doors": "",
+   "show_time": "",
+   "venue": "Brambly Park",
+   "url": "https://www.bramblypark.com/eventscalendar",
+   "kind": "o",
+   "age": "",
+   "address": "1708 Belleville St, Richmond, VA",
+   "price_display": "",
+   "free": false,
+   "table_price": null,
+   "tiers": [],
+   "ticket_url": "https://www.bramblypark.com/eventscalendar"
+  },
+  {
+   "id": "hardywood-2027-01-12-high-five-trivia-every-tuesday",
+   "title": "High Five Trivia - Every Tuesday!",
+   "date": "2027-01-12",
+   "doors": "",
+   "show_time": "7:00 PM",
+   "venue": "Hardywood",
+   "url": "https://www.hardywood.com/richmond-events/ap4rdll4634ayfn-36n7g-tmc58-y4t5y-7bn9a-xdw8g-cwb7j-elbwk-mhyr7-3xzwm-5sy7k-bkr3j-gxaez-59mn2-khdap-7mg2w-bl4jj-hdznl-gpt2a-aak9z-7c3y7-pzltz-el58y-gejxg-jl9cw-rcp5a-m5lzf",
+   "kind": "o",
+   "age": "",
+   "address": "2410 Ownby Ln, Richmond, VA",
+   "price_display": "Free",
+   "free": true,
+   "table_price": null,
+   "tiers": [],
+   "ticket_url": "https://www.hardywood.com/richmond-events/ap4rdll4634ayfn-36n7g-tmc58-y4t5y-7bn9a-xdw8g-cwb7j-elbwk-mhyr7-3xzwm-5sy7k-bkr3j-gxaez-59mn2-khdap-7mg2w-bl4jj-hdznl-gpt2a-aak9z-7c3y7-pzltz-el58y-gejxg-jl9cw-rcp5a-m5lzf"
+  },
+  {
    "id": "reveler-2027-01-12-rattlemouth-7-00-pm",
    "title": "Rattlemouth",
    "date": "2027-01-12",
@@ -1115,6 +1219,40 @@
     }
    ],
    "ticket_url": "https://app.opendate.io/confirms/814813/web_orders/new"
+  },
+  {
+   "id": "northside-2027-01-13-piano-bar-ross-wright",
+   "title": "Piano Bar, Ross Wright",
+   "date": "2027-01-13",
+   "doors": "",
+   "show_time": "",
+   "venue": "Northside Grille",
+   "url": "https://www.thenorthsidegrille.com/band-calendar",
+   "kind": "m",
+   "age": "",
+   "address": "1217 Bellevue Ave, Richmond, VA",
+   "price_display": "Free",
+   "free": true,
+   "table_price": null,
+   "tiers": [],
+   "ticket_url": "https://www.thenorthsidegrille.com/band-calendar"
+  },
+  {
+   "id": "brambly-2027-01-13-wine-down-wednesdays",
+   "title": "Wine Down Wednesdays",
+   "date": "2027-01-13",
+   "doors": "",
+   "show_time": "",
+   "venue": "Brambly Park",
+   "url": "https://www.bramblypark.com/eventscalendar",
+   "kind": "o",
+   "age": "",
+   "address": "1708 Belleville St, Richmond, VA",
+   "price_display": "",
+   "free": false,
+   "table_price": null,
+   "tiers": [],
+   "ticket_url": "https://www.bramblypark.com/eventscalendar"
   },
   {
    "id": "bb-2027-01-13-eddie-9v-jordan-rein-rescheduled-date",
@@ -1201,11 +1339,28 @@
    "kind": "m",
    "age": "",
    "address": "3108 W Cary St, Richmond, VA",
-   "price_display": "$8",
+   "price_display": "$9",
    "free": false,
    "table_price": null,
    "tiers": [],
-   "ticket_url": "https://buytickets.at/reveler/1515983"
+   "ticket_url": "https://buytickets.at/reveler/2608417"
+  },
+  {
+   "id": "northside-2027-01-14-the-boulevardiers",
+   "title": "The Boulevardiers",
+   "date": "2027-01-14",
+   "doors": "",
+   "show_time": "",
+   "venue": "Northside Grille",
+   "url": "https://www.thenorthsidegrille.com/band-calendar",
+   "kind": "m",
+   "age": "",
+   "address": "1217 Bellevue Ave, Richmond, VA",
+   "price_display": "Free",
+   "free": true,
+   "table_price": null,
+   "tiers": [],
+   "ticket_url": "https://www.thenorthsidegrille.com/band-calendar"
   },
   {
    "id": "camel-comedy-happy-hour-open-mic-14-jan",
@@ -1223,6 +1378,40 @@
    "table_price": null,
    "tiers": [],
    "ticket_url": "https://app.opendate.io/confirms/822860/web_orders/new"
+  },
+  {
+   "id": "hardywood-2027-01-14-drag-bingo-at-hardywood-richmond",
+   "title": "Drag Bingo At Hardywood Richmond",
+   "date": "2027-01-14",
+   "doors": "",
+   "show_time": "6:00 PM",
+   "venue": "Hardywood",
+   "url": "https://www.hardywood.com/richmond-events/drag-bingo-08-zlmh5-s3xdy-tea5d-97z69-54fc2-c7mrg-4he4d-mlkmc-p8ygr-fjd2b-57zx8-4es2z-m566e-nlxsx-nzb4y-wxjg6-xhba8-4hh2a-jkpgz-z9693-szg5p-fmcsb-6k5cl-skz9t-mg6l2-tmye5",
+   "kind": "o",
+   "age": "",
+   "address": "2410 Ownby Ln, Richmond, VA",
+   "price_display": "Free",
+   "free": true,
+   "table_price": null,
+   "tiers": [],
+   "ticket_url": "https://www.hardywood.com/richmond-events/drag-bingo-08-zlmh5-s3xdy-tea5d-97z69-54fc2-c7mrg-4he4d-mlkmc-p8ygr-fjd2b-57zx8-4es2z-m566e-nlxsx-nzb4y-wxjg6-xhba8-4hh2a-jkpgz-z9693-szg5p-fmcsb-6k5cl-skz9t-mg6l2-tmye5"
+  },
+  {
+   "id": "gallery5-2027-01-14-m-brett-jones-skips-maddy-curtis-quartet-jono-stewart-s-big-",
+   "title": "M Brett Jones, Skips, Maddy Curtis Quartet & Jono Stewart’s Big Mistake",
+   "date": "2027-01-14",
+   "doors": "",
+   "show_time": "7:00 PM",
+   "venue": "Gallery5",
+   "url": "https://gallery5arts.org/calendar/m-brett-jones-skips-maddy-curtis-quartet-jono-stewarts-big-mistake",
+   "kind": "m",
+   "age": "",
+   "address": "200 W Marshall St, Richmond, VA",
+   "price_display": "$15",
+   "free": false,
+   "table_price": null,
+   "tiers": [],
+   "ticket_url": "https://gallery5arts.org/calendar/m-brett-jones-skips-maddy-curtis-quartet-jono-stewarts-big-mistake"
   },
   {
    "id": "anastasia-us-christmas-dumb-waiter-gardener-14-jan",
@@ -1250,6 +1439,23 @@
    "ticket_url": "https://app.opendate.io/confirms/799139/web_orders/new"
   },
   {
+   "id": "northside-2027-01-15-the-super-sugar-beats",
+   "title": "The Super Sugar Beats",
+   "date": "2027-01-15",
+   "doors": "",
+   "show_time": "",
+   "venue": "Northside Grille",
+   "url": "https://www.thenorthsidegrille.com/band-calendar",
+   "kind": "m",
+   "age": "",
+   "address": "1217 Bellevue Ave, Richmond, VA",
+   "price_display": "Free",
+   "free": true,
+   "table_price": null,
+   "tiers": [],
+   "ticket_url": "https://www.thenorthsidegrille.com/band-calendar"
+  },
+  {
    "id": "beers-and-banjos-creek-mill-grass-co-15-jan",
    "title": "Beers and Banjos: Creek Mill Grass Co.",
    "date": "2027-01-15",
@@ -1265,6 +1471,23 @@
    "table_price": 15.0,
    "tiers": [],
    "ticket_url": "https://app.opendate.io/confirms/759208/web_orders/new"
+  },
+  {
+   "id": "gallery5-2027-01-15-blush-face-latchkey-amminal-ghostboy",
+   "title": "Blush Face, Latchkey, Amminal, Ghostboy",
+   "date": "2027-01-15",
+   "doors": "",
+   "show_time": "7:00 PM",
+   "venue": "Gallery5",
+   "url": "https://gallery5arts.org/calendar/blush-face-latchkey-amminal-ghostboy",
+   "kind": "m",
+   "age": "",
+   "address": "200 W Marshall St, Richmond, VA",
+   "price_display": "$10 adv · $15 door",
+   "free": false,
+   "table_price": null,
+   "tiers": [],
+   "ticket_url": "https://gallery5arts.org/calendar/blush-face-latchkey-amminal-ghostboy"
   },
   {
    "id": "reveler-2027-01-15-eastern-standard-time-presented-by-secret-planet-richmond-8-00-pm",
@@ -1343,6 +1566,23 @@
    "ticket_url": "https://app.opendate.io/confirms/803484/web_orders/new"
   },
   {
+   "id": "northside-2027-01-16-tristan-dougherty-the-heartpines",
+   "title": "Tristan Dougherty & the Heartpines",
+   "date": "2027-01-16",
+   "doors": "",
+   "show_time": "",
+   "venue": "Northside Grille",
+   "url": "https://www.thenorthsidegrille.com/band-calendar",
+   "kind": "m",
+   "age": "",
+   "address": "1217 Bellevue Ave, Richmond, VA",
+   "price_display": "Free",
+   "free": true,
+   "table_price": null,
+   "tiers": [],
+   "ticket_url": "https://www.thenorthsidegrille.com/band-calendar"
+  },
+  {
    "id": "reveler-2027-01-16-john-moser-and-the-blue-cosmos-3-00-pm",
    "title": "John Moser And The Blue Cosmos",
    "date": "2027-01-16",
@@ -1394,8 +1634,8 @@
    "ticket_url": "https://thebroadberry.com/event/folk-night-out-the-indie-folk-dj-night-18/richmond-music-hall/richmond-virginia/"
   },
   {
-   "id": "gallery5-2027-01-16-welcome-to-draglesque",
-   "title": "Welcome to Draglesque!!",
+   "id": "gallery5-2027-01-16-welcome-to-draglesque-18",
+   "title": "Welcome to Draglesque!! | 18+",
    "date": "2027-01-16",
    "doors": "",
    "show_time": "8:00 PM",
@@ -1460,6 +1700,23 @@
    "table_price": null,
    "tiers": [],
    "ticket_url": "https://gallery5arts.org/calendar/activism-in-action-sewing-circle-megan-nolde"
+  },
+  {
+   "id": "gallery5-2027-01-17-parallel-listening-series-vol-15",
+   "title": "Parallel Listening Series vol. 15",
+   "date": "2027-01-17",
+   "doors": "",
+   "show_time": "6:00 PM",
+   "venue": "Gallery5",
+   "url": "https://gallery5arts.org/calendar/parallel-listening-series-15",
+   "kind": "m",
+   "age": "",
+   "address": "200 W Marshall St, Richmond, VA",
+   "price_display": "Free",
+   "free": true,
+   "table_price": null,
+   "tiers": [],
+   "ticket_url": "https://gallery5arts.org/calendar/parallel-listening-series-15"
   },
   {
    "id": "poison-run-rigourous-institution-destruct-gnostics-housie-17-jan",
@@ -1563,6 +1820,23 @@
    "ticket_url": "https://app.opendate.io/confirms/807387/web_orders/new"
   },
   {
+   "id": "brambly-2027-01-19-trivia-in-the-restaurant",
+   "title": "Trivia in the Restaurant",
+   "date": "2027-01-19",
+   "doors": "",
+   "show_time": "",
+   "venue": "Brambly Park",
+   "url": "https://www.bramblypark.com/eventscalendar",
+   "kind": "o",
+   "age": "",
+   "address": "1708 Belleville St, Richmond, VA",
+   "price_display": "",
+   "free": false,
+   "table_price": null,
+   "tiers": [],
+   "ticket_url": "https://www.bramblypark.com/eventscalendar"
+  },
+  {
    "id": "gallery5-2027-01-19-morgan-garrett-with-navi-and-white-beast",
    "title": "Morgan Garrett with Navi and White Beast",
    "date": "2027-01-19",
@@ -1578,6 +1852,23 @@
    "table_price": null,
    "tiers": [],
    "ticket_url": "https://www.eventbrite.com/e/morgan-garrett-with-navi-and-white-beast-tickets-2004393909139"
+  },
+  {
+   "id": "hardywood-2027-01-19-high-five-trivia-every-tuesday",
+   "title": "High Five Trivia - Every Tuesday!",
+   "date": "2027-01-19",
+   "doors": "",
+   "show_time": "7:00 PM",
+   "venue": "Hardywood",
+   "url": "https://www.hardywood.com/richmond-events/ap4rdll4634ayfn-36n7g-tmc58-y4t5y-7bn9a-xdw8g-cwb7j-elbwk-mhyr7-3xzwm-5sy7k-bkr3j-gxaez-59mn2-khdap-7mg2w-bl4jj-hdznl-gpt2a-aak9z-7c3y7-pzltz-el58y-gejxg-jl9cw-rcp5a-m5lzf",
+   "kind": "o",
+   "age": "",
+   "address": "2410 Ownby Ln, Richmond, VA",
+   "price_display": "Free",
+   "free": true,
+   "table_price": null,
+   "tiers": [],
+   "ticket_url": "https://www.hardywood.com/richmond-events/ap4rdll4634ayfn-36n7g-tmc58-y4t5y-7bn9a-xdw8g-cwb7j-elbwk-mhyr7-3xzwm-5sy7k-bkr3j-gxaez-59mn2-khdap-7mg2w-bl4jj-hdznl-gpt2a-aak9z-7c3y7-pzltz-el58y-gejxg-jl9cw-rcp5a-m5lzf"
   },
   {
    "id": "reveler-2027-01-19-freedom-imani-featuring-0-griot-8-00-pm",
@@ -1597,6 +1888,40 @@
    "ticket_url": "https://buytickets.at/reveler/2605071"
   },
   {
+   "id": "northside-2027-01-20-the-highwater",
+   "title": "The Highwater",
+   "date": "2027-01-20",
+   "doors": "",
+   "show_time": "",
+   "venue": "Northside Grille",
+   "url": "https://www.thenorthsidegrille.com/band-calendar",
+   "kind": "m",
+   "age": "",
+   "address": "1217 Bellevue Ave, Richmond, VA",
+   "price_display": "Free",
+   "free": true,
+   "table_price": null,
+   "tiers": [],
+   "ticket_url": "https://www.thenorthsidegrille.com/band-calendar"
+  },
+  {
+   "id": "brambly-2027-01-20-wine-down-wednesdays",
+   "title": "Wine Down Wednesdays",
+   "date": "2027-01-20",
+   "doors": "",
+   "show_time": "",
+   "venue": "Brambly Park",
+   "url": "https://www.bramblypark.com/eventscalendar",
+   "kind": "o",
+   "age": "",
+   "address": "1708 Belleville St, Richmond, VA",
+   "price_display": "",
+   "free": false,
+   "table_price": null,
+   "tiers": [],
+   "ticket_url": "https://www.bramblypark.com/eventscalendar"
+  },
+  {
    "id": "reveler-2027-01-20-funk-soul-party-a-jam-session-featuring-therochelle-sign-o-t-8-00-pm",
    "title": "Funk + Soul Party! A Jam Session Featuring Therochelle & Sign 'O' The Times",
    "date": "2027-01-20",
@@ -1607,11 +1932,28 @@
    "kind": "m",
    "age": "",
    "address": "3108 W Cary St, Richmond, VA",
-   "price_display": "$8",
+   "price_display": "$9",
    "free": false,
    "table_price": null,
    "tiers": [],
-   "ticket_url": "https://buytickets.at/reveler/1515983"
+   "ticket_url": "https://buytickets.at/reveler/2608417"
+  },
+  {
+   "id": "northside-2027-01-21-rebecca-porter",
+   "title": "Rebecca Porter",
+   "date": "2027-01-21",
+   "doors": "",
+   "show_time": "",
+   "venue": "Northside Grille",
+   "url": "https://www.thenorthsidegrille.com/band-calendar",
+   "kind": "m",
+   "age": "",
+   "address": "1217 Bellevue Ave, Richmond, VA",
+   "price_display": "Free",
+   "free": true,
+   "table_price": null,
+   "tiers": [],
+   "ticket_url": "https://www.thenorthsidegrille.com/band-calendar"
   },
   {
    "id": "literary-open-mic-21-jan-822893",
@@ -1686,7 +2028,15 @@
    "price_display": "Free · $15 tables",
    "free": true,
    "table_price": 15.0,
-   "tiers": [],
+   "tiers": [
+    {
+     "name": "Seats up to 4",
+     "base": 18.54,
+     "fee": 0.0,
+     "total": 18.54,
+     "status": ""
+    }
+   ],
    "ticket_url": "https://app.opendate.io/confirms/754625/web_orders/new"
   },
   {
@@ -1866,6 +2216,23 @@
    "ticket_url": "https://www.tixr.com/groups/thecanalclub/events/here-comes-your-band-pixies-tribute-216232"
   },
   {
+   "id": "northside-2027-01-24-roger-carroll",
+   "title": "Roger Carroll",
+   "date": "2027-01-24",
+   "doors": "",
+   "show_time": "",
+   "venue": "Northside Grille",
+   "url": "https://www.thenorthsidegrille.com/band-calendar",
+   "kind": "m",
+   "age": "",
+   "address": "1217 Bellevue Ave, Richmond, VA",
+   "price_display": "Free",
+   "free": true,
+   "table_price": null,
+   "tiers": [],
+   "ticket_url": "https://www.thenorthsidegrille.com/band-calendar"
+  },
+  {
    "id": "gallery5-2027-01-24-night-hawk-sneaky-miles-and-johanna-wacker",
    "title": "Night Hawk, Sneaky Miles and Johanna Wacker",
    "date": "2027-01-24",
@@ -1917,6 +2284,40 @@
    "ticket_url": "https://app.opendate.io/confirms/752524/web_orders/new"
   },
   {
+   "id": "brambly-2027-01-26-trivia-in-the-restaurant",
+   "title": "Trivia in the Restaurant",
+   "date": "2027-01-26",
+   "doors": "",
+   "show_time": "",
+   "venue": "Brambly Park",
+   "url": "https://www.bramblypark.com/eventscalendar",
+   "kind": "o",
+   "age": "",
+   "address": "1708 Belleville St, Richmond, VA",
+   "price_display": "",
+   "free": false,
+   "table_price": null,
+   "tiers": [],
+   "ticket_url": "https://www.bramblypark.com/eventscalendar"
+  },
+  {
+   "id": "hardywood-2027-01-26-high-five-trivia-every-tuesday",
+   "title": "High Five Trivia - Every Tuesday!",
+   "date": "2027-01-26",
+   "doors": "",
+   "show_time": "7:00 PM",
+   "venue": "Hardywood",
+   "url": "https://www.hardywood.com/richmond-events/ap4rdll4634ayfn-36n7g-tmc58-y4t5y-7bn9a-xdw8g-cwb7j-elbwk-mhyr7-3xzwm-5sy7k-bkr3j-gxaez-59mn2-khdap-7mg2w-bl4jj-hdznl-gpt2a-aak9z-7c3y7-pzltz-el58y-gejxg-jl9cw-rcp5a-m5lzf",
+   "kind": "o",
+   "age": "",
+   "address": "2410 Ownby Ln, Richmond, VA",
+   "price_display": "Free",
+   "free": true,
+   "table_price": null,
+   "tiers": [],
+   "ticket_url": "https://www.hardywood.com/richmond-events/ap4rdll4634ayfn-36n7g-tmc58-y4t5y-7bn9a-xdw8g-cwb7j-elbwk-mhyr7-3xzwm-5sy7k-bkr3j-gxaez-59mn2-khdap-7mg2w-bl4jj-hdznl-gpt2a-aak9z-7c3y7-pzltz-el58y-gejxg-jl9cw-rcp5a-m5lzf"
+  },
+  {
    "id": "midmajor-dead-billionaires-babe-lewis-jake-the-dog-26-jan",
    "title": "Midmajor, Dead Billionaires, Jake The Dog",
    "date": "2027-01-26",
@@ -1957,6 +2358,40 @@
    "table_price": null,
    "tiers": [],
    "ticket_url": "https://buytickets.at/reveler/2601041"
+  },
+  {
+   "id": "northside-2027-01-27-bashful-so-alive-robbery-club",
+   "title": "Bashful, So Alive, Robbery Club",
+   "date": "2027-01-27",
+   "doors": "",
+   "show_time": "",
+   "venue": "Northside Grille",
+   "url": "https://www.thenorthsidegrille.com/band-calendar",
+   "kind": "m",
+   "age": "",
+   "address": "1217 Bellevue Ave, Richmond, VA",
+   "price_display": "Free",
+   "free": true,
+   "table_price": null,
+   "tiers": [],
+   "ticket_url": "https://www.thenorthsidegrille.com/band-calendar"
+  },
+  {
+   "id": "brambly-2027-01-27-wine-down-wednesdays",
+   "title": "Wine Down Wednesdays",
+   "date": "2027-01-27",
+   "doors": "",
+   "show_time": "",
+   "venue": "Brambly Park",
+   "url": "https://www.bramblypark.com/eventscalendar",
+   "kind": "o",
+   "age": "",
+   "address": "1708 Belleville St, Richmond, VA",
+   "price_display": "",
+   "free": false,
+   "table_price": null,
+   "tiers": [],
+   "ticket_url": "https://www.bramblypark.com/eventscalendar"
   },
   {
    "id": "bb-2027-01-27-jeromes-dream-policy-of-3-and-ostraca",
@@ -2016,6 +2451,23 @@
     }
    ],
    "ticket_url": "https://app.opendate.io/e/sensory-overload-amser-segur-glaive-wielder-january-27-2027-817484"
+  },
+  {
+   "id": "northside-2027-01-28-jonathan-meadows",
+   "title": "Jonathan Meadows",
+   "date": "2027-01-28",
+   "doors": "",
+   "show_time": "",
+   "venue": "Northside Grille",
+   "url": "https://www.thenorthsidegrille.com/band-calendar",
+   "kind": "m",
+   "age": "",
+   "address": "1217 Bellevue Ave, Richmond, VA",
+   "price_display": "Free",
+   "free": true,
+   "table_price": null,
+   "tiers": [],
+   "ticket_url": "https://www.thenorthsidegrille.com/band-calendar"
   },
   {
    "id": "camel-comedy-happy-hour-open-mic-28-jan",
@@ -2145,6 +2597,23 @@
    "ticket_url": "https://buytickets.at/reveler/2557374"
   },
   {
+   "id": "northside-2027-01-29-the-last-respects-die-spinns",
+   "title": "The Last Respects, Die Spinns",
+   "date": "2027-01-29",
+   "doors": "",
+   "show_time": "",
+   "venue": "Northside Grille",
+   "url": "https://www.thenorthsidegrille.com/band-calendar",
+   "kind": "m",
+   "age": "",
+   "address": "1217 Bellevue Ave, Richmond, VA",
+   "price_display": "Free",
+   "free": true,
+   "table_price": null,
+   "tiers": [],
+   "ticket_url": "https://www.thenorthsidegrille.com/band-calendar"
+  },
+  {
    "id": "blues-and-brews-one-eyed-cat-29-jan",
    "title": "Blues and Brews: One Eyed Cat",
    "date": "2027-01-29",
@@ -2158,15 +2627,7 @@
    "price_display": "Free · $15 tables",
    "free": true,
    "table_price": 15.0,
-   "tiers": [
-    {
-     "name": "Seats up to 4",
-     "base": 18.54,
-     "fee": 0.0,
-     "total": 18.54,
-     "status": ""
-    }
-   ],
+   "tiers": [],
    "ticket_url": "https://app.opendate.io/confirms/778491/web_orders/new"
   },
   {
@@ -2238,6 +2699,23 @@
    "ticket_url": "https://buytickets.at/reveler/2557417"
   },
   {
+   "id": "northside-2027-01-30-lazlo",
+   "title": "Lazlo",
+   "date": "2027-01-30",
+   "doors": "",
+   "show_time": "",
+   "venue": "Northside Grille",
+   "url": "https://www.thenorthsidegrille.com/band-calendar",
+   "kind": "m",
+   "age": "",
+   "address": "1217 Bellevue Ave, Richmond, VA",
+   "price_display": "Free",
+   "free": true,
+   "table_price": null,
+   "tiers": [],
+   "ticket_url": "https://www.thenorthsidegrille.com/band-calendar"
+  },
+  {
    "id": "bb-2027-01-30-corduroy-cadets-live-in-concert-wyatt-pike",
    "title": "CORDUROY CADETS – LIVE IN CONCERT, WYATT PIKE",
    "date": "2027-01-30",
@@ -2270,6 +2748,23 @@
    "table_price": null,
    "tiers": [],
    "ticket_url": "https://thebroadberry.com/event/hot-in-herre-2000s-dance-party-18-2/the-broadberry-2/richmond-virginia/"
+  },
+  {
+   "id": "northside-2027-01-31-janet-martin",
+   "title": "Janet Martin",
+   "date": "2027-01-31",
+   "doors": "",
+   "show_time": "",
+   "venue": "Northside Grille",
+   "url": "https://www.thenorthsidegrille.com/band-calendar",
+   "kind": "m",
+   "age": "",
+   "address": "1217 Bellevue Ave, Richmond, VA",
+   "price_display": "Free",
+   "free": true,
+   "table_price": null,
+   "tiers": [],
+   "ticket_url": "https://www.thenorthsidegrille.com/band-calendar"
   },
   {
    "id": "gallery5-2027-01-31-activism-in-action-planning-your-spring-garden-with-sara-rae",
@@ -2420,15 +2915,7 @@
    "price_display": "Free · $15 tables",
    "free": true,
    "table_price": 15.0,
-   "tiers": [
-    {
-     "name": "Seats up to 4",
-     "base": 18.54,
-     "fee": 0.0,
-     "total": 18.54,
-     "status": ""
-    }
-   ],
+   "tiers": [],
    "ticket_url": "https://app.opendate.io/confirms/816201/web_orders/new"
   },
   {
@@ -2674,6 +3161,23 @@
    "ticket_url": "https://app.opendate.io/confirms/801520/web_orders/new"
   },
   {
+   "id": "reveler-2027-02-10-funk-soul-party-a-jam-session-featuring-therochelle-sign-o-t-8-00-pm",
+   "title": "Funk + Soul Party! A Jam Session Featuring Therochelle & Sign 'O' The Times",
+   "date": "2027-02-10",
+   "doors": "",
+   "show_time": "8:00 PM",
+   "venue": "Révéler",
+   "url": "https://www.revelerexperiences.com/event/funk-soul-party-02102027",
+   "kind": "m",
+   "age": "",
+   "address": "3108 W Cary St, Richmond, VA",
+   "price_display": "$9",
+   "free": false,
+   "table_price": null,
+   "tiers": [],
+   "ticket_url": "https://buytickets.at/reveler/2608417"
+  },
+  {
    "id": "canalclub-2027-02-11-adelitas-way-magdalene-rose-scarhaven",
    "title": "ADELITAS WAY, Magdalene Rose, Scarhaven",
    "date": "2027-02-11",
@@ -2841,6 +3345,23 @@
    "ticket_url": "https://thebroadberry.com/event/concrete-x-selias-winter-of-oppression-tour/richmond-music-hall/richmond-virginia/"
   },
   {
+   "id": "reveler-2027-02-17-funk-soul-party-a-jam-session-featuring-therochelle-sign-o-t-8-00-pm",
+   "title": "Funk + Soul Party! A Jam Session Featuring Therochelle & Sign 'O' The Times",
+   "date": "2027-02-17",
+   "doors": "",
+   "show_time": "8:00 PM",
+   "venue": "Révéler",
+   "url": "https://www.revelerexperiences.com/event/funk-soul-party-02172027",
+   "kind": "m",
+   "age": "",
+   "address": "3108 W Cary St, Richmond, VA",
+   "price_display": "$9",
+   "free": false,
+   "table_price": null,
+   "tiers": [],
+   "ticket_url": "https://buytickets.at/reveler/2608417"
+  },
+  {
    "id": "naysayer-animal-instinct-eliminators-spikepit-first-to-fight-18-feb",
    "title": "Naysayer, No Idols, Animal Instinct, Eliminators, Spike Pit, First To Fight",
    "date": "2027-02-18",
@@ -2879,7 +3400,15 @@
    "price_display": "Free · $15 tables",
    "free": true,
    "table_price": 15.0,
-   "tiers": [],
+   "tiers": [
+    {
+     "name": "Seats up to 4",
+     "base": 18.54,
+     "fee": 0.0,
+     "total": 18.54,
+     "status": ""
+    }
+   ],
    "ticket_url": "https://app.opendate.io/confirms/750098/web_orders/new"
   },
   {
@@ -3443,6 +3972,23 @@
    "ticket_url": "https://thebroadberry.com/event/asiris-the-summerside-final-lap-tour/richmond-music-hall/richmond-virginia/"
   },
   {
+   "id": "reveler-2027-03-10-funk-soul-party-a-jam-session-featuring-therochelle-sign-o-t-8-00-pm",
+   "title": "Funk + Soul Party! A Jam Session Featuring Therochelle & Sign 'O' The Times",
+   "date": "2027-03-10",
+   "doors": "",
+   "show_time": "8:00 PM",
+   "venue": "Révéler",
+   "url": "https://www.revelerexperiences.com/event/funk-soul-party-03102027",
+   "kind": "m",
+   "age": "",
+   "address": "3108 W Cary St, Richmond, VA",
+   "price_display": "$9",
+   "free": false,
+   "table_price": null,
+   "tiers": [],
+   "ticket_url": "https://buytickets.at/reveler/2608417"
+  },
+  {
    "id": "bb-2027-03-13-gus-dapperton-4-dear-life-tour-the-booyah-kids",
    "title": "GUS DAPPERTON: 4 DEAR LIFE TOUR, THE BOOYAH! KIDS",
    "date": "2027-03-13",
@@ -3551,6 +4097,23 @@
    "table_price": null,
    "tiers": [],
    "ticket_url": "https://thebroadberry.com/event/robyn-hitchcock-live-electric-full-band-show/richmond-music-hall/richmond-virginia/"
+  },
+  {
+   "id": "reveler-2027-03-17-funk-soul-party-a-jam-session-featuring-therochelle-sign-o-t-8-00-pm",
+   "title": "Funk + Soul Party! A Jam Session Featuring Therochelle & Sign 'O' The Times",
+   "date": "2027-03-17",
+   "doors": "",
+   "show_time": "8:00 PM",
+   "venue": "Révéler",
+   "url": "https://www.revelerexperiences.com/event/funk-soul-party-03172027",
+   "kind": "m",
+   "age": "",
+   "address": "3108 W Cary St, Richmond, VA",
+   "price_display": "$9",
+   "free": false,
+   "table_price": null,
+   "tiers": [],
+   "ticket_url": "https://buytickets.at/reveler/2608417"
   },
   {
    "id": "hardywood-2027-03-18-richmond-symphony-at-hardywood-richmond",
@@ -3744,6 +4307,23 @@
     }
    ],
    "ticket_url": "https://app.opendate.io/confirms/802843/web_orders/new"
+  },
+  {
+   "id": "reveler-2027-03-24-funk-soul-party-a-jam-session-featuring-therochelle-sign-o-t-8-00-pm",
+   "title": "Funk + Soul Party! A Jam Session Featuring Therochelle & Sign 'O' The Times",
+   "date": "2027-03-24",
+   "doors": "",
+   "show_time": "8:00 PM",
+   "venue": "Révéler",
+   "url": "https://www.revelerexperiences.com/event/funk-soul-party-03242027",
+   "kind": "m",
+   "age": "",
+   "address": "3108 W Cary St, Richmond, VA",
+   "price_display": "$9",
+   "free": false,
+   "table_price": null,
+   "tiers": [],
+   "ticket_url": "https://buytickets.at/reveler/2608417"
   },
   {
    "id": "canalclub-2027-03-26-slow-crush-seahaven-grivo",
@@ -4064,7 +4644,15 @@
    "price_display": "Free · $15 tables",
    "free": true,
    "table_price": 15.0,
-   "tiers": [],
+   "tiers": [
+    {
+     "name": "Seats up to 4",
+     "base": 25.25,
+     "fee": 0.0,
+     "total": 25.25,
+     "status": ""
+    }
+   ],
    "ticket_url": "https://app.opendate.io/confirms/750117/web_orders/new"
   },
   {
@@ -4487,15 +5075,7 @@
    "price_display": "Free · $15 tables",
    "free": true,
    "table_price": 15.0,
-   "tiers": [
-    {
-     "name": "Seats up to 4",
-     "base": 18.54,
-     "fee": 0.0,
-     "total": 18.54,
-     "status": ""
-    }
-   ],
+   "tiers": [],
    "ticket_url": "https://app.opendate.io/confirms/816211/web_orders/new"
   },
   {
@@ -4580,15 +5160,7 @@
    "price_display": "Free · $15 tables",
    "free": true,
    "table_price": 15.0,
-   "tiers": [
-    {
-     "name": "Seats up to 4",
-     "base": 18.54,
-     "fee": 0.0,
-     "total": 18.54,
-     "status": ""
-    }
-   ],
+   "tiers": [],
    "ticket_url": "https://app.opendate.io/confirms/816212/web_orders/new"
   }
  ]

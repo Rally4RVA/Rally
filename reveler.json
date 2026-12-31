@@ -1,26 +1,9 @@
 {
- "updated": "2026-12-30T17:06:45-05:00",
+ "updated": "2026-12-31T12:52:38-05:00",
  "venues": [
   "Révéler"
  ],
  "events": [
-  {
-   "id": "reveler-2026-12-30-funk-soul-party-a-jam-session-featuring-therochelle-sign-o-t-8-00-pm",
-   "title": "Funk + Soul Party! A Jam Session Featuring Therochelle & Sign 'O' The Times",
-   "date": "2026-12-30",
-   "doors": "",
-   "show_time": "8:00 PM",
-   "venue": "Révéler",
-   "url": "https://www.revelerexperiences.com/event/funk-soul-party-12302026",
-   "kind": "m",
-   "age": "",
-   "address": "3108 W Cary St, Richmond, VA",
-   "price_display": "Sold out",
-   "free": false,
-   "table_price": null,
-   "tiers": [],
-   "ticket_url": "https://buytickets.at/reveler/1515983"
-  },
   {
    "id": "reveler-2026-12-31-new-year-s-eve-with-the-afro-zen-allstars-8-00-pm",
    "title": "New Year'S Eve With The Afro-Zen Allstars",
@@ -287,11 +270,11 @@
    "kind": "m",
    "age": "",
    "address": "3108 W Cary St, Richmond, VA",
-   "price_display": "$8",
+   "price_display": "$9",
    "free": false,
    "table_price": null,
    "tiers": [],
-   "ticket_url": "https://buytickets.at/reveler/1515983"
+   "ticket_url": "https://buytickets.at/reveler/2608417"
   },
   {
    "id": "reveler-2027-01-15-eastern-standard-time-presented-by-secret-planet-richmond-8-00-pm",
@@ -389,11 +372,11 @@
    "kind": "m",
    "age": "",
    "address": "3108 W Cary St, Richmond, VA",
-   "price_display": "$8",
+   "price_display": "$9",
    "free": false,
    "table_price": null,
    "tiers": [],
-   "ticket_url": "https://buytickets.at/reveler/1515983"
+   "ticket_url": "https://buytickets.at/reveler/2608417"
   },
   {
    "id": "reveler-2027-01-22-frens-featuring-rudy-faulkner-carl-lester-el-fabian-lance-di-",
@@ -532,6 +515,40 @@
    "ticket_url": "https://buytickets.at/reveler/2595564"
   },
   {
+   "id": "reveler-2027-02-10-funk-soul-party-a-jam-session-featuring-therochelle-sign-o-t-8-00-pm",
+   "title": "Funk + Soul Party! A Jam Session Featuring Therochelle & Sign 'O' The Times",
+   "date": "2027-02-10",
+   "doors": "",
+   "show_time": "8:00 PM",
+   "venue": "Révéler",
+   "url": "https://www.revelerexperiences.com/event/funk-soul-party-02102027",
+   "kind": "m",
+   "age": "",
+   "address": "3108 W Cary St, Richmond, VA",
+   "price_display": "$9",
+   "free": false,
+   "table_price": null,
+   "tiers": [],
+   "ticket_url": "https://buytickets.at/reveler/2608417"
+  },
+  {
+   "id": "reveler-2027-02-17-funk-soul-party-a-jam-session-featuring-therochelle-sign-o-t-8-00-pm",
+   "title": "Funk + Soul Party! A Jam Session Featuring Therochelle & Sign 'O' The Times",
+   "date": "2027-02-17",
+   "doors": "",
+   "show_time": "8:00 PM",
+   "venue": "Révéler",
+   "url": "https://www.revelerexperiences.com/event/funk-soul-party-02172027",
+   "kind": "m",
+   "age": "",
+   "address": "3108 W Cary St, Richmond, VA",
+   "price_display": "$9",
+   "free": false,
+   "table_price": null,
+   "tiers": [],
+   "ticket_url": "https://buytickets.at/reveler/2608417"
+  },
+  {
    "id": "reveler-2027-02-21-dan-white-mark-lettieri-",
    "title": "Dan White + Mark Lettieri",
    "date": "2027-02-21",
@@ -581,6 +598,57 @@
    "table_price": null,
    "tiers": [],
    "ticket_url": "https://buytickets.at/reveler/2590981"
+  },
+  {
+   "id": "reveler-2027-03-10-funk-soul-party-a-jam-session-featuring-therochelle-sign-o-t-8-00-pm",
+   "title": "Funk + Soul Party! A Jam Session Featuring Therochelle & Sign 'O' The Times",
+   "date": "2027-03-10",
+   "doors": "",
+   "show_time": "8:00 PM",
+   "venue": "Révéler",
+   "url": "https://www.revelerexperiences.com/event/funk-soul-party-03102027",
+   "kind": "m",
+   "age": "",
+   "address": "3108 W Cary St, Richmond, VA",
+   "price_display": "$9",
+   "free": false,
+   "table_price": null,
+   "tiers": [],
+   "ticket_url": "https://buytickets.at/reveler/2608417"
+  },
+  {
+   "id": "reveler-2027-03-17-funk-soul-party-a-jam-session-featuring-therochelle-sign-o-t-8-00-pm",
+   "title": "Funk + Soul Party! A Jam Session Featuring Therochelle & Sign 'O' The Times",
+   "date": "2027-03-17",
+   "doors": "",
+   "show_time": "8:00 PM",
+   "venue": "Révéler",
+   "url": "https://www.revelerexperiences.com/event/funk-soul-party-03172027",
+   "kind": "m",
+   "age": "",
+   "address": "3108 W Cary St, Richmond, VA",
+   "price_display": "$9",
+   "free": false,
+   "table_price": null,
+   "tiers": [],
+   "ticket_url": "https://buytickets.at/reveler/2608417"
+  },
+  {
+   "id": "reveler-2027-03-24-funk-soul-party-a-jam-session-featuring-therochelle-sign-o-t-8-00-pm",
+   "title": "Funk + Soul Party! A Jam Session Featuring Therochelle & Sign 'O' The Times",
+   "date": "2027-03-24",
+   "doors": "",
+   "show_time": "8:00 PM",
+   "venue": "Révéler",
+   "url": "https://www.revelerexperiences.com/event/funk-soul-party-03242027",
+   "kind": "m",
+   "age": "",
+   "address": "3108 W Cary St, Richmond, VA",
+   "price_display": "$9",
+   "free": false,
+   "table_price": null,
+   "tiers": [],
+   "ticket_url": "https://buytickets.at/reveler/2608417"
   }
  ]
 }
