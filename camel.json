@@ -1,26 +1,9 @@
 {
- "updated": "2026-12-31T12:49:44-05:00",
+ "updated": "2027-01-01T13:03:58-05:00",
  "venues": [
   "The Camel"
  ],
  "events": [
-  {
-   "id": "new-year-s-eve-w-ma-am-buffie-31-dec",
-   "title": "New Year's Eve w/ Bucko, Ma'am, Buffie",
-   "date": "2026-12-31",
-   "doors": "8:00 PM",
-   "show_time": "9:00 PM",
-   "venue": "The Camel",
-   "url": "https://www.thecamel.org/shows/new-year-s-eve-w-ma-am-buffie-31-dec",
-   "kind": "m",
-   "age": "21+",
-   "address": "1621 West Broad Street, Richmond, VA, 23220, US",
-   "price_display": "",
-   "free": false,
-   "table_price": null,
-   "tiers": [],
-   "ticket_url": "https://app.opendate.io/confirms/730722/web_orders/new"
-  },
   {
    "id": "closed-for-da-new-years-01-jan-76443",
    "title": "CLOSED FOR DA NEW YEARS",
@@ -1211,15 +1194,7 @@
    "price_display": "Free · $15 tables",
    "free": true,
    "table_price": 15.0,
-   "tiers": [
-    {
-     "name": "Seats up to 4",
-     "base": 18.54,
-     "fee": 0.0,
-     "total": 18.54,
-     "status": ""
-    }
-   ],
+   "tiers": [],
    "ticket_url": "https://app.opendate.io/confirms/816206/web_orders/new"
   },
   {
@@ -1343,15 +1318,7 @@
    "price_display": "Free · $15 tables",
    "free": true,
    "table_price": 15.0,
-   "tiers": [
-    {
-     "name": "Seats up to 4",
-     "base": 18.54,
-     "fee": 0.0,
-     "total": 18.54,
-     "status": ""
-    }
-   ],
+   "tiers": [],
    "ticket_url": "https://app.opendate.io/confirms/816208/web_orders/new"
   },
   {

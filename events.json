@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T12:55:23-05:00",
+ "updated": "2027-01-01T13:09:38-05:00",
  "venues": [
   "The Camel",
   "Cobra Cabana",
@@ -19,108 +19,6 @@
   "Bottoms Up Pizza"
  ],
  "events": [
-  {
-   "id": "bb-2026-12-31-nye-at-the-broadberry-feat-1996-and-kevin-murder",
-   "title": "NYE AT THE BROADBERRY FEAT. 1996 AND KEVIN MURDER",
-   "date": "2026-12-31",
-   "doors": "8:00 PM",
-   "show_time": "",
-   "venue": "The Broadberry",
-   "url": "https://thebroadberry.com/event/nye-at-the-broadberry-feat-1996-and-kevin-murder/the-broadberry-2/richmond-virginia/",
-   "kind": "m",
-   "age": "",
-   "address": "",
-   "price_display": "Pricier tickets",
-   "free": false,
-   "table_price": null,
-   "tiers": [],
-   "ticket_url": "https://thebroadberry.com/event/nye-at-the-broadberry-feat-1996-and-kevin-murder/the-broadberry-2/richmond-virginia/"
-  },
-  {
-   "id": "hardywood-2026-12-31-new-year-s-eve-party-w-what-s-our-age-again",
-   "title": "New Year's Eve Party, WHAT'S OUR AGE AGAIN!",
-   "date": "2026-12-31",
-   "doors": "",
-   "show_time": "8:00 PM",
-   "venue": "Hardywood",
-   "url": "https://www.hardywood.com/richmond-events/new-years-eve-party-w-whats-our-age-again",
-   "kind": "o",
-   "age": "",
-   "address": "2410 Ownby Ln, Richmond, VA",
-   "price_display": "Free",
-   "free": true,
-   "table_price": null,
-   "tiers": [],
-   "ticket_url": "https://www.hardywood.com/richmond-events/new-years-eve-party-w-whats-our-age-again"
-  },
-  {
-   "id": "gettight-2026-12-31-new-years-eve-1997-8-00-pm",
-   "title": "NEW YEARS EVE 1997",
-   "date": "2026-12-31",
-   "doors": "",
-   "show_time": "8:00 PM",
-   "venue": "The Get Tight Lounge",
-   "url": "https://calendar.gettightrva.com/shows/new-years-eve-1997-31-dec",
-   "kind": "m",
-   "age": "21+",
-   "address": "Richmond, VA",
-   "price_display": "$34.91",
-   "free": false,
-   "table_price": null,
-   "tiers": [],
-   "ticket_url": "https://calendar.gettightrva.com/shows/new-years-eve-1997-31-dec"
-  },
-  {
-   "id": "reveler-2026-12-31-new-year-s-eve-with-the-afro-zen-allstars-8-00-pm",
-   "title": "New Year'S Eve With The Afro-Zen Allstars",
-   "date": "2026-12-31",
-   "doors": "",
-   "show_time": "8:00 PM",
-   "venue": "Révéler",
-   "url": "https://www.revelerexperiences.com/event/new-years-eve-with-the-afro-zen-allstars",
-   "kind": "m",
-   "age": "",
-   "address": "3108 W Cary St, Richmond, VA",
-   "price_display": "Sold out",
-   "free": false,
-   "table_price": null,
-   "tiers": [],
-   "ticket_url": "https://buytickets.at/reveler/2479919"
-  },
-  {
-   "id": "new-year-s-eve-w-ma-am-buffie-31-dec",
-   "title": "New Year's Eve w/ Bucko, Ma'am, Buffie",
-   "date": "2026-12-31",
-   "doors": "8:00 PM",
-   "show_time": "9:00 PM",
-   "venue": "The Camel",
-   "url": "https://www.thecamel.org/shows/new-year-s-eve-w-ma-am-buffie-31-dec",
-   "kind": "m",
-   "age": "21+",
-   "address": "1621 West Broad Street, Richmond, VA, 23220, US",
-   "price_display": "",
-   "free": false,
-   "table_price": null,
-   "tiers": [],
-   "ticket_url": "https://app.opendate.io/confirms/730722/web_orders/new"
-  },
-  {
-   "id": "manual-loso-2026-12-31-nye-colored-craig",
-   "title": "Nye: Colored Craig",
-   "date": "2026-12-31",
-   "doors": "",
-   "show_time": "9:00 PM",
-   "venue": "LOSO",
-   "url": "https://shotgun.live/en/events/colored-craig-nye",
-   "kind": "m",
-   "age": "",
-   "address": "2727 W Broad St, Richmond, VA",
-   "price_display": "$12-$25",
-   "free": false,
-   "table_price": null,
-   "tiers": [],
-   "ticket_url": "https://shotgun.live/en/events/colored-craig-nye"
-  },
   {
    "id": "northside-2027-01-01-first-fridays-karaoke",
    "title": "First Fridays Karaoke",
@@ -1456,6 +1354,23 @@
    "ticket_url": "https://www.thenorthsidegrille.com/band-calendar"
   },
   {
+   "id": "recurring-bottomsuppizza-2027-01-15",
+   "title": "Live music (see Instagram for the band)",
+   "date": "2027-01-15",
+   "doors": "",
+   "show_time": "",
+   "venue": "Bottoms Up Pizza",
+   "url": "https://www.instagram.com/bottomsuppizza/",
+   "kind": "m",
+   "age": "",
+   "address": "1700 Dock St, Richmond, VA",
+   "price_display": "Free",
+   "free": true,
+   "table_price": null,
+   "tiers": [],
+   "ticket_url": "https://www.instagram.com/bottomsuppizza/"
+  },
+  {
    "id": "beers-and-banjos-creek-mill-grass-co-15-jan",
    "title": "Beers and Banjos: Creek Mill Grass Co.",
    "date": "2027-01-15",
@@ -1971,6 +1886,23 @@
    "table_price": null,
    "tiers": [],
    "ticket_url": "https://app.opendate.io/confirms/822893/web_orders/new"
+  },
+  {
+   "id": "reveler-2027-01-21-jake-klar-blue-ranger-with-caroline-vain-and-mackenzie-roark-7-30-pm",
+   "title": "Jake Klar & Blue Ranger With Caroline Vain And Mackenzie Roark",
+   "date": "2027-01-21",
+   "doors": "",
+   "show_time": "7:30 PM",
+   "venue": "Révéler",
+   "url": "https://www.revelerexperiences.com/event/jake-klar-blue-ranger-01212027",
+   "kind": "m",
+   "age": "",
+   "address": "3108 W Cary St, Richmond, VA",
+   "price_display": "$20",
+   "free": false,
+   "table_price": null,
+   "tiers": [],
+   "ticket_url": "https://buytickets.at/reveler/2609182"
   },
   {
    "id": "sicard-hollow-21-jan",
@@ -3212,6 +3144,23 @@
    "ticket_url": "https://www.eventbrite.com/e/cold-heat-tickets-2006092267976?aff=oddtdtcreator"
   },
   {
+   "id": "canalclub-2027-02-13-when-we-were-younger-rva",
+   "title": "WHEN WE WERE YOUNGER RVA",
+   "date": "2027-02-13",
+   "doors": "5:00 PM",
+   "show_time": "6:00 PM",
+   "venue": "The Canal Club",
+   "url": "https://www.tixr.com/groups/thecanalclub/events/when-we-were-younger-rva-220450",
+   "kind": "m",
+   "age": "",
+   "address": "Richmond, VA",
+   "price_display": "",
+   "free": false,
+   "table_price": null,
+   "tiers": [],
+   "ticket_url": "https://www.tixr.com/groups/thecanalclub/events/when-we-were-younger-rva-220450"
+  },
+  {
    "id": "bb-2027-02-13-dogpark-never-ending-fall",
    "title": "DOGPARK, NEVER ENDING FALL",
    "date": "2027-02-13",
@@ -3461,6 +3410,23 @@
    "table_price": null,
    "tiers": [],
    "ticket_url": "https://thebroadberry.com/event/full-moon-fever-a-tom-petty-tribute-w-siam-soul/the-broadberry-2/richmond-virginia/"
+  },
+  {
+   "id": "reveler-2027-02-19-afro-zen-allstars-8-00-pm",
+   "title": "Afro-Zen Allstars",
+   "date": "2027-02-19",
+   "doors": "",
+   "show_time": "8:00 PM",
+   "venue": "Révéler",
+   "url": "https://www.revelerexperiences.com/event/afro-zen-allstars-022027",
+   "kind": "m",
+   "age": "21+",
+   "address": "3108 W Cary St, Richmond, VA",
+   "price_display": "$22.50",
+   "free": false,
+   "table_price": null,
+   "tiers": [],
+   "ticket_url": "https://buytickets.at/reveler/2609516"
   },
   {
    "id": "caiola-thomas-lavine-19-feb",
@@ -3816,15 +3782,7 @@
    "price_display": "Free · $15 tables",
    "free": true,
    "table_price": 15.0,
-   "tiers": [
-    {
-     "name": "Seats up to 4",
-     "base": 18.54,
-     "fee": 0.0,
-     "total": 18.54,
-     "status": ""
-    }
-   ],
+   "tiers": [],
    "ticket_url": "https://app.opendate.io/confirms/816206/web_orders/new"
   },
   {
@@ -4407,15 +4365,7 @@
    "price_display": "Free · $15 tables",
    "free": true,
    "table_price": 15.0,
-   "tiers": [
-    {
-     "name": "Seats up to 4",
-     "base": 18.54,
-     "fee": 0.0,
-     "total": 18.54,
-     "status": ""
-    }
-   ],
+   "tiers": [],
    "ticket_url": "https://app.opendate.io/confirms/816208/web_orders/new"
   },
   {

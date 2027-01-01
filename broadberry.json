@@ -1,28 +1,11 @@
 {
- "updated": "2026-12-31T12:50:06-05:00",
+ "updated": "2027-01-01T13:04:20-05:00",
  "venues": [
   "Richmond Music Hall",
   "The Broadberry",
   "Virginia Credit Union Live"
  ],
  "events": [
-  {
-   "id": "bb-2026-12-31-nye-at-the-broadberry-feat-1996-and-kevin-murder",
-   "title": "NYE AT THE BROADBERRY FEAT. 1996 AND KEVIN MURDER",
-   "date": "2026-12-31",
-   "doors": "8:00 PM",
-   "show_time": "",
-   "venue": "The Broadberry",
-   "url": "https://thebroadberry.com/event/nye-at-the-broadberry-feat-1996-and-kevin-murder/the-broadberry-2/richmond-virginia/",
-   "kind": "m",
-   "age": "",
-   "address": "",
-   "price_display": "Pricier tickets",
-   "free": false,
-   "table_price": null,
-   "tiers": [],
-   "ticket_url": "https://thebroadberry.com/event/nye-at-the-broadberry-feat-1996-and-kevin-murder/the-broadberry-2/richmond-virginia/"
-  },
   {
    "id": "bb-2027-01-02-what-the-dance-presents-preacher-s-daughters-lisbeth-vs-ethe",
    "title": "What the Dance Presents ⋆˙♱ PREACHER’S DAUGHTERS – LISBETH VS. ETHEL NIGHT ♱˙⋆ (18+)",

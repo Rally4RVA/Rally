@@ -1,26 +1,9 @@
 {
- "updated": "2026-12-31T12:50:44-05:00",
+ "updated": "2027-01-01T13:04:59-05:00",
  "venues": [
   "Hardywood"
  ],
  "events": [
-  {
-   "id": "hardywood-2026-12-31-new-year-s-eve-party-w-what-s-our-age-again",
-   "title": "New Year's Eve Party, WHAT'S OUR AGE AGAIN!",
-   "date": "2026-12-31",
-   "doors": "",
-   "show_time": "8:00 PM",
-   "venue": "Hardywood",
-   "url": "https://www.hardywood.com/richmond-events/new-years-eve-party-w-whats-our-age-again",
-   "kind": "o",
-   "age": "",
-   "address": "2410 Ownby Ln, Richmond, VA",
-   "price_display": "Free",
-   "free": true,
-   "table_price": null,
-   "tiers": [],
-   "ticket_url": "https://www.hardywood.com/richmond-events/new-years-eve-party-w-whats-our-age-again"
-  },
   {
    "id": "hardywood-2027-01-05-high-five-trivia-every-tuesday",
    "title": "High Five Trivia - Every Tuesday!",

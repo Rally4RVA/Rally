@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T12:53:48-05:00",
+ "updated": "2027-01-01T13:08:02-05:00",
  "venues": [
   "The Canal Club"
  ],
@@ -173,6 +173,23 @@
    "table_price": null,
    "tiers": [],
    "ticket_url": "https://www.tixr.com/groups/thecanalclub/events/adelitas-way-206722"
+  },
+  {
+   "id": "canalclub-2027-02-13-when-we-were-younger-rva",
+   "title": "WHEN WE WERE YOUNGER RVA",
+   "date": "2027-02-13",
+   "doors": "5:00 PM",
+   "show_time": "6:00 PM",
+   "venue": "The Canal Club",
+   "url": "https://www.tixr.com/groups/thecanalclub/events/when-we-were-younger-rva-220450",
+   "kind": "m",
+   "age": "",
+   "address": "Richmond, VA",
+   "price_display": "",
+   "free": false,
+   "table_price": null,
+   "tiers": [],
+   "ticket_url": "https://www.tixr.com/groups/thecanalclub/events/when-we-were-younger-rva-220450"
   },
   {
    "id": "canalclub-2027-02-22-haywire-dark-thoughts-gvllow",

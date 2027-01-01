@@ -1,26 +1,9 @@
 {
- "updated": "2026-12-31T12:55:22-05:00",
+ "updated": "2027-01-01T13:09:37-05:00",
  "venues": [
   "LOSO"
  ],
  "events": [
-  {
-   "id": "manual-loso-2026-12-31-nye-colored-craig",
-   "title": "Nye: Colored Craig",
-   "date": "2026-12-31",
-   "doors": "",
-   "show_time": "9:00 PM",
-   "venue": "LOSO",
-   "url": "https://shotgun.live/en/events/colored-craig-nye",
-   "kind": "m",
-   "age": "",
-   "address": "2727 W Broad St, Richmond, VA",
-   "price_display": "$12-$25",
-   "free": false,
-   "table_price": null,
-   "tiers": [],
-   "ticket_url": "https://shotgun.live/en/events/colored-craig-nye"
-  },
   {
    "id": "manual-loso-2027-01-01-planet-had2-junior-sanchez",
    "title": "Planet Had2: Junior Sanchez",

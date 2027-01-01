@@ -1,26 +1,9 @@
 {
- "updated": "2026-12-31T12:52:38-05:00",
+ "updated": "2027-01-01T13:06:50-05:00",
  "venues": [
   "Révéler"
  ],
  "events": [
-  {
-   "id": "reveler-2026-12-31-new-year-s-eve-with-the-afro-zen-allstars-8-00-pm",
-   "title": "New Year'S Eve With The Afro-Zen Allstars",
-   "date": "2026-12-31",
-   "doors": "",
-   "show_time": "8:00 PM",
-   "venue": "Révéler",
-   "url": "https://www.revelerexperiences.com/event/new-years-eve-with-the-afro-zen-allstars",
-   "kind": "m",
-   "age": "",
-   "address": "3108 W Cary St, Richmond, VA",
-   "price_display": "Sold out",
-   "free": false,
-   "table_price": null,
-   "tiers": [],
-   "ticket_url": "https://buytickets.at/reveler/2479919"
-  },
   {
    "id": "reveler-2027-01-02-reckoning-presents-workingman-s-beauty-7-30-pm",
    "title": "Reckoning Presents: Workingman'S Beauty",
@@ -379,6 +362,23 @@
    "ticket_url": "https://buytickets.at/reveler/2608417"
   },
   {
+   "id": "reveler-2027-01-21-jake-klar-blue-ranger-with-caroline-vain-and-mackenzie-roark-7-30-pm",
+   "title": "Jake Klar & Blue Ranger With Caroline Vain And Mackenzie Roark",
+   "date": "2027-01-21",
+   "doors": "",
+   "show_time": "7:30 PM",
+   "venue": "Révéler",
+   "url": "https://www.revelerexperiences.com/event/jake-klar-blue-ranger-01212027",
+   "kind": "m",
+   "age": "",
+   "address": "3108 W Cary St, Richmond, VA",
+   "price_display": "$20",
+   "free": false,
+   "table_price": null,
+   "tiers": [],
+   "ticket_url": "https://buytickets.at/reveler/2609182"
+  },
+  {
    "id": "reveler-2027-01-22-frens-featuring-rudy-faulkner-carl-lester-el-fabian-lance-di-",
    "title": "Frens Featuring Rudy Faulkner, Carl Lester El, Fabian Lance Dickerson, Baron Tymas, Luther \"Junnie\" Collins, And James \"Saxsmo\" Gates",
    "date": "2027-01-22",
@@ -547,6 +547,23 @@
    "table_price": null,
    "tiers": [],
    "ticket_url": "https://buytickets.at/reveler/2608417"
+  },
+  {
+   "id": "reveler-2027-02-19-afro-zen-allstars-8-00-pm",
+   "title": "Afro-Zen Allstars",
+   "date": "2027-02-19",
+   "doors": "",
+   "show_time": "8:00 PM",
+   "venue": "Révéler",
+   "url": "https://www.revelerexperiences.com/event/afro-zen-allstars-022027",
+   "kind": "m",
+   "age": "21+",
+   "address": "3108 W Cary St, Richmond, VA",
+   "price_display": "$22.50",
+   "free": false,
+   "table_price": null,
+   "tiers": [],
+   "ticket_url": "https://buytickets.at/reveler/2609516"
   },
   {
    "id": "reveler-2027-02-21-dan-white-mark-lettieri-",
